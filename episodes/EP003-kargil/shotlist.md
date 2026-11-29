@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 23 done, plus 1 character references.
+109 pictures, 33 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -150,61 +150,61 @@ two tiny army posts on opposite icy ridges facing each other across a glacier, e
 silhouettes of army officers in peaked caps studying a large relief model of snowy mountains on a table in a dim room, one finger pointing at a ridge, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_a.png  (S05, shot 1)
+### [x] S05_a.png  (S05, shot 1)
 
 ```
 a flat sandy desert at dawn, the ground suddenly heaving upward in a huge dome of dust and sand, distant observation towers, eerie silence, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_b.png  (S05, shot 2)
+### [x] S05_b.png  (S05, shot 2)
 
 ```
 a brown rocky mountain range in a barren desert, the whole mountain face turning white with dust as the rock shudders, seen from far away at noon, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_c.png  (S05, shot 3)
+### [x] S05_c.png  (S05, shot 3)
 
 ```
 split picture, on the left a cheering crowd in a city street at night with fireworks, on the right another cheering crowd in another city street with fireworks, both seen from a distance, mirror composition, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_c2.jpg  (S05, shot 3)
+### [x] S05_c2.jpg  (S05, shot 3)
 
 ```
 a cheering crowd in a South Asian city street in 1998 with fireworks and sweets, people dancing, seen from behind, festive lights, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_d.png  (S05, shot 4)
+### [x] S05_d.png  (S05, shot 4)
 
 ```
 a long empty table at a world summit with many small national desk flags, a heavy gavel coming down on a stack of papers, stern atmosphere, no readable words, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_e.png  (S05, shot 5)
+### [x] S05_e.png  (S05, shot 5)
 
 ```
 a tense chess board on a dark table with two nuclear warheads standing as kings at opposite ends, small soldier pawns advancing in the middle, dramatic side light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_a.png  (S06, shot 1)
+### [x] S06_a.png  (S06, shot 1)
 
 ```
 a white passenger bus of 1999 decorated with marigold garlands driving through a border gate on a sunny day, crowds waving, soldiers in ceremonial uniforms standing at attention, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_b.png  (S06, shot 2)
+### [x] S06_b.png  (S06, shot 2)
 
 ```
 respectful portrait of Atal Bihari Vajpayee, an elderly Indian prime minister of 1999 with white hair and black-rimmed glasses, wearing a white kurta and a brown sleeveless jacket, smiling gently as he steps off a bus, garlands, soft sunlight, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_c.png  (S06, shot 3)
+### [x] S06_c.png  (S06, shot 3)
 
 ```
 two men in formal South Asian dress seen from behind shaking hands in front of a grand Mughal-style building with red sandstone arches, photographers at the sides, cheerful daylight, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_d.png  (S06, shot 4)
+### [x] S06_d.png  (S06, shot 4)
 
 ```
 a pen signing a document on a polished table between two small desk flags, a white dove figurine beside it, warm light, the document text blurred into soft grey bars, no readable letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
