@@ -216,11 +216,12 @@ def load_spec(script: Path):
         f = d / "animation.yaml"
         if f.exists():
             import yaml
-            return yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+            import extras
+            return extras.merge(yaml.safe_load(f.read_text(encoding="utf-8")) or {}, extras.load(d))
     return {}
 
 
-def scene_spec(sc, spec, art_dir=None):
+def scene_spec(sc, spec, art_dir=None, vertical=False):
     ids = sc["art"] or [sc["id"]]
     shots = []
     for sid in ids:
@@ -235,6 +236,11 @@ def scene_spec(sc, spec, art_dir=None):
                 v = [{k: x for k, x in v[0].items() if k != "at"}]
             shots += [dict(s, items=[]) if bare else dict(s) for s in v]
     for s in shots:  # pictures live in the episode's art/ folder; 9:16 versions for Shorts in art_916/
+        m = art_dir.parent / "motion" / (Path(s.get("img", "x")).stem + ".mp4") if art_dir and s.get("motion") else None
+        if m and m.exists() and not vertical:  # Remotion animated map (tools/motion.py) replaces the picture
+            s.update(_img_path=str(m.with_suffix(".png")), move="push", amount=0.0, jolts=[], nocut=True,
+                     items=[it for it in s.get("items", []) if "stamp" in it])
+            continue
         if "img" in s:
             s["_img_path"] = str(art_dir / s["img"]) if art_dir else s["img"]
             v = art_dir.parent / "art_916" / s["img"] if art_dir else None
@@ -246,63 +252,135 @@ def scene_spec(sc, spec, art_dir=None):
     return shots or None
 
 
-CUT_S = 1.8  # Shorts: longest time on one picture or framing before a cut
-LONG_CUT_S = 4.0  # long episodes: same idea, a new picture or framing at least every ~4 s
+CUT_S = 1.2  # Shorts: longest time on one picture or framing before a cut
+LONG_CUT_S = 1.6  # long episodes: a new picture or framing every 1 to 2 s (Fahd, 2026-11-29)
 CUT_MOVES = [("push", [0.5, 0.42]), ("pan_left", [0.5, 0.5]), ("pull", [0.45, 0.4]), ("pan_right", [0.5, 0.55]),
              ("push", [0.6, 0.6]), ("pan_up", [0.5, 0.5])]
+CUT_RHYTHM = [1.0, 0.8, 1.15, 0.9, 1.1, 0.75, 1.2, 0.95]  # uneven piece lengths read as edited, not metronomic
+DETAIL_ZOOM = [1.32, 1.5, 1.38]  # close-up crops of a picture (saliency-picked spot), cycled
 
 
-SPOT_ITEMS = ("pin", "label", "arrow")  # overlays tied to a spot in their own picture
+def is_spot(it):
+    """Overlay tied to a spot in its own picture (pins, arrows, labels placed low in the frame): only shown on the
+    picture it was placed on, in its wide framing. Top tags and titles work on any picture."""
+    return "pin" in it or "arrow" in it or ("label" in it and not doodle_card(it) and it.get("y", 160) > 300)
 
 
-def fast_cuts(shots, seconds, max_s=CUT_S, extras=False):
-    """Split every shot longer than max_s into pieces with different framings, so the picture changes every
-    ~max_s seconds. Overlays stay where they were in time; later pieces show them without a new pop or sound.
-    extras=True: a shot's `also:` pictures (art/<img>, when the file exists) fill alternate pieces; those pieces
-    keep stamps and titles only, and a piece where a label or pin pops in stays on the original picture."""
+def doodle_card(it):
+    import doodle
+    return doodle.is_card(it)
+
+
+def _pieces(dur, max_s, seed):
+    n = max(1, math.ceil(dur / max_s - 0.15))
+    w = [CUT_RHYTHM[(seed + k) % len(CUT_RHYTHM)] for k in range(n)]
+    tot = sum(w)
+    edges, acc = [0.0], 0.0
+    for x in w:
+        acc += x
+        edges.append(dur * acc / tot)
+    return list(zip(edges[:-1], edges[1:]))
+
+
+def fast_cuts(shots, seconds, max_s=CUT_S, extras=False, vertical=False):
+    """Split every shot into 1-2 s pieces so the picture changes constantly, like a premium edit:
+    piece 0 = the shot's picture, wide (its overlays pop in here); then cut-aways to the shot's `also:` pictures
+    (animation.yaml + extras.yaml) alternate with close-up crops of the pictures (saliency-picked spots) and
+    reframes. Overlays keep their timing; pins, arrows and low labels show only on the wide main picture.
+    extras: use `also:` pictures. vertical: an `also:` picture is used only when it has an art_916/ version."""
     import doodle
     plan = doodle.scene_shots(shots, seconds)
     out, n_cut = [], 0
     for shot, start, dur in plan:
-        n = max(1, math.ceil(dur / max_s - 0.15))
         alts = []
         if extras and shot.get("_img_path"):
             art = Path(shot["_img_path"]).parent
-            alts = [x.get("img") if isinstance(x, dict) else x for x in shot.get("also", [])]
-            alts = [x for x in alts if x and ((art / x).exists() or (art / x).with_suffix(".mp4").exists())]
-        n_alt = 0
-        for k in range(n):
-            a, b = start + dur * k / n, start + dur * (k + 1) / n
-            piece = dict(shot, at=a / seconds)
-            if k:
-                mv, focus = CUT_MOVES[(n_cut + k) % len(CUT_MOVES)]
-                piece.update(move=mv, focus=focus, amount=1.3, jolts=[], _cont=True, _t0=a - start)
-                piece["_quiet"] = extras  # long episodes: a reframe of the same picture cuts without a whoosh
+            for x in shot.get("also", []):
+                x = x.get("img") if isinstance(x, dict) else x
+                if not x or not ((art / x).exists() or (art / x).with_suffix(".mp4").exists()):
+                    continue
+                v916 = art.parent / "art_916" / x
+                if vertical and not (v916.exists() or v916.with_suffix(".mp4").exists()):
+                    continue
+                alts.append((x, str(v916) if vertical else None))
+        if shot.get("nocut"):  # motion graphics play whole
+            out.append(dict(shot, at=start / seconds, _span=dur))
+            n_cut += 1
+            continue
+        pieces = _pieces(dur, max_s, n_cut)
+        cards = [(it.get("in", 0) * dur, it.get("out", 1.01) * dur) for it in shot.get("items", []) if doodle.is_card(it)]
+        merged = []
+        for a0, b0 in pieces:  # no cut while a picture card is on screen: the card is the visual change
+            if merged and any(c0 < a0 + 0.05 and c1 > a0 for c0, c1 in cards):
+                merged[-1] = (merged[-1][0], b0)
             else:
-                piece["_span"] = dur
-                piece["jolts"] = [j * dur / (b - a) for j in shot.get("jolts", []) if j * dur < b - a]
+                merged.append((a0, b0))
+        pieces = merged
+        n_alt = n_det = 0
+        for k, (a0, b0) in enumerate(pieces):
+            a, b = start + a0, start + b0
+            piece = dict(shot, at=a / seconds)
             items = []
             for it in shot.get("items", []):
                 t_in, t_out = it.get("in", 0) * dur, it.get("out", 1.01) * dur
-                if t_out <= a - start or (t_in >= b - start):
+                if t_out <= a0 or t_in >= b0:
                     continue
-                if t_in >= a - start:  # starts in this piece: normal pop-in
-                    items.append(dict(it, **{"in": (t_in - (a - start)) / (b - a)},
-                                      out=(t_out - (a - start)) / (b - a)))
+                if t_in >= a0:  # starts in this piece: normal pop-in
+                    items.append(dict(it, **{"in": (t_in - a0) / (b0 - a0)}, out=(t_out - a0) / (b0 - a0)))
                 else:  # already on screen: stays, no new pop
-                    items.append(dict(it, **{"in": -1.0}, out=(t_out - (a - start)) / (b - a)))
-            spot_pops = any(any(t in it for t in SPOT_ITEMS) and it["in"] >= 0 for it in items)
-            if k % 2 and alts and not spot_pops:  # cut away to another picture of the same moment
-                img = alts[n_alt % len(alts)]
+                    items.append(dict(it, **{"in": -1.0}, out=(t_out - a0) / (b0 - a0)))
+            spots = [it for it in items if is_spot(it)]
+            if k == 0:
+                piece["_span"] = dur
+                piece["jolts"] = [j * dur / (b0 - a0) for j in shot.get("jolts", []) if j * dur < b0 - a0]
+                piece["items"] = items
+                out.append(piece)
+                continue
+            piece.update(jolts=[], _cont=True, _t0=a0, _punch=True)
+            # what this piece shows: spot overlays on screen -> main picture wide; else alternate alt / detail
+            use_alt = alts and not spots and (k % 2 == 1 or not extras)
+            if use_alt:
+                img, v916 = alts[n_alt % len(alts)]
+                use = n_alt // len(alts)  # a video alt shown again resumes further into its clip
                 n_alt += 1
-                piece.update(img=img, _img_path=str(Path(shot["_img_path"]).parent / img), _t0=0.0,
-                             flow=None, prompt="")
+                piece.update(img=img, _img_path=str(Path(shot["_img_path"]).parent / img), _t0=2.5 * use, flow=None,
+                             prompt="", _cont=False, _quiet=False, move=CUT_MOVES[(n_cut + k) % len(CUT_MOVES)][0],
+                             focus=[0.5, 0.45], amount=1.2)
                 piece.pop("_img916", None)
-                piece["_quiet"] = False
-                items = [it for it in items if not any(t in it for t in SPOT_ITEMS)]
+                if v916:
+                    piece["_img916"] = v916
+                if (n_alt // max(1, len(alts))) % 2 == 1:  # second pass over the alts: their close-ups
+                    piece.update(crop=DETAIL_ZOOM[n_det % 3], focus=doodle.salient_point(piece["_img916"] if
+                                 vertical and v916 else piece["_img_path"], n_det), move="push", amount=0.6)
+                    n_det += 1
+                items = [it for it in items if not is_spot(it)]
+            elif spots:  # keep the wide main picture so the pin/arrow stays on its spot
+                mv, focus = CUT_MOVES[(n_cut + k) % len(CUT_MOVES)]
+                piece.update(move=mv, amount=0.8, _quiet=True)
+            else:  # close-up crop of the main picture
+                src = shot.get("_img916") if vertical and shot.get("_img916") else shot.get("_img_path")
+                piece.update(crop=DETAIL_ZOOM[n_det % 3], focus=doodle.salient_point(src, n_det),
+                             move=("push", "pan_left", "pull", "pan_right")[n_det % 4], amount=0.6, _quiet=True)
+                n_det += 1
             piece["items"] = items
             out.append(piece)
-        n_cut += n
+        n_cut += len(pieces)
+    return out
+
+
+CHAPTER_CARD_S = 1.8
+
+
+def with_chapter_card(shots, seconds, clip: Path):
+    """Open a chapter scene on its Remotion chapter card (motion/chapter_<scene>.mp4): the card plays first, the
+    scene's cuts follow, squeezed into the remaining time (overlays keep their place relative to their picture)."""
+    if not clip.exists() or seconds < CHAPTER_CARD_S + 2 or not shots:
+        return shots
+    k = CHAPTER_CARD_S / seconds
+    out = [{"img": clip.with_suffix(".png").name, "_img_path": str(clip.with_suffix(".png")), "at": 0.0, "move": "push",
+            "amount": 0.0, "items": [], "jolts": [], "nocut": True, "_quiet": True, "_span": CHAPTER_CARD_S}]
+    for s in shots:
+        out.append(dict(s, at=k + (s.get("at") or 0.0) * (1 - k)))
     return out
 
 
@@ -348,20 +426,39 @@ LOGO = BRAND / "logo_round.png"  # round channel logo (Shorts end card)
 END_S = 12.0  # long episodes: silent end screen (channel banner) for YouTube's end-screen elements
 
 
-def end_screen(final, tmp):
-    """Append END_S seconds of the channel banner (slow push-in, fade from black) to a long episode, so YouTube's
-    end-screen elements (subscribe + next video) sit on the brand instead of covering the last narration."""
-    banner = BRAND / "banner_1920.jpg"
-    if not banner.exists():
-        return final
+def end_screen(final, tmp, motion_dir=None):
+    """Append the end screen to a long episode, so YouTube's end-screen elements (subscribe + next video) sit on the
+    brand instead of covering the last narration. Remotion EndScreen montage (motion/endscreen.mp4, with a music
+    tail) when tools/motion.py made it, else END_S seconds of the channel banner (slow push-in)."""
+    clip = Path(motion_dir) / "endscreen.mp4" if motion_dir else None
     slate = tmp / "endscreen.mp4"
-    n = round(END_S * FPS)
-    vf = (f"scale=2112:1188,zoompan=z='min(1.0+on/{n}*0.05,1.05)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':"
-          f"d={n}:s=1920x1080:fps={FPS},fade=t=in:st=0:d=0.8,format=yuv420p")
-    run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(banner), "-f", "lavfi", "-i",
-         "anullsrc=r=44100:cl=stereo", "-vf", vf, "-t", f"{END_S}", "-map", "0:v", "-map", "1:a",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
-         str(slate)])
+    if clip and clip.exists():
+        import numpy as np
+        import polish
+        dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                    str(clip)], capture_output=True, text=True).stdout.strip() or END_S)
+        mus = polish.music_bed([0.0], dur, seed=11)[: int(dur * polish.SR)]
+        n = len(mus)
+        env = np.minimum(1.0, np.arange(n) / (0.6 * polish.SR)) * np.minimum(1.0, (n - np.arange(n)) / (3.0 * polish.SR))
+        rng = np.random.default_rng(5)
+        mus = mus * env[:, None] * 0.55
+        hit = polish.sfx("boom", rng)[: n]
+        mus[: len(hit)] += hit[:, None] * 0.25
+        polish.write_wav(tmp / "end.wav", mus)
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(clip), "-i", str(tmp / "end.wav"), "-map", "0:v", "-map", "1:a",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
+             "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest", str(slate)])
+    else:
+        banner = BRAND / "banner_1920.jpg"
+        if not banner.exists():
+            return final
+        n = round(END_S * FPS)
+        vf = (f"scale=2112:1188,zoompan=z='min(1.0+on/{n}*0.05,1.05)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':"
+              f"d={n}:s=1920x1080:fps={FPS},fade=t=in:st=0:d=0.8,format=yuv420p")
+        run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(banner), "-f", "lavfi", "-i",
+             "anullsrc=r=44100:cl=stereo", "-vf", vf, "-t", f"{END_S}", "-map", "0:v", "-map", "1:a",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
+             str(slate)])
     body = tmp / "body.mp4"
     final.replace(body)
     (tmp / "end_list.txt").write_text(f"file '{body}'\nfile '{slate}'\n")
@@ -583,13 +680,14 @@ def build(script: Path, vertical: bool = False, plain: bool = False):
         tail = CTA_S if vertical and not plain else 0.0
         spans = [d + PAUSE + (tail if i == len(scenes) - 1 else 0.0) for i, d in enumerate(durations)]
         for i, (sc, d) in enumerate(zip(scenes, durations)):
-            shots = scene_spec(sc, spec, spec_dir(script) / "art")
+            shots = scene_spec(sc, spec, spec_dir(script) / "art", vertical)
             if vertical and not plain and i == 0 and shots:  # hook: the first picture lands with a shake
                 shots[0] = dict(shots[0], jolts=[0.0] + list(shots[0].get("jolts", [])))
-            if vertical and not plain and shots:  # fast cuts: a new picture or framing every ~1.5 s
-                shots = fast_cuts(shots, spans[i])
-            elif not plain and shots:  # long episode: a new picture or framing every ~4 s
+            if vertical and not plain and shots:  # fast cuts: a new picture or framing every ~1.3 s
+                shots = fast_cuts(shots, spans[i], CUT_S, extras=True, vertical=True)
+            elif not plain and shots:  # long episode: a new picture or framing every 1 to 2 s
                 shots = fast_cuts(shots, spans[i], LONG_CUT_S, extras=True)
+                shots = with_chapter_card(shots, spans[i], spec_dir(script) / "motion" / f"chapter_{sc['id']}.mp4")
             plans.append(__import__("doodle").scene_shots(shots, spans[i]) if shots else [])
             if shots:
                 jobs[sc["id"]] = {"shots": shots, "seconds": spans[i], "wav": str(vo / f"{sc['id']}.wav"),
@@ -599,7 +697,7 @@ def build(script: Path, vertical: bool = False, plain: bool = False):
                                   "hook": hook_lines(script) if vertical and not plain and i == 0 else None,
                                   "end": end_question(script) if vertical and not plain else None,
                                   "trans_in": kinds[i],
-                                  "trans_out": None if plain else (kinds[i + 1] if i + 1 < len(scenes) else "dip")}
+                                  "trans_out": None if plain else (kinds[i + 1] if i + 1 < len(scenes) else (None if vertical else "dip"))}
             frame0 += round(spans[i] * FPS)
         if jobs:
             from concurrent.futures import ProcessPoolExecutor
@@ -662,7 +760,7 @@ def build(script: Path, vertical: bool = False, plain: bool = False):
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
                  "-ar", "44100", "-shortest", "-movflags", "+faststart", str(final)])
             if not vertical:
-                end_screen(final, tmp)
+                end_screen(final, tmp, spec_dir(script) / "motion")
     (out / f"{name}_chapters.txt").write_text("\n".join(chapters) + "\n", encoding="utf-8")
     (out / f"{name}_report.json").write_text(json.dumps(report, indent=1), encoding="utf-8")
     missing = [r["scene"] for r in report if r["images"][0].endswith("_card.png")]

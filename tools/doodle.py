@@ -913,6 +913,42 @@ def picture(path, prompt="", size=None):
     return _img_cache[key]
 
 
+_sal_cache = {}
+
+
+def salient_point(path, k=0):
+    """k-th most detailed spot of a picture (fractions of width/height), for close-up crops. Edge energy on a coarse
+    grid, picked far apart; middle third preferred. Falls back to the centre."""
+    if not path:
+        return [0.5, 0.45]
+    if path not in _sal_cache:
+        pts = []
+        try:
+            import numpy as np
+            p = Path(str(path))
+            if not p.exists() and p.with_suffix(".mp4").exists():
+                raise FileNotFoundError
+            g = np.asarray(Image.open(p).convert("L").resize((96, 54)), dtype=np.float32)
+            e = np.abs(np.diff(g, axis=0))[:, :-1] + np.abs(np.diff(g, axis=1))[:-1, :]
+            cell = 9
+            gy, gx = e.shape[0] // cell, e.shape[1] // cell
+            sc = e[:gy * cell, :gx * cell].reshape(gy, cell, gx, cell).sum(axis=(1, 3))
+            yy, xx = np.mgrid[0:gy, 0:gx]
+            sc = sc * (1.0 - 0.35 * (np.abs((xx + 0.5) / gx - 0.5) + np.abs((yy + 0.5) / gy - 0.45)))
+            order = np.dstack(np.unravel_index(np.argsort(-sc, axis=None), sc.shape))[0]
+            for y, x in order:
+                fx, fy = (x + 0.5) / gx, (y + 0.5) / gy
+                if all(abs(fx - a) + abs(fy - b) > 0.35 for a, b in pts):
+                    pts.append((round(min(max(fx, 0.25), 0.75), 3), round(min(max(fy, 0.25), 0.75), 3)))
+                if len(pts) == 3:
+                    break
+        except Exception:
+            pass
+        _sal_cache[path] = pts or [(0.5, 0.45)]
+    pts = _sal_cache[path]
+    return list(pts[k % len(pts)])
+
+
 def clip_for(path):
     """A video clip saved next to a picture (art/S06_a.mp4 for S06_a.png) replaces the still."""
     if not path:
@@ -980,8 +1016,15 @@ def moving_picture(shot, tt, dur, frame, size=None, path_key="_img_path"):
     elif mv == "shake":
         z = 1.06
     fx, fy = shot.get("focus", [0.5, 0.5])
-    cx += (fx - 0.5) * (z - 1) * 2
-    cy += (fy - 0.5) * (z - 1) * 2
+    crop = shot.get("crop", 1.0)
+    if crop > 1.0:  # close-up: centre the crop on the focus point
+        z *= crop
+        cx, cy = cx + (fx - 0.5), cy + (fy - 0.5)
+    else:
+        cx += (fx - 0.5) * (z - 1) * 2
+        cy += (fy - 0.5) * (z - 1) * 2
+    if shot.get("_punch"):  # fast cut lands with a small zoom settle
+        z *= 1 + 0.07 * max(0.0, 1 - tt / 0.22) ** 2
     cw, ch = FW / z, FH / z
     jx = jy = 0.0
     shaking = mv in ("shake", "push_shake") or any(abs(tt - s * dur) < 0.35 for s in shot.get("jolts", []))

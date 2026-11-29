@@ -1,7 +1,7 @@
 name: Build episode (voice + video)
 on:
   push:
-    paths: ["episodes/*/script.md", "episodes/*/shorts/*.md", "episodes/*/animation.yaml", "episodes/*/art/**", "!episodes/*/art/inbox/**"]
+    paths: ["motion/src/**", "episodes/*/extras.yaml", "episodes/*/script.md", "episodes/*/shorts/*.md", "episodes/*/animation.yaml", "episodes/*/art/**", "!episodes/*/art/inbox/**"]
   workflow_dispatch:
     inputs:
       episode:
@@ -50,6 +50,12 @@ jobs:
           sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg fonts-dejavu-core fonts-comic-neue
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install -r requirements-voice.txt pillow
+      - uses: actions/setup-node@v4
+        if: steps.pick.outputs.eps != ''
+        with: { node-version: "20", cache: npm, cache-dependency-path: motion/package-lock.json }
+      - name: Install Remotion (motion graphics)
+        if: steps.pick.outputs.eps != ''
+        run: cd motion && npm ci --no-audit --no-fund
       - name: Voice and edit
         if: steps.pick.outputs.eps != ''
         env:
@@ -61,6 +67,7 @@ jobs:
           for ep in ${{ steps.pick.outputs.eps }}; do
             [ -f "$ep/script.md" ] || continue
             python tools/make_voiceover.py "$ep/script.md" --voice "$VOICE" --lang "$LANG_CODE" --speed "$SPEED"
+            python tools/motion.py "$ep/script.md" || echo "::warning::Remotion failed, using stills"
             python tools/assemble.py "$ep/script.md"
             if [ "$SHORTS" = yes ] && [ -d "$ep/shorts" ]; then
               for s in "$ep"/shorts/*.md; do

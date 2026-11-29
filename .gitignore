@@ -5,3 +5,4 @@ vo_*/
 *.wav
 *.mp3
 out/
+episodes/*/motion/

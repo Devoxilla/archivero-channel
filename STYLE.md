@@ -102,12 +102,12 @@ per minute, a question for the comments around 40%, real sources at the end, no 
 - Last line sends viewers to the full episode: "... is in the episode linked below. Watch it now." The build adds an end card (darkened last picture, `End:` question, FULL VIDEO tag, triangle, TAP THE LINK BELOW) in its own 3 s silent tail AFTER the last spoken line (it never covers captions).
 - Each Short file has `Related video:` (set in YouTube Studio when uploading) and a pinned comment with the episode link.
 - Full-screen 9:16 pictures in `art_916/` (prompts in `shorts_916.md`).
-- Fast cuts: list 3-6 pictures per Short scene (`{art: S12.5, S12.4, S19.3}`), about one per 2-3 s of narration. The build cuts to a new picture or a new framing at least every 1.8 s. `S10.1!` borrows a picture without its overlays.
+- Fast cuts: list 3-6 pictures per Short scene (`{art: S12.5, S12.4, S19.3}`), about one per 2-3 s of narration. The build cuts to a new picture or a new framing every 1-1.5 s (CUT_S 1.2). `S10.1!` borrows a picture without its overlays.
 
 ## Branding (Brinkman)
 - Channel name Brinkman, handle @brinkman, tagline "Every war starts at the brink." Files: branding/FINAL/ in the project folder; build copies in brand/ (logo_round.png, banner_1920.jpg).
 - Narration never names an old host; the intro is "Good evening, this is Brinkman..." and the outro "Next time on Brinkman...".
-- Long episodes end on a 12 s silent end screen (the banner, slow push-in) for YouTube's end-screen elements (lower half).
+- Long episodes end on a 15 s Remotion end screen (motion/src/EndScreen.tsx): a montage of the episode's pictures, BRINKMAN + tagline, two video slots and a subscribe circle laid out for YouTube's end-screen elements, with a music tail. Place the YouTube elements on the yellow frames.
 - Shorts end card shows the round Brinkman logo above FULL EPISODE / TAP THE LINK BELOW.
 - The 150 px watermark is set in YouTube Studio (Branding > Video watermark), not burned in.
 
@@ -136,3 +136,23 @@ Built by `tools/assemble.py` + `tools/polish.py` + `tools/doodle.py`; fonts ship
 - End: the last picture darkens, a two-line question (`End: LINE ONE | LINE TWO`), a yellow FULL VIDEO tag, a bouncing yellow triangle and TAP THE LINK BELOW.
 
 Not reproduced: the reference's hand-made explainer diagrams inside cards (we inset the shot's own picture instead) and its "source" citation tags (add a stamp if a number needs a source on screen).
+
+## Pacing and motion (default since 2026-11-29, Fahd: "each clip 1-2 s max, more footage, Remotion")
+
+- **No picture stays on screen longer than ~2 s.** `fast_cuts()` in tools/assemble.py splits every shot into pieces of
+  1.0-1.9 s (long videos LONG_CUT_S 1.6, Shorts CUT_S 1.2, uneven rhythm). Piece 1 is the shot's own picture, wide, with
+  its overlays; then it alternates between the shot's extra pictures and saliency-picked close-ups of the pictures.
+  No cut while a picture card is on screen; pins/arrows keep the wide picture.
+- **Extra pictures per episode:** `episodes/<EP>/extras.yaml` lists 2-4 extra prompts per shot (named S07_d2.jpg,
+  S07_d3.jpg...; `=Other.png` reuses a picture). Aim for about one new picture per 2 s of narration (EP003: 139 extras,
+  112 wide + 27 vertical for the shots the Shorts use). Make them free in Flow (Nano Banana 2.1).
+- **Animated footage:** ~15-20 Veo clips per episode (Flow, Veo 3.1 Lite, Frames mode from an existing picture, 10 credits
+  each, 8 s 720p). Save as art/<picture>.mp4 next to the picture; the build plays the clip instead of the still. Pick
+  action beats (jets, artillery, trains, ships, explosions, weather).
+- **Remotion motion graphics** (motion/, run by tools/motion.py before assemble in the build):
+  - Animated maps: a shot with `motion: {cam, beats}` in animation.yaml becomes a MapScene (war-room terrain, drawn LoC
+    and roads, pins, arrows, rings, dots, jets, big numbers; marked SIMPLIFIED MAP). Use one per chapter that has
+    geography.
+  - Chapter cards: every chapter opens on a 1.8 s "CHAPTER 0N" card with the title over its first picture.
+  - End screen: see Branding.
+- Shorts never fade to black at the end: the last cut runs straight into the end card.

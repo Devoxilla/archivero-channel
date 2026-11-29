@@ -1,0 +1,234 @@
+# EP003 extra cut-away pictures for the fast-cut edit (1 to 2 s per cut). tools/extras.py merges these into
+# animation.yaml as `also:` entries. A string starting with "=" reuses a picture that already exists in art/.
+# Everything else is a new Flow prompt (Nano Banana, 16:9), saved as art/<shot stem><n>.jpg.
+S01_a.png:
+  - "close-up of a weathered Ladakhi shepherd's face in a maroon wool cap, squinting, eyes widening in surprise, binoculars lowered, snowy peaks blurred behind"
+S01_b.png:
+  - "a high snowy ridge at dawn seen from far below, tiny dark figures and fresh stone walls on the crest, thin smoke from a hidden stove"
+S01_d.png:
+  - "close-up of a soldier's gloved hand gripping a frozen rope on an icy rock face at night, a head torch beam, snowflakes"
+S01_e.png:
+  - "a split desert horizon at dusk, two distant towers of dust and smoke rising on the left and on the right, empty sand between them, silence"
+S01_f.png:
+  - "=S10_e.png"
+HOST_desk.png:
+  - "=S02_b.png"
+  - "=S04_a.png"
+S02_b.png:
+  - "close-up of old black and white photographs of snowy Himalayan peaks and mountain soldiers spread across a wooden desk under a warm lamp, a magnifying glass"
+S02_c.png:
+  - "a jubilant crowd of soldiers in olive-green uniforms cheering on a snowy summit in 1999, rifles raised, sunrise"
+HOST_map.png:
+  - "=S03_b.png"
+S03_a.png:
+  - "a crowded railway platform in 1947 India, families with bundles and trunks boarding an overcrowded steam train, dust and sunlight"
+  - "close-up of an old map of the Himalayan mountains on parchment with a red pencil and a brass compass lying on it, no words or labels"
+  - "artillery smoke over a green Kashmir valley in 1965, soldiers in old helmets running along a stone wall, poplar trees"
+S03_b.png:
+  - "aerial view of snowy jagged ridges with a faint dashed line of tiny army posts running along the crest, wind blowing snow, no words"
+  - "close-up of a soldier of 1999 in a fur-lined parka standing at a frozen sandbag post, breath steaming, a vast white mountain wall behind"
+  - "=S03_c.png"
+S03_c.png:
+  - "close-up of two fountain pens resting on a signed treaty document on a polished table, the text blurred into soft grey bars, no readable letters"
+  - "a colonial hill station town of the 1970s on a forested mountainside in the clouds, old stone government buildings, cars on a winding road"
+S03_d.png:
+  - "a thermometer covered in frost hanging on an icy wooden post, the needle far below zero, a blizzard behind, no numbers readable"
+  - "a small mountain town in a wide treeless valley under heavy snow, flat-roofed stone houses, smoke from chimneys, giant white peaks around it"
+S03_e.png:
+  - "close-up of the wheels and canvas side of an olive army truck on a narrow gravel mountain road at the edge of a sheer drop, dust"
+  - "a lonely mountain highway climbing towards a high snowy pass, a convoy of tiny trucks, prayer flags on poles by the road, deep blue sky"
+S04_a.png:
+  - "close-up of a soldier in a white snow suit and goggles crossing a crevasse on an aluminium ladder above a blue ice abyss"
+S04_b.png:
+  - "a vast glacier seen from a helicopter window, ice ridges stretching to the horizon, the window frame and a gloved hand in the foreground"
+S04_c.png:
+  - "soldiers in white snow suits jumping out of a helicopter into deep snow, rotor wash blasting powder snow, packs thrown down"
+S04_d.png:
+  - "a tiny igloo-like army shelter of fibreglass half buried in snow on an ice ridge, a soldier with frosted beard peering out, storm"
+S04_e.png:
+  - "close-up of a relief model of snowy mountains on a table, a pointer stick touching one ridge, small red and blue pins, dim lamp light"
+S05_a.png:
+  - "a desert observation bunker with men in khaki and hard hats watching through binoculars as a huge cloud of dust rises far away, 1998"
+S05_b.png:
+  - "a barren brown mountain range in Balochistan with a tall cloud of white dust rolling down its slopes, a tiny jeep on a dirt track watching"
+S05_c.png:
+  - "=S05_c2.jpg"
+S05_d.png:
+  - "close-up of a hand stamping a thick document with a red rubber stamp in a bureaucratic office, stacks of files, the paper text blurred into soft grey bars"
+S05_e.png:
+  - "two generals in silhouette facing each other across a dark table, a single hanging lamp between them, tension, no faces visible"
+S06_a.png:
+  - "inside a white passenger bus of 1999, seats with lace covers, marigold garlands, a road and border gate seen through the windscreen, warm light"
+  - "a road border crossing gate opening, two lines of ceremonial guards in tall turbans and plumes standing at attention, crowds behind"
+S06_b.png:
+  - "a crowd waving and cheering along a dusty road lined with banners and marigold garlands as a white bus passes, sunny day, banners blank"
+S06_c.png:
+  - "press photographers crowding with old film cameras and flashes outside a grand red sandstone building with Mughal arches"
+S06_d.png:
+  - "a white dove flying over a red sandstone fort at sunset, kites in the sky"
+S06_e.png:
+  - "close-up of boot prints in fresh deep snow on a moonlit ridge leading up into darkness, a dropped glove"
+S07_a.png:
+  - "soldiers in white and grey snow camouflage resting in a stone shelter at night around a tiny stove, steam from metal mugs, faces lit orange"
+S07_b.png:
+  - "close-up of a machine gun on a stone wall pointing down at a deep valley, ammunition boxes, snow, a thin road visible far below"
+S07_c.png:
+  - "a general's peaked cap, swagger stick and leather gloves lying on a map table in a dark headquarters office, a desk lamp"
+S07_d.png:
+  - "a narrow mountain highway seen through the sights of binoculars from a high ridge, tiny army trucks far below, a circular vignette"
+  - "an artillery shell bursting beside a mountain highway, a truck braking, rocks and dust flying"
+S07_e.png:
+  - "a ringing old telephone on a polished desk in a dim government office at night, a closed file with a red ribbon beside it"
+S08_a.png:
+  - "two yaks grazing on a rocky mountain slope at morning, prayer flags on a cairn, a snowy ridge above with tiny shapes of stone bunkers"
+S08_b.png:
+  - "close-up of an Indian Army patrol leader of 1999 in a woollen cap and olive jacket looking up at a ridge through binoculars, worried"
+S08_c.png:
+  - "a lonely snowy ridge at night with a red signal flare hanging in the sky, long shadows, silence"
+S08_d.png:
+  - "close-up of a hand placing red pins one after another on a big mountain map on a tent wall, lantern light, no words on the map"
+S08_e.png:
+  - "a long line of snowy mountain ridges at dusk with dozens of small campfires and stone bunkers dotted along the crests, seen from a valley"
+S09_a.png:
+  - "close-up of a row of news microphones with blank foam covers on a podium, camera flashes, a press room in 1999"
+S09_b.png:
+  - "a wall of old television screens in a broadcast control room showing snowy mountains and smoke, technicians in silhouette"
+S09_c.png:
+  - "close-up of a fax machine printing out pages in a busy newsroom at night, the paper text blurred into soft grey bars, a coffee mug"
+S09_d.png:
+  - "a telephone pole with cables stretching over a dark city at night, one line glowing as if carrying a signal, stars"
+S10_a.png:
+  - "close-up of a defender's eyes and woollen balaclava behind a stone wall on a summit, snow on the eyebrows, looking down"
+  - "a winding mountain highway with tiny trucks seen from a very high summit, explosions of shells along the road, deep valley"
+S10_b.png:
+  - "close-up of a soldier's boots slipping on loose scree on a steep slope at night, stones tumbling away into darkness"
+S10_c.png:
+  - "a soldier breathing hard with an icy scarf over his mouth, frost on his eyelashes, a summit far above in the moonlight"
+  - "close-up of frostbitten fingers wrapped in bandages next to a field medical kit in a snow-covered tent, lantern light"
+S10_d.png:
+  - "a sheer brown rock face rising into the clouds with tiny soldiers spread out on it, scale like ants, dramatic upward angle"
+  - "a pair of tired soldiers resting behind a single boulder on a bare slope at night, rifles across their knees, the summit above"
+S10_e.png:
+  - "a long column of soldiers with heavy packs walking up a narrow snowy trail at night, head torches off, moonlight on the snow"
+S11_a.png:
+  - "close-up of a fighter pilot of 1999 in a helmet and oxygen mask in a cockpit, snowy peaks reflected in the visor"
+  - "ground crew in overalls loading bombs onto a jet fighter at a mountain air base at dawn, snowy peaks behind"
+S11_b.png:
+  - "two fighter jets banking hard between towering snowy peaks, vapour trails, a deep valley below"
+S11_c.png:
+  - "an orange parachute drifting down over snowy mountains, a smoking wreck far below, a tiny figure hanging from it"
+  - "a soldier on a snowy ridge firing a shoulder-held missile launcher upward, a white smoke trail curving into the sky"
+S11_d.png:
+  - "close-up of a laser-guided bomb under a jet wing high above the clouds, the Himalayas far below"
+  - "a precise explosion hitting a supply dump of crates on a remote snowy ridge, seen from far above through a targeting view"
+S11_e.png:
+  - "close-up of the bow of a grey warship cutting through rough waves, sailors in blue on deck with binoculars, sunset"
+S11_f.png:
+  - "soldiers digging trenches along a field of yellow mustard flowers on a flat plain, tanks behind, hazy sky"
+  - "a long military train carrying tanks on flat wagons across a flat plain at sunset"
+HOST_lamp.png:
+  - "=S05_e.png"
+  - "=S01_e.png"
+  - "=S11_f.png"
+  - "=S01_c.png"
+S13_a.png:
+  - "a small mountain town with flat roofs below a towering rocky ridge, shells bursting on the ridge top, people on the road looking up"
+S13_b.png:
+  - "close-up of an Indian soldier of 1999 in a green helmet pressed against a rock, shouting into a field radio handset, snow and dust falling"
+  - "a ridge at night lit by flares and tracer fire streaming down the slope, silhouettes of soldiers crawling between rocks"
+S13_c.png:
+  - "close-up of gunners loading a big brass shell into the breech of a howitzer, faces strained, smoke, snowy mountains behind"
+  - "a huge shell explosion on a rocky mountain summit seen from the valley, a fireball and a column of black smoke"
+S13_d.png:
+  - "exhausted soldiers sitting on a captured ridge among broken stone bunkers at sunrise, sharing water, smoke drifting"
+  - "a convoy of trucks moving again along a valley road below a quiet smoking ridge, soldiers waving from the trucks"
+S13_e.png:
+  - "close-up of a soldier's hand picking up a hot empty brass shell casing from a huge pile, steam rising in the cold"
+  - "a line of howitzers firing in sequence in a narrow valley at night, each muzzle flash lighting the snow"
+S14_a.png:
+  - "close-up of headphones on a desk next to a radio receiver with glowing dials, a hand writing notes, the notes blurred into soft grey bars"
+S14_b.png:
+  - "a telephone cable stretching across a map of Asia at night like a glowing thread between two dots, no words or labels, dark background"
+S14_c.png:
+  - "journalists in a crowded press room holding up small cassette recorders, camera flashes, an empty podium"
+S14_d.png:
+  - "close-up of a cassette tape being pushed into an old cassette player by a hand in a suit sleeve"
+S15_a.png:
+  - "lightning striking above dark snowy peaks at night, the storm clouds forming a towering column shape, ominous"
+S15_b.png:
+  - "close-up of a microphone on a podium under a harsh spotlight, darkness all around, dust in the light beam"
+S15_c.png:
+  - "a grainy satellite photograph of a desert valley with tiny vehicles and tents, crosshair marks drawn on it, no words or numbers"
+S15_d.png:
+  - "a dark intelligence operations room with analysts in silhouette in front of big glowing screens of satellite images, no readable text"
+S15_e.png:
+  - "a heavy report on a desk lit by a green lamp, a hand turning a page, the text blurred into soft grey bars, night window"
+S16_a.png:
+  - "close-up of a row of diplomats in suits seen from behind raising their hands in a vote at a big round table, no faces"
+  - "a busy diplomatic corridor with officials in suits walking fast carrying folders, flags on stands with no designs, marble floor"
+S16_b.png:
+  - "=S03_b.png"
+  - "=S07_d.png"
+S16_c.png:
+  - "a single empty chair in a big empty conference hall with rows of empty seats, a spotlight on it"
+S16_d.png:
+  - "close-up of a hand picking up a red telephone receiver in a dark office, only the sleeve and hand visible"
+  - "a military officer in a dark office talking on a telephone, seen only as a silhouette against window blinds"
+S17_a.png:
+  - "soldiers in olive green pulling a comrade up over the edge of a rocky summit at dawn, smoke and snow"
+S17_b.png:
+  - "a towering rocky mountain peak at night lit by flares, shell bursts on its slopes, a small town below in the dark"
+S17_c.png:
+  - "close-up of a climber's face in goggles and a snowy scarf looking upward, a rope over his shoulder, tracer light reflecting in the goggles"
+S17_d.png:
+  - "close-up of empty cartridge cases and a machine gun in a stone bunker covered with snow, smoke drifting"
+S17_e.png:
+  - "a military award ceremony on a parade ground, soldiers in dress uniform standing in rows, a band, mountains behind"
+S18_a.png:
+  - "a snowy slope with smoke and flares at dusk, a line of soldiers in snow camouflage advancing behind their leader, seen from far away"
+S18_b.png:
+  - "a coffin draped with a plain white cloth being carried by soldiers across a snowy airstrip, mountains behind, solemn"
+S18_c.png:
+  - "close-up of two hands clasping, a wounded soldier being pulled to safety behind rocks, snow and smoke"
+S18_d.png:
+  - "a small candle burning in front of a framed photograph left on a stone memorial, the photo blurred, snow falling"
+S19_a.png:
+  - "a motorcade of black cars and police motorcycles driving down a wide Washington avenue at dusk, fireworks above"
+S19_b.png:
+  - "close-up of two coffee cups and a closed folder on a low table between two armchairs, afternoon light, the room quiet"
+  - "advisers in suits waiting in a corridor outside a closed door, seen from behind, a clock on the wall"
+S19_c.png:
+  - "=S15_c.png"
+S19_d.png:
+  - "close-up of a typed statement on a table being signed, the text blurred into soft grey bars, a fountain pen, fireworks reflected"
+S19_e.png:
+  - "a jet airliner taking off into a dark night sky over city lights"
+S20_a.png:
+  - "close-up of a soldier in snow camouflage looking back over his shoulder at an empty bunker on a ridge, sad and tired"
+S20_b.png:
+  - "close-up of a soldier in an olive helmet smiling with relief, snow on his shoulders, a sunrise behind"
+S20_c.png:
+  - "close-up of a bugler playing at sunset on a mountain, the bugle shining, snowy peaks behind"
+S20_d.png:
+  - "a mother and child seen from behind standing by a grave covered with flowers on a mountain slope, evening light"
+S20_e.png:
+  - "villagers sweeping rubble from a damaged mountain street, shell holes in walls, children watching, dust in sunlight"
+S20_f.png:
+  - "a parade ground with marching soldiers in dress uniform and a crowd applauding, mountains behind, sunny day"
+S21_a.png:
+  - "close-up of an airliner cockpit at night, pilots in silhouette, fuel gauges glowing, city lights below the window"
+S21_b.png:
+  - "close-up of soldiers' boots and rifles at a barricade in front of a government building gate at night, headlights"
+S21_c.png:
+  - "close-up of a thick report being stamped and closed, its pages blurred into soft grey bars, a pen and glasses beside it"
+S21_d.png:
+  - "a thermal-camera style view of a snowy ridge at night showing a few glowing figures, grainy, monitor frame, no numbers"
+S21_e.png:
+  - "=S05_e.png"
+S22_a.png:
+  - "=S03_a.png"
+  - "=S04_a.png"
+  - "=S06_a.png"
+S22_b.png:
+  - "=S01_e.png"
+  - "=S13_c.png"
