@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 43 done, plus 1 character references.
+109 pictures, 53 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -270,61 +270,61 @@ Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or wo
 an empty snowy mountain slope at dusk with scattered footprints leading up into mist, a lost woollen cap lying on a rock, silence, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_d.png  (S08, shot 4)
+### [x] S08_d.png  (S08, shot 4)
 
 ```
 Indian Army officers of 1999 in olive uniforms crowding around a map table in a tent, a field telephone, worried faces, lantern light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_e.png  (S08, shot 5)
+### [x] S08_e.png  (S08, shot 5)
 
 ```
 stylised flat cartoon relief map of the high Himalayan mountains of northern Kashmir and Ladakh seen from above, white snowy ridges and brown valleys, a winding river and one thin winding road along a valley, absolutely no words, no letters, no labels, no country borders, a red dashed line along the ridges with dozens of small red dots scattered across it along a long stretch, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_a.png  (S09, shot 1)
+### [x] S09_a.png  (S09, shot 1)
 
 ```
 an empty official podium with microphones in a press briefing room, a green and white curtain behind it, rows of journalists seen from behind, camera flashes, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_b.png  (S09, shot 2)
+### [x] S09_b.png  (S09, shot 2)
 
 ```
 another empty official podium with microphones in a different press briefing room, a saffron curtain behind it, journalists with notebooks seen from behind, camera flashes, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_c.png  (S09, shot 3)
+### [x] S09_c.png  (S09, shot 3)
 
 ```
 a cluttered newsroom of 1999 with bulky computer monitors, fax machines spewing paper and television screens showing snowy mountains, journalists on telephones, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_d.png  (S09, shot 4)
+### [x] S09_d.png  (S09, shot 4)
 
 ```
 close-up of an old telephone line junction box on a pole with tangled cables, a small recording device clipped to one wire, dramatic night light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S10_a.png  (S10, shot 1)
+### [x] S10_a.png  (S10, shot 1)
 
 ```
 looking down from a stone bunker on a snowy summit with a machine gun barrel in the foreground, a deep valley far below with a thin road and tiny trucks on it, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S10_b.png  (S10, shot 2)
+### [x] S10_b.png  (S10, shot 2)
 
 ```
 Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or woollen caps, snow goggles and heavy mountain jackets, carrying rifles, soldiers climbing a bare steep scree slope at night in the moonlight, heavy loads on their backs, no cover, a summit glowing faintly above, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S10_b2.jpg  (S10, shot 2)
+### [x] S10_b2.jpg  (S10, shot 2)
 
 ```
 Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or woollen caps, snow goggles and heavy mountain jackets, carrying rifles, exhausted soldiers resting behind boulders on a bare scree slope at night, breath steaming, one checking a rifle, stars above, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S10_c.png  (S10, shot 3)
+### [x] S10_c.png  (S10, shot 3)
 
 ```
 close-up of a soldier's gloved hands with frost on the fingers gripping a frozen rifle, icicles on the barrel, snow blowing, cold blue light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
