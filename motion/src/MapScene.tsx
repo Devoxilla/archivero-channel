@@ -213,7 +213,7 @@ export const MapScene: React.FC<{seconds: number; beats: Beat[]; cam?: any[]; bg
         if (!b.tag || !on(b)) return null;
         const k = pop(b);
         return (
-          <div key={'t' + i} style={{position: 'absolute', left: 70, top: 70 + (b.row || 0) * 88,
+          <div key={'t' + i} style={{position: 'absolute', left: 70, top: 110 + (b.row || 0) * 88,
             transform: `translateX(${(1 - k) * -500}px)`}}><Tag text={b.tag} size={50} bg={b.red ? RED : undefined}
             color={b.red ? '#fff' : undefined} /></div>
         );

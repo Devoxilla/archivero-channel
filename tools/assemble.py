@@ -308,6 +308,8 @@ def fast_cuts(shots, seconds, max_s=CUT_S, extras=False, vertical=False):
             n_cut += 1
             continue
         pieces = _pieces(dur, max_s, n_cut)
+        shot = dict(shot, items=[dict(it, out=min(it.get("out", 1.01), it.get("in", 0) + CARD_MAX_S / max(dur, 0.1)))
+                                 if doodle.is_card(it) else it for it in shot.get("items", [])])
         cards = [(it.get("in", 0) * dur, it.get("out", 1.01) * dur) for it in shot.get("items", []) if doodle.is_card(it)]
         merged = []
         for a0, b0 in pieces:  # no cut while a picture card is on screen: the card is the visual change
@@ -369,6 +371,7 @@ def fast_cuts(shots, seconds, max_s=CUT_S, extras=False, vertical=False):
 
 
 CHAPTER_CARD_S = 1.8
+CARD_MAX_S = 2.0  # a picture card leaves the screen after 2 s so the cuts go on
 
 
 def with_chapter_card(shots, seconds, clip: Path):

@@ -997,6 +997,8 @@ def moving_picture(shot, tt, dur, frame, size=None, path_key="_img_path"):
             shot["move"] = "push"
     else:
         im = picture(shot.get(path_key), shot.get("prompt", ""), size)
+    if clip and shot.get("nocut"):  # motion graphics (Remotion) are framed already: show the whole frame
+        return im.resize((FW, FH), Image.BILINEAR)
     bw, bh = im.size
     k = ease(tt / max(dur, 0.01)) if shot.get("ease", True) else tt / max(dur, 0.01)
     mv = shot.get("move", "push")
