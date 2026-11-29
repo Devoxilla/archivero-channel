@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 72 done, plus 1 character references.
+109 pictures, 73 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -444,7 +444,7 @@ a pile of audio cassette tapes and printed transcripts on a table at a crowded p
 diplomats in suits in a large embassy room listening intently to a cassette player on a table, seen from behind, serious faces in profile, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S15_a.png  (S15, shot 1)
+### [x] S15_a.png  (S15, shot 1)
 
 ```
 a dark sky over the Himalayas with the faint ghostly shape of a mushroom cloud drawn in the clouds above snowy peaks, ominous mood, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
