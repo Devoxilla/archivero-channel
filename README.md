@@ -25,7 +25,10 @@ Everything here is free: GitHub Actions (free minutes on private repos: 2,000/mo
 ```
 pip install kokoro soundfile pillow   # plus ffmpeg; Windows: also install espeak-ng
 python tools/make_voiceover.py episodes/EP001-korean-war/script.md
+(cd motion && npm ci)                 # once: Remotion (Node 18+)
+python tools/motion.py episodes/EP001-korean-war/script.md   # animated maps, chapter cards, end screen
 python tools/assemble.py episodes/EP001-korean-war/script.md
+python tools/extras.py episodes/EP001-korean-war   # prompts for the extra cut-away pictures in extras.yaml
 python tools/shotlist.py episodes/EP001-korean-war
 python tools/new_episode.py "How the KGB Worked From the Inside"
 pytest -q
@@ -34,5 +37,7 @@ pytest -q
 ## Layout
 - `episodes/` one folder per episode: script, shot list, publish sheet, `art/`, `shorts/`
 - `templates/` script and checklist templates
+- `motion/` Remotion project (MapScene, ChapterCard, EndScreen); `tools/motion.py` renders it in the build
+- `episodes/<EP>/extras.yaml` extra pictures per shot for the 1-2 s fast cuts (see STYLE.md, Pacing and motion)
 - `tools/` voiceover, automatic edit (assemble), thumbnail, new-episode and analytics scripts
 - `analytics/` weekly CSV snapshots

@@ -206,11 +206,16 @@ def test_polish_words_chunks_and_ass(tmp_path):
     assert timed[1] == ("came", 0.5, 0.8)
     chunks = polish.caption_chunks(words)
     assert all(1 <= len(c) <= 3 for c in chunks) and sum(len(c) for c in chunks) == 9
-    busy = [(0.0, 10.0, 900.0)]
-    ass = (polish.write_ass(words, tmp_path / "c.ass", busy=busy)).read_text()
-    assert "\\pos(960,878)" in ass and "&H00D7FF&" in ass  # stepped above the stamp, active word in yellow
+    busy = [(10.0, 20.0, 900.0)]
+    late = [(w, a + 10, b + 10) for w, a, b in words]  # after the cold open
+    ass = (polish.write_ass(late, tmp_path / "c.ass", busy=busy, chapters=[(0.0, "Intro"), (10.0, "The War")],
+                            total=20.0)).read_text()
+    assert "\\pos(960,878)" in ass and "&H1FD2FF&" in ass  # stepped above the stamp, active word in yellow
+    assert "Anton" in ass and "01{\\c&HFFFFFF&}  THE WAR" in ass  # chapter tag
+    hook = polish.write_ass(words, tmp_path / "h.ass").read_text()
+    assert "\\pos(960,610)" in hook  # cold open: big centred captions
     vert = polish.write_ass(words, tmp_path / "v.ass", vertical=True).read_text()
-    assert "PlayResX: 1080" in vert and "\\pos(540,1520)" in vert
+    assert "PlayResX: 1080" in vert and "\\pos(540,1250)" in vert
 
 
 def test_polish_busy_bands():

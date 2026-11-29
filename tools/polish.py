@@ -8,7 +8,8 @@ Everything is generated here, offline and free: no sound libraries, no paid APIs
   pings for map pins, soft swishes on cuts, ambience beds picked from each picture's prompt
   (wind, rain, sea, battle, fire, crowd, factory), and the real sound of Flow/Veo clips.
 - Music: a slow dark synth pad, one chord per scene, ducked under the narration.
-- Captions: 1-3 words at a time, bold caps, the spoken word in yellow (ASS karaoke, burned in).
+- Captions: 3-4 words at a time (Shorts 2-3), Anton caps, the spoken word in yellow (ASS karaoke, burned in).
+- Premium look (see STYLE.md): chapter tag, progress bar, grain and vignette, glitch transitions.
 """
 import json
 import math
@@ -21,8 +22,8 @@ import numpy as np
 
 SR = 44100
 FPS = 25
-TRANSITIONS = ["zoom", "whip", "flash", "whip"]  # cycled over scene changes
-TRANS_FRAMES = {"zoom": (5, 7), "whip": (5, 6), "flash": (3, 6), "dip": (12, 12)}  # (exit, entry)
+TRANSITIONS = ["whip", "glitch", "zoom", "whip", "glitch", "flash"]  # cycled over scene changes
+TRANS_FRAMES = {"zoom": (5, 7), "whip": (5, 6), "flash": (3, 6), "dip": (12, 12), "glitch": (4, 5)}  # (exit, entry)
 
 # ---------------------------------------------------------------- transitions (frame level)
 
@@ -50,6 +51,18 @@ def apply_transition(img, kind, side, k):
         out = img.resize((w, h), Image.BILINEAR, box=((w - cw) / 2, (h - ch) / 2, (w + cw) / 2, (h + ch) / 2))
         out = out.filter(ImageFilter.GaussianBlur(6 * a))
         return Image.blend(out, Image.new("RGB", img.size, (255, 255, 255)), 0.25 * a) if side == "in" else out
+    if kind == "glitch":  # RGB split + sliced rows shifted sideways, like a tape glitch
+        arr = np.asarray(img).copy()
+        off = max(2, int(w * 0.018 * a))
+        arr[..., 0] = np.roll(arr[..., 0], off, axis=1)
+        arr[..., 2] = np.roll(arr[..., 2], -off, axis=1)
+        rng = np.random.default_rng(int(k * 1000))
+        for _ in range(int(6 * a) + 1):
+            y0 = int(rng.integers(0, h - 8))
+            hh = int(rng.integers(6, max(8, h // 10)))
+            arr[y0:y0 + hh] = np.roll(arr[y0:y0 + hh], int(rng.integers(-w // 12, w // 12) * a), axis=1)
+        out = Image.fromarray(arr)
+        return Image.blend(out, Image.new("RGB", img.size, (255, 255, 255)), 0.12 * a)
     if kind == "whip":
         dx = int(w * 0.35 * a) * (-1 if side == "out" else 1)
         small = img.resize((w // 4, h // 4), Image.BILINEAR)
@@ -121,7 +134,10 @@ def sound_events(scene_plans, scene_starts, scene_lengths, kinds_in, art_dir=Non
                 ti = g0 + it.get("in", 0) * dur
                 if ti >= t0 + length or it.get("in", 0) < 0:
                     continue
-                if "label" in it:
+                if "label" in it and (it.get("card") or it.get("c") == "red"):
+                    ev.append({"t": ti, "kind": "cut"})  # card swoosh
+                    ev.append({"t": ti + 0.12, "kind": "pop"})
+                elif "label" in it:
                     ev.append({"t": ti, "kind": "pop"})
                 elif "stamp" in it:
                     ev.append({"t": ti, "kind": "type", "n": len(it["stamp"])})
@@ -214,6 +230,13 @@ def sfx(kind, rng):
         if kind == "trans_dip":
             out = body * 0.7 + tail
         return _norm(out, 0.95 if kind != "hit" else 0.8)
+    if kind == "trans_glitch":  # digital stutter: chopped bursts of filtered noise and a short square buzz
+        n = int(0.42 * SR)
+        t = np.arange(n) / SR
+        gate = (np.floor(t * 38) % 2 == 0).astype(np.float32)
+        buzz = np.sign(np.sin(2 * np.pi * 180 * t)) * 0.35
+        out = (_band(_noise(n, rng), 900, 6500) + buzz) * gate * _decay(n, 0.16)
+        return _norm(out, 0.7)
     if kind == "thud":
         n = int(0.6 * SR)
         t = np.arange(n) / SR
@@ -304,7 +327,7 @@ def bed(kind, n, rng):
 
 
 BED_GAIN = {"wind": 0.10, "rain": 0.09, "sea": 0.10, "battle": 0.16, "fire": 0.08, "crowd": 0.07, "factory": 0.08}
-SFX_GAIN = {"trans_whip": 0.32, "trans_zoom": 0.38, "trans_flash": 0.30, "trans_dip": 0.22, "cut": 0.10,
+SFX_GAIN = {"trans_glitch": 0.26, "trans_whip": 0.32, "trans_zoom": 0.38, "trans_flash": 0.30, "trans_dip": 0.22, "cut": 0.10,
             "pop": 0.22, "tick": 0.20, "boom": 0.34, "hit": 0.30, "ping": 0.16, "thud": 0.22}
 
 
@@ -539,26 +562,38 @@ def _clean(w):
     return re.sub(r"[{}\\]", "", w).upper()
 
 
-def write_ass(all_words, path, vertical=False, busy=()):
-    """Karaoke captions: the chunk on screen, the word being spoken in yellow, a small pop per chunk."""
+CAP_FONT = "Anton"
+HOOK_S = 7.0  # long episodes: big centred captions for the cold open, then the bottom band
+
+
+def write_ass(all_words, path, vertical=False, busy=(), chapters=(), total=0.0):
+    """Premium captions: Anton caps, white with a heavy black outline and drop shadow, the spoken word in yellow,
+    3-4 words at a time (Shorts: 2-3, mid-screen). Long episodes open with big centred captions and show the
+    current chapter as a small tag top-left. chapters = [(start_s, title)]."""
     W, H = (1080, 1920) if vertical else (1920, 1080)
-    size, outline, y = (84, 7, 1520) if vertical else (66, 6, 1000)
+    size, outline, y = (112, 7, 1250) if vertical else (84, 6, 1012)
     head = (f"[Script Info]\nScriptType: v4.00+\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 2\n\n"
             "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, "
             "BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, "
             "Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
-            f"Style: Cap,DejaVu Sans,{size},&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,1,0,0,0,100,100,1,0,1,"
-            f"{outline},3,2,60,60,40,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, "
+            f"Style: Cap,{CAP_FONT},{size},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,2,0,1,"
+            f"{outline},4,2,60,60,40,1\n"
+            f"Style: Chap,{CAP_FONT},34,&H00FFFFFF,&H00FFFFFF,&H00141414,&HC8141414,0,0,0,0,100,100,2,0,3,"
+            "8,0,7,30,30,30,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, "
             "MarginV, Effect, Text\n")
     lines = []
-    chunks = caption_chunks(all_words, 2 if vertical else 3, 16 if vertical else 22)
+    chunks = caption_chunks(all_words, 3 if vertical else 4, 18 if vertical else 26)
     for ci, ch in enumerate(chunks):
         c_end = ch[-1][2]
         nxt = chunks[ci + 1][0][1] if ci + 1 < len(chunks) else c_end + 0.6
         if nxt - c_end < 0.7:
             c_end = nxt  # no flicker between close chunks
+        hook = not vertical and ch[0][1] < HOOK_S
         tops = [top for a, b, top in busy if a < c_end and b > ch[0][1]]
         yy = y if not tops else max(560, int(min(tops)) - 22)  # step above overlays in the bottom band
+        if hook:
+            yy = 610
+        sz = "{\\fs118}" if hook else ""
         for wi, (w, s, e) in enumerate(ch):
             s0 = ch[0][1] if wi == 0 else s
             e0 = ch[wi + 1][1] if wi + 1 < len(ch) else c_end
@@ -566,10 +601,17 @@ def write_ass(all_words, path, vertical=False, busy=()):
                 continue
             parts = []
             for k, (x, _, _) in enumerate(ch):
-                parts.append("{\\c&H00D7FF&}" + _clean(x) + "{\\c&HFFFFFF&}" if k == wi else _clean(x))
-            pop = "{\\fscx112\\fscy112\\t(0,90,\\fscx100\\fscy100)}" if wi == 0 else ""
+                parts.append("{\\c&H1FD2FF&}" + _clean(x) + "{\\c&HFFFFFF&}" if k == wi else _clean(x))
+            pop = "{\\fscx115\\fscy115\\t(0,100,\\fscx100\\fscy100)}" if wi == 0 else ""
             lines.append(f"Dialogue: 0,{_ass_time(s0)},{_ass_time(e0)},Cap,,0,0,0,,"
-                         f"{{\\an2\\pos({W // 2},{yy})}}{pop}{' '.join(parts)}")
+                         f"{{\\an2\\pos({W // 2},{yy})}}{sz}{pop}{'  '.join(parts)}")
+    if chapters and not vertical:  # chapter tag top-left: "07  THE SHEPHERD", number in yellow
+        for i, (t0, name) in enumerate(chapters):
+            t1 = chapters[i + 1][0] if i + 1 < len(chapters) else total
+            if t0 < HOOK_S or t1 <= t0:
+                continue
+            lines.append(f"Dialogue: 1,{_ass_time(t0 + 0.3)},{_ass_time(t1)},Chap,,0,0,0,,"
+                         f"{{\\an7\\pos(34,30)\\fad(200,150)}}{{\\c&H1FD2FF&}}{i:02d}{{\\c&HFFFFFF&}}  {_clean(name)}")
     Path(path).write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
     return path
 
