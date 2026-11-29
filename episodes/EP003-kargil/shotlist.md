@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 13 done, plus 1 character references.
+109 pictures, 23 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -90,61 +90,61 @@ split picture, on the left a green flag-coloured mountain outpost with soldiers 
 a large old paper map of the Indian subcontinent spread on a table in 1947, a British officer's hand drawing a line on it with a red pencil, a teacup and papers, no readable words, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_a2.jpg  (S03, shot 1)
+### [x] S03_a2.jpg  (S03, shot 1)
 
 ```
 crowded refugee trains and bullock carts on a dusty plain in 1947, families with bundles, a sense of upheaval, hot sky, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_b.png  (S03, shot 2)
+### [x] S03_b.png  (S03, shot 2)
 
 ```
 stylised flat cartoon relief map of the high Himalayan mountains of northern Kashmir and Ladakh seen from above, white snowy ridges and brown valleys, a winding river and one thin winding road along a valley, absolutely no words, no letters, no labels, no country borders, a long red dashed line zig-zagging across the snowy ridges from the lower left to the upper right, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_c.png  (S03, shot 3)
+### [x] S03_c.png  (S03, shot 3)
 
 ```
 two delegations of officials in suits of 1972 signing documents at a long table in a grand hall in Simla, hill station architecture through tall windows, cameras flashing, faces seen from a distance, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_d.png  (S03, shot 4)
+### [x] S03_d.png  (S03, shot 4)
 
 ```
 jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep blue sky, bare brown rock and scree slopes, thin air, dramatic scale, a tiny abandoned stone army post with a snow-covered roof on a knife-edge ridge in a blizzard, nobody there, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_e.png  (S03, shot 5)
+### [x] S03_e.png  (S03, shot 5)
 
 ```
 a single narrow mountain highway winding along a deep valley under towering snowy cliffs, a long line of olive-green army trucks driving along it, dust, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_a.png  (S04, shot 1)
+### [x] S04_a.png  (S04, shot 1)
 
 ```
 an immense white glacier between jagged Himalayan peaks, crevasses and ice towers, a tiny row of soldiers on skis crossing it, blizzard light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_b.png  (S04, shot 2)
+### [x] S04_b.png  (S04, shot 2)
 
 ```
 stylised flat cartoon relief map of the high Himalayan mountains of northern Kashmir and Ladakh seen from above, white snowy ridges and brown valleys, a winding river and one thin winding road along a valley, absolutely no words, no letters, no labels, no country borders, an empty white area at the top right where the red dashed line stops and fades out, a blue arrow climbing onto the high glacier, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_c.png  (S04, shot 3)
+### [x] S04_c.png  (S04, shot 3)
 
 ```
 an army helicopter of the 1980s landing soldiers in heavy white snow suits on a high icy ridge, rotor blowing snow, deep blue sky, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_d.png  (S04, shot 4)
+### [x] S04_d.png  (S04, shot 4)
 
 ```
 two tiny army posts on opposite icy ridges facing each other across a glacier, each with a small flag, wind blowing snow between them, cold blue light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_e.png  (S04, shot 5)
+### [x] S04_e.png  (S04, shot 5)
 
 ```
 silhouettes of army officers in peaked caps studying a large relief model of snowy mountains on a table in a dim room, one finger pointing at a ridge, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
