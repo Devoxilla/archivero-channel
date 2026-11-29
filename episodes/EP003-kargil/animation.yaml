@@ -108,7 +108,7 @@ S03:
     move: static
     items:
       - {label: "LINE OF CONTROL", x: 960, y: 140, in: 0.15, c: red}
-      - {label: "1947 · 1965 · 1971", x: 960, y: 920, in: 0.5}
+      - {label: "1947 · 1965 · 1971", x: 960, y: 270, in: 0.5}
   - at: 0.44
     img: S03_c.png
     prompt: "two delegations of officials in suits of 1972 signing documents at a long table in a grand hall in Simla, hill station architecture through tall windows, cameras flashing, faces seen from a distance"
@@ -120,7 +120,7 @@ S03:
     prompt: "{peaks}, a tiny abandoned stone army post with a snow-covered roof on a knife-edge ridge in a blizzard, nobody there"
     move: push
     items:
-      - {label: "MINUS 40°", x: 1400, y: 180, in: 0.3}
+      - {label: "MINUS 40 DEGREES", x: 1400, y: 180, in: 0.3}
   - at: 0.8
     img: S03_e.png
     prompt: "a single narrow mountain highway winding along a deep valley under towering snowy cliffs, a long line of olive-green army trucks driving along it, dust"
@@ -162,7 +162,7 @@ S04:
 
 S05:
   - img: S05_a.png
-    prompt: "a flat sandy desert at dawn, the ground suddenly heaving upward in a huge dome of dust and sand, distant observation towers, eerie silence"
+    prompt: "a flat empty sandy desert at dawn with nothing built on it, the ground suddenly heaving upward in a huge dome of dust and sand, one plain steel lattice observation mast far away, no buildings, no temples, no people, eerie silence"
     move: push_shake
     jolts: [0.3]
     items:
@@ -179,12 +179,12 @@ S05:
     img: S05_c.png
     also:
       - img: S05_c2.jpg
-        prompt: "a cheering crowd in a city street at night in 1998 with fireworks in the sky, people dancing, seen from behind, plain buildings with no signs, no shop signs, no letters anywhere"
-    prompt: "split picture, on the left a cheering crowd in a city street at night with fireworks, on the right another cheering crowd in another city street with fireworks, both seen from a distance, mirror composition"
+        prompt: "a cheering crowd in a busy old South Asian city street at night in 1998, men in kurtas and shalwar kameez, women in saris and dupattas, fireworks and sweets, people dancing, seen from behind, plain buildings with no signs, no shop signs, no flags, no letters anywhere"
+    prompt: "split picture, on the left a cheering crowd in an old South Asian city street at night with fireworks, on the right another cheering South Asian crowd in another old city street with fireworks, people in kurtas, shalwar kameez and saris, both seen from a distance, mirror composition, no flags, no signs, no letters"
     move: static
   - at: 0.62
     img: S05_d.png
-    prompt: "a long empty table at a world summit with many small national desk flags, a heavy gavel coming down on a stack of papers, stern atmosphere, no readable words"
+    prompt: "a long empty table at a world summit with a row of small plain blue desk pennants with no designs, a heavy gavel coming down on a stack of papers, stern atmosphere, no national flags, no readable words"
     move: push
     items:
       - {label: "SANCTIONS ON BOTH", x: 960, y: 160, in: 0.3}
@@ -231,11 +231,11 @@ S07:
   - img: S07_a.png
     also:
       - img: S07_a2.jpg
-        prompt: "{pakistani}, carrying heavy loads of ammunition boxes and supplies up a steep snowy slope at night in a long line, breath steaming"
+        prompt: "{pakistani}, carrying heavy loads of ammunition boxes and supplies up a steep snowy slope at night in a long line, breath steaming, plain caps with no badges, no insignia, no stars, no flags"
     prompt: "{pakistani}, a small group trudging through deep snow towards a high ridge at dawn, heavy packs, wind whipping snow"
     move: pan_left
     items:
-      - {stamp: "WINTER 1998–99", in: 0.05}
+      - {stamp: "WINTER 1998-99", in: 0.05}
       - {label: "NORTHERN LIGHT INFANTRY", x: 960, y: 160, in: 0.3}
   - at: 0.22
     img: S07_b.png
@@ -363,13 +363,13 @@ S11:
       - {stamp: "OPERATION SAFED SAGAR · 26 MAY", in: 0.05}
   - at: 0.2
     img: S11_b.png
-    prompt: "{relief}, a thick red dashed line along the ridges, small jet silhouettes flying along the near side of it and a big bold stop barrier drawn along the line"
+    prompt: "{relief}, a thick red dashed line along the ridges, three small dark jet silhouettes flying along the near side of the line only, never crossing it"
     move: static
     items:
       - {label: "DO NOT CROSS THE LINE", x: 960, y: 140, in: 0.2, c: red}
   - at: 0.38
     img: S11_c.png
-    prompt: "a fighter jet trailing smoke falling between snowy mountain peaks, a parachute opening in the sky, a missile trail curling up from a ridge"
+    prompt: "a plain grey fighter jet with unmarked wings, no roundels and no national markings, trailing black smoke and falling between snowy Himalayan peaks, a pilot under an opening parachute, a missile trail curling up from a ridge"
     move: push_shake
     jolts: [0.3, 0.55]
     items:
@@ -493,7 +493,7 @@ S15:
     move: push
     items:
       - {label: "BRUCE RIEDEL (ACCOUNT)", x: 960, y: 160, in: 0.25}
-      - {label: "PAKISTAN DENIES IT", x: 960, y: 920, in: 0.55}
+      - {label: "PAKISTAN DENIES IT", x: 960, y: 270, in: 0.55}
 
 S16:
   - img: S16_a.png
@@ -570,7 +570,7 @@ S18:
     move: push
     items:
       - {label: "CAPT. VIKRAM BATRA", x: 960, y: 160, in: 0.25}
-      - {label: "AGE 24", x: 960, y: 920, in: 0.55}
+      - {label: "AGE 24", x: 960, y: 270, in: 0.55}
   - at: 0.75
     img: S18_d.png
     prompt: "two simple war memorials side by side at sunset on high mountain ground, each with flowers and candles, snowy peaks behind, peaceful and sombre"
@@ -601,7 +601,7 @@ S19:
     prompt: "fireworks bursting over the Washington Monument at night on the Fourth of July seen through a tall window, a typed statement on a table in the foreground blurred into grey bars, no people, no readable letters"
     move: push
     items:
-      - {title: "\"RESTORE THE", sub: "LINE OF CONTROL\"", y: 180, in: 0.2}
+      - {title: "BACK BEHIND THE LINE", sub: "WASHINGTON, 4 JULY 1999", y: 180, in: 0.2}
   - at: 0.88
     img: S19_e.png
     prompt: "a lone man in a dark suit seen from behind walking up the steps of an aircraft at night, briefcase in hand, wet tarmac reflecting lights"
@@ -631,7 +631,7 @@ S20:
     prompt: "a quiet mountain village cemetery with fresh graves under green flags, mourners seen from behind, rugged brown mountains, evening light"
     move: push
     items:
-      - {title: "PAKISTAN: 357–453", sub: "OFFICIAL COUNTS", y: 180, in: 0.15}
+      - {title: "PAKISTAN: 357-453", sub: "OFFICIAL COUNTS", y: 180, in: 0.15}
   - at: 0.72
     img: S20_e.png
     prompt: "a damaged stone house with a shell-holed roof in a small mountain village, villagers carrying belongings, dust in the air, both sides of a valley visible"

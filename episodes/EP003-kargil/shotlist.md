@@ -153,7 +153,7 @@ silhouettes of army officers in peaked caps studying a large relief model of sno
 ### [x] S05_a.png  (S05, shot 1)
 
 ```
-a flat sandy desert at dawn, the ground suddenly heaving upward in a huge dome of dust and sand, distant observation towers, eerie silence, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+a flat empty sandy desert at dawn with nothing built on it, the ground suddenly heaving upward in a huge dome of dust and sand, one plain steel lattice observation mast far away, no buildings, no temples, no people, eerie silence, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S05_b.png  (S05, shot 2)
@@ -165,19 +165,19 @@ a brown rocky mountain range in a barren desert, the whole mountain face turning
 ### [x] S05_c.png  (S05, shot 3)
 
 ```
-split picture, on the left a cheering crowd in a city street at night with fireworks, on the right another cheering crowd in another city street with fireworks, both seen from a distance, mirror composition, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+split picture, on the left a cheering crowd in an old South Asian city street at night with fireworks, on the right another cheering South Asian crowd in another old city street with fireworks, people in kurtas, shalwar kameez and saris, both seen from a distance, mirror composition, no flags, no signs, no letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S05_c2.jpg  (S05, shot 3)
 
 ```
-a cheering crowd in a city street at night in 1998 with fireworks in the sky, people dancing, seen from behind, plain buildings with no signs, no shop signs, no letters anywhere, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+a cheering crowd in a busy old South Asian city street at night in 1998, men in kurtas and shalwar kameez, women in saris and dupattas, fireworks and sweets, people dancing, seen from behind, plain buildings with no signs, no shop signs, no flags, no letters anywhere, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S05_d.png  (S05, shot 4)
 
 ```
-a long empty table at a world summit with many small national desk flags, a heavy gavel coming down on a stack of papers, stern atmosphere, no readable words, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+a long empty table at a world summit with a row of small plain blue desk pennants with no designs, a heavy gavel coming down on a stack of papers, stern atmosphere, no national flags, no readable words, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S05_e.png  (S05, shot 5)
@@ -225,7 +225,7 @@ Pakistani Army mountain soldiers of 1999 in white and grey snow camouflage smock
 ### [x] S07_a2.jpg  (S07, shot 1)
 
 ```
-Pakistani Army mountain soldiers of 1999 in white and grey snow camouflage smocks, woollen caps and goggles, carrying rifles, carrying heavy loads of ammunition boxes and supplies up a steep snowy slope at night in a long line, breath steaming, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+Pakistani Army mountain soldiers of 1999 in white and grey snow camouflage smocks, woollen caps and goggles, carrying rifles, carrying heavy loads of ammunition boxes and supplies up a steep snowy slope at night in a long line, breath steaming, plain caps with no badges, no insignia, no stars, no flags, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S07_b.png  (S07, shot 2)
@@ -351,13 +351,13 @@ an Indian Air Force MiG fighter jet of 1999 taking off from a mountain air base 
 ### [x] S11_b.png  (S11, shot 2)
 
 ```
-stylised flat cartoon relief map of the high Himalayan mountains of northern Kashmir and Ladakh seen from above, white snowy ridges and brown valleys, a winding river and one thin winding road along a valley, absolutely no words, no letters, no labels, no country borders, a thick red dashed line along the ridges, small jet silhouettes flying along the near side of it and a big bold stop barrier drawn along the line, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+stylised flat cartoon relief map of the high Himalayan mountains of northern Kashmir and Ladakh seen from above, white snowy ridges and brown valleys, a winding river and one thin winding road along a valley, absolutely no words, no letters, no labels, no country borders, a thick red dashed line along the ridges, three small dark jet silhouettes flying along the near side of the line only, never crossing it, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S11_c.png  (S11, shot 3)
 
 ```
-a fighter jet trailing smoke falling between snowy mountain peaks, a parachute opening in the sky, a missile trail curling up from a ridge, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+a plain grey fighter jet with unmarked wings, no roundels and no national markings, trailing black smoke and falling between snowy Himalayan peaks, a pilot under an opening parachute, a missile trail curling up from a ridge, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S11_d.png  (S11, shot 4)

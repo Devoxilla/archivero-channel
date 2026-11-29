@@ -143,7 +143,7 @@ Vertical 9:16 portrait composition for a phone screen, main subject in the middl
 ### [x] S11_c.png  (S11)
 
 ```
-Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: a fighter jet trailing smoke falling between snowy mountain peaks, a parachute opening in the sky, a missile trail curling up from a ridge, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
+Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: a plain grey fighter jet with unmarked wings, no roundels and no national markings, trailing black smoke and falling between snowy Himalayan peaks, a pilot under an opening parachute, a missile trail curling up from a ridge, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
 ```
 
 ### [x] S15_c.png  (S15)
