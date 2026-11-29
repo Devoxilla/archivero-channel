@@ -82,7 +82,7 @@ S02:
       - {title: "KARGIL 1999", sub: "THE HIGHEST WAR", y: 200, in: 0.1}
   - at: 0.55
     img: S02_c.png
-    prompt: "split picture, on the left a green flag-coloured mountain outpost with soldiers in olive green, on the right a white and green mountain outpost with soldiers in snow camouflage, a jagged snowy ridge dividing the two halves, balanced composition"
+    prompt: "split picture, on the left a small mountain outpost with soldiers in olive-green uniforms, on the right a small mountain outpost with soldiers in white snow camouflage, a jagged snowy ridge dividing the two halves, balanced composition, no flags"
     move: static
     items:
       - {label: "OPERATION VIJAY", x: 520, y: 160, in: 0.2}
@@ -97,7 +97,7 @@ S03:
     also:
       - img: S03_a2.jpg
         prompt: "crowded refugee trains and bullock carts on a dusty plain in 1947, families with bundles, a sense of upheaval, hot sky"
-    prompt: "a large old paper map of the Indian subcontinent spread on a table in 1947, a British officer's hand drawing a line on it with a red pencil, a teacup and papers, no readable words"
+    prompt: "a British official's hand drawing one long red pencil line across a large completely blank sheet of old parchment on a desk in 1947, a teacup and papers, the parchment blank with no map, no writing, no letters"
     move: push
     items:
       - {stamp: "1947", in: 0.05}
@@ -179,7 +179,7 @@ S05:
     img: S05_c.png
     also:
       - img: S05_c2.jpg
-        prompt: "a cheering crowd in a South Asian city street in 1998 with fireworks and sweets, people dancing, seen from behind, festive lights"
+        prompt: "a cheering crowd in a city street at night in 1998 with fireworks in the sky, people dancing, seen from behind, plain buildings with no signs, no shop signs, no letters anywhere"
     prompt: "split picture, on the left a cheering crowd in a city street at night with fireworks, on the right another cheering crowd in another city street with fireworks, both seen from a distance, mirror composition"
     move: static
   - at: 0.62
@@ -306,7 +306,7 @@ S09:
       - {label: "\"FREEDOM FIGHTERS\"", x: 960, y: 160, in: 0.3}
   - at: 0.3
     img: S09_b.png
-    prompt: "another empty official podium with microphones in a different press briefing room, a saffron curtain behind it, journalists with notebooks seen from behind, camera flashes"
+    prompt: "another empty official podium with microphones in a different press briefing room, a plain saffron-orange curtain behind it with no emblem, journalists with notebooks seen from behind, camera flashes"
     move: push
     items:
       - {label: "\"REGULAR TROOPS\"", x: 960, y: 160, in: 0.3}
@@ -444,7 +444,7 @@ S14:
       - {stamp: "NEW DELHI · 11 JUNE 1999", in: 0.05}
   - at: 0.25
     img: S14_b.png
-    prompt: "split picture, on the left a hotel room in Beijing at night with a phone on the bedside table and city lights through the window, on the right an army office in Rawalpindi with a phone on a desk, a glowing line connecting the two phones"
+    prompt: "split picture, on the left a hotel room in Beijing at night with a phone on the bedside table and city lights through the window, on the right an army office in Rawalpindi with a phone on a desk, a glowing line connecting the two phones, plain walls with no maps and no flags"
     move: static
     items:
       - {pin: "BEIJING", x: 480, y: 200, in: 0.15}
@@ -465,13 +465,13 @@ S14:
 
 S15:
   - img: S15_a.png
-    prompt: "a dark sky over the Himalayas with the faint ghostly shape of a mushroom cloud drawn in the clouds above snowy peaks, ominous mood"
+    prompt: "a dark stormy sky over snowy Himalayan peaks with the faint ghostly shape of a mushroom cloud formed by the clouds above them, no people, ominous mood"
     move: push
     items:
       - {title: "THE NUCLEAR SHADOW", y: 200, in: 0.2, c: red}
   - at: 0.25
     img: S15_b.png
-    prompt: "an empty microphone stand at a podium with a green and white flag behind it, harsh spotlight, dark room"
+    prompt: "an empty microphone stand at a wooden podium on a dark stage, harsh spotlight, dark curtains, no flags, no people"
     move: push
     items:
       - {label: "\"ANY WEAPON IN OUR ARSENAL\"", x: 960, y: 160, in: 0.25}
@@ -497,7 +497,7 @@ S15:
 
 S16:
   - img: S16_a.png
-    prompt: "a big round world summit table with many delegates seen from above, small national desk flags, papers, a glowing map of South Asia projected on a screen behind with a dashed line"
+    prompt: "a big round world summit table with many delegates seen from above, small national desk flags, papers, a big screen behind showing only white snowy mountain peaks, no maps"
     move: pull
     items:
       - {label: "G8 · USA · CHINA", x: 960, y: 160, in: 0.25}
@@ -528,7 +528,7 @@ S17:
       - {stamp: "POINT 5140 · 20 JUNE 1999", in: 0.05}
   - at: 0.2
     img: S17_b.png
-    prompt: "a huge pyramid-shaped snowy mountain peak towering over a small town in a valley, steep rock faces and ice gullies, dramatic clouds around the summit"
+    prompt: "a huge steep barren mountain of brown rock and snow towering over a dusty Himalayan valley, no trees, no village, bare scree slopes and ice gullies, a few army tents far below, dramatic clouds around the summit"
     flow: "Clouds drift across the huge peak, snow blows off its summit, small flashes of artillery burst on its slopes, very slow push-in."
     move: push
     items:
@@ -546,7 +546,7 @@ S17:
     jolts: [0.4, 0.7]
   - at: 0.8
     img: S17_e.png
-    prompt: "two military medals displayed side by side on dark velvet, on the left a bronze medal with a purple ribbon, on the right a gold crescent-and-star medal with a green ribbon, soft spotlight, no text"
+    prompt: "two military medals displayed side by side on dark velvet, on the left a round bronze medal with a purple ribbon and an abstract thunderbolt emblem, on the right a gold five-pointed star medal with a green ribbon and an abstract crescent emblem, no faces, no portraits, soft spotlight, no text"
     move: push
     items:
       - {label: "PARAM VIR CHAKRA", x: 560, y: 160, in: 0.2}
@@ -592,13 +592,13 @@ S19:
       - {label: "CLINTON AND SHARIF", x: 960, y: 160, in: 0.25}
   - at: 0.5
     img: S19_c.png
-    prompt: "a closed thick briefing folder with a red diagonal stripe lying on a coffee table between two armchairs, a hand resting on it, no readable words"
+    prompt: "close-up of a closed thick briefing folder with a red diagonal stripe on a low coffee table, a hand in a dark suit sleeve resting on it, only the hand visible, no faces, no readable words"
     move: push
     items:
       - {label: "THE NUCLEAR QUESTION", x: 960, y: 160, in: 0.3, c: red}
   - at: 0.72
     img: S19_d.png
-    prompt: "fireworks bursting over the Washington Monument at night on the Fourth of July, a typed statement on a table in the foreground blurred into grey bars, no readable letters"
+    prompt: "fireworks bursting over the Washington Monument at night on the Fourth of July seen through a tall window, a typed statement on a table in the foreground blurred into grey bars, no people, no readable letters"
     move: push
     items:
       - {title: "\"RESTORE THE", sub: "LINE OF CONTROL\"", y: 180, in: 0.2}
@@ -622,7 +622,7 @@ S20:
       - {stamp: "26 JULY 1999", in: 0.05}
   - at: 0.36
     img: S20_c.png
-    prompt: "rows of rifles planted upright with helmets on top at a solemn military memorial ceremony in the mountains, a bugler, snowy peaks behind"
+    prompt: "rows of rifles planted upright with helmets on top at a solemn military memorial ceremony in the mountains, a bugler, snowy peaks behind, no flags"
     move: push
     items:
       - {title: "INDIA: 527 KILLED", sub: "1,363 WOUNDED", y: 180, in: 0.15}
@@ -656,13 +656,13 @@ S21:
     also:
       - img: S21_b2.jpg
         prompt: "soldiers climbing over the gate of a television station compound at night, searchlights, a van parked outside"
-    prompt: "army trucks and soldiers taking positions outside a white government building at night, soldiers at the gate, streetlights, tense"
+    prompt: "army trucks and soldiers taking positions outside a modern white government office building with tall columns and a fountain at night, soldiers at the gate, streetlights, tense, no flags, not the White House"
     move: push
     items:
       - {title: "COUP", sub: "THE ARMY TAKES OVER", y: 200, in: 0.2, c: red}
   - at: 0.45
     img: S21_c.png
-    prompt: "a long committee table piled high with thick reports and files, a few officials in suits seen from behind reading, desk lamps, a big map on the wall"
+    prompt: "a long committee table piled high with thick reports and files, a few officials in suits seen from behind reading, desk lamps, a big relief painting of snowy mountains on the wall with no borders or labels"
     move: push
     items:
       - {label: "KARGIL REVIEW COMMITTEE", x: 960, y: 160, in: 0.25}
@@ -683,7 +683,7 @@ S22:
   - img: S22_a.png
     also:
       - img: S22_a2.jpg
-        prompt: "{peaks}, a quiet army post on a ridge at dusk with a single flag and a lit window, stars appearing above"
+        prompt: "{peaks}, a quiet army post on a ridge at dusk with a lit window, no flags, stars appearing above"
     prompt: "{peaks}, sunset over the high ridges, a long thin dashed line of tiny posts and fences running along the crest into the distance, peaceful but tense"
     move: pan_right
     items:
