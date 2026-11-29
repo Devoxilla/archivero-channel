@@ -61,7 +61,7 @@ jobs:
               total=$((total + made))
               python tools/shotlist.py "$ep"
               git add "$ep" && git commit -qm "Art: $made pictures for $EP [skip ci]"
-              git pull -q --rebase origin main && git push -q
+              git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"
             fi
             [ "$left" = "0" ] && break
             [ "$made" = "0" ] && { echo "No progress this round, stopping."; break; }
