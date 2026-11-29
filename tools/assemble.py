@@ -370,7 +370,100 @@ def end_screen(final, tmp):
     return final
 
 
-def end_card(img, life):
+FONTS = BRAND / "fonts"
+
+
+def chapter_marks(chapters):
+    """['1:14 A Line on a Map', ...] -> [(74.0, 'A Line on a Map'), ...]"""
+    out = []
+    for c in chapters:
+        stamp, name = c.split(" ", 1)
+        secs = 0
+        for part in stamp.split(":"):
+            secs = secs * 60 + int(part)
+        out.append((float(secs), name))
+    return out
+
+
+def finish_filter(ass, total, vertical, marks=()):
+    """Final look (premium edit): karaoke captions, light film grain and vignette, and a thin yellow progress bar
+    (bottom of a long episode, with a white tick at each chapter; top of a Short)."""
+    W, H = (1080, 1920) if vertical else (1920, 1080)
+    bh = 10 if vertical else 8
+    by = 0 if vertical else H - bh
+    chain = [f"[0:v]ass={ass}:fontsdir={FONTS},noise=alls=5:allf=t,vignette=angle=PI/7",
+             f"drawbox=x=0:y={by}:w={W}:h={bh}:color=black@0.55:t=fill"]
+    for t in marks:
+        if 0 < t < total:
+            chain.append(f"drawbox=x={int(W * t / total)}:y={by}:w=3:h={bh}:color=white@0.8:t=fill")
+    vf = ",".join(chain) + "[base];"
+    vf += f"color=c=0xFFD21F:s={W}x{bh}:r={FPS}[bar];"
+    vf += f"[base][bar]overlay=x='-W+W*t/{total:.3f}':y={by}:shortest=1:eval=frame[vout]"
+    return vf
+
+
+def hook_lines(script: Path):
+    """Short hook title: 'Hook: LINE ONE | LINE TWO' in the Short's .md, else the start of its title."""
+    txt = script.read_text(encoding="utf-8")
+    m = re.search(r"^Hook:\s*(.+)$", txt, re.M)
+    if m:
+        return [x.strip().upper() for x in m.group(1).split("|")][:2]
+    words = short_title(script).upper().split()
+    return [" ".join(words[:3]), " ".join(words[3:6])] if len(words) > 3 else [" ".join(words)]
+
+
+def end_question(script: Path):
+    m = re.search(r"^End:\s*(.+)$", script.read_text(encoding="utf-8"), re.M)
+    return [x.strip().upper() for x in (m.group(1) if m else "WANT THE | WHOLE STORY?").split("|")][:2]
+
+
+HOOK_TITLE_S = 2.8  # Shorts: the hook title sits at the top for the first seconds
+
+
+def draw_two_lines(d, lines, y, size, room=960):
+    """White first line, yellow second line, Anton with a heavy outline (Shorts hook / end question)."""
+    import doodle
+    for i, ln in enumerate(lines):
+        sz = int(min(size, size * room / max(1.0, doodle.font(size).getlength(ln))))
+        d.text((540 + 5, y + i * size * 1.02 + 7), ln, font=doodle.font(sz), fill=(0, 0, 0), anchor="mm",
+               stroke_width=max(4, sz // 14), stroke_fill=(0, 0, 0))
+        d.text((540, y + i * size * 1.02), ln, font=doodle.font(sz), fill=(255, 255, 255) if i == 0 else doodle.YELLOW,
+               anchor="mm", stroke_width=max(4, sz // 14), stroke_fill=(10, 10, 10))
+
+
+def hook_title(img, lines, life):
+    from PIL import ImageDraw
+    import doodle
+    k = min(1.0, life / 0.25)
+    s = 1 + 0.2 * __import__("math").sin(k * 3.14159) if k < 1 else 1
+    draw_two_lines(ImageDraw.Draw(img), lines, 250, int(150 * s))
+
+
+def end_card(img, life, lines=("WANT THE", "WHOLE STORY?")):
+    """Short end card (premium style): the last picture darkens, a two-line question, a yellow FULL VIDEO tag,
+    a bouncing yellow triangle and TAP THE LINK BELOW."""
+    import math
+    import doodle
+    from PIL import ImageDraw
+    k = min(1.0, life / 0.25)
+    s = 1 + 0.15 * math.sin(k * math.pi) if k < 1 else 1
+    img.paste(Image.blend(img, Image.new("RGB", img.size, (0, 0, 0)), 0.55 * k))
+    d = ImageDraw.Draw(img)
+    draw_two_lines(d, list(lines), 560, int(130 * s))
+    f = doodle.font(int(96 * s))
+    tw = f.getlength("FULL VIDEO")
+    y = 900
+    d.rounded_rectangle([540 - tw / 2 - 40 + 8, y - 70 + 8, 540 + tw / 2 + 40 + 8, y + 70 + 8], 18, fill=(0, 0, 0))
+    d.rounded_rectangle([540 - tw / 2 - 40, y - 70, 540 + tw / 2 + 40, y + 70], 18, fill=doodle.YELLOW)
+    d.text((540, y + 3), "FULL VIDEO", font=f, fill=(15, 15, 15), anchor="mm")
+    bob = 18 * math.sin(life * 8)
+    ty = 1035 + bob
+    d.polygon([(540 - 62, ty), (540 + 62, ty), (540, ty + 78)], fill=doodle.YELLOW, outline=(0, 0, 0), width=5)
+    d.text((540, 1185), "TAP THE LINK BELOW", font=doodle.sub_font(52), fill=(255, 255, 255), anchor="mm",
+           stroke_width=4, stroke_fill=(0, 0, 0))
+
+
+def old_end_card(img, life):
     """Short end card: 'FULL EPISODE' box and an arrow bouncing down at the related-video link (bottom left)."""
     import math
     import doodle
@@ -422,12 +515,17 @@ def render_anim(job):
         shot, start, dur = next((x for x in reversed(plan) if t >= x[1]), plan[0])
         if job.get("cta") and t >= seconds - CTA_S:
             shot = dict(shot, items=[])  # end card: no leftover overlays peeking out behind the box
+        hooking = job.get("hook") and frame0 + f < HOOK_TITLE_S * FPS
+        if hooking:  # the hook title owns the top of the frame
+            shot = dict(shot, items=[it for it in shot.get("items", []) if "stamp" in it or "flash" in it])
         native = vertical and shot.get("_img916")
         if native:  # full-screen 9:16 picture, title drawn over it
             img = doodle.render_vertical_frame(shot, t - start, dur, frame0 + f)
             img = polish.frame_transition(img, f, frames, t_in, t_out)
             if title:
                 vertical_title(img, title, frame0 + f)
+            if hooking:
+                hook_title(img, job["hook"], (frame0 + f) / FPS)
         else:
             img = doodle.render_shot_frame(shot, t - start, dur, frame0 + f, talk[f])
             img = polish.frame_transition(img, f, frames, t_in, t_out)  # picture only; a Short's title stays still
@@ -447,8 +545,10 @@ def render_anim(job):
                 for i, ln in enumerate(lines[:3]):
                     tp.text(540, 230 + i * 100 - (len(lines) - 1) * 50, ln, 84, "ink")
             img = canvas
+            if hooking:
+                hook_title(img, job["hook"], (frame0 + f) / FPS)
         if job.get("cta") and t >= seconds - CTA_S:
-            end_card(img, t - (seconds - CTA_S))
+            end_card(img, t - (seconds - CTA_S), job.get("end") or ("WANT THE", "WHOLE STORY?"))
         ff.stdin.write(img.tobytes())
     ff.stdin.close()
     if ff.wait():
@@ -496,6 +596,8 @@ def build(script: Path, vertical: bool = False, plain: bool = False):
                                   "out": str(tmp / f"{sc['id']}_anim.mp4"), "vertical": vertical,
                                   "title": short_title(script) if vertical and plain else "", "frame0": frame0,
                                   "cta": vertical and not plain and i == len(scenes) - 1,
+                                  "hook": hook_lines(script) if vertical and not plain and i == 0 else None,
+                                  "end": end_question(script) if vertical and not plain else None,
                                   "trans_in": kinds[i],
                                   "trans_out": None if plain else (kinds[i + 1] if i + 1 < len(scenes) else "dip")}
             frame0 += round(spans[i] * FPS)
@@ -550,11 +652,13 @@ def build(script: Path, vertical: bool = False, plain: bool = False):
                 timed = polish.load_word_timings(vo, sc["id"])
                 words += [(w, t0 + a, t0 + b) for w, a, b in polish.scene_words(sc["text"], d, timed)]
             busy = [] if vertical else polish.busy_bands(plans, starts, [d + PAUSE for d in durations])
-            ass = polish.write_ass(words, tmp / "captions.ass", vertical, busy)
+            chap = chapter_marks(chapters)
+            ass = polish.write_ass(words, tmp / "captions.ass", vertical, busy, chap, total)
             mix = ("[1:a]aresample=44100,pan=stereo|c0=c0|c1=c0[v];"
                    "[v][2:a]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+            vf = finish_filter(ass, total, vertical, [] if vertical else [t for t, _ in chap])
             run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(vo / "vo_full.wav"), "-i", str(bg),
-                 "-filter_complex", mix, "-vf", f"ass={ass}", "-map", "0:v", "-map", "[a]",
+                 "-filter_complex", mix + ";" + vf, "-map", "[vout]", "-map", "[a]",
                  "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "192k",
                  "-ar", "44100", "-shortest", "-movflags", "+faststart", str(final)])
             if not vertical:

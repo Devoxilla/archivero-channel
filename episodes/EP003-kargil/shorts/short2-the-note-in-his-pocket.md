@@ -1,5 +1,7 @@
 # Short 2 — The note in his enemy's pocket
 Title: Indian officers praised the Pakistani captain they fought #shorts
+Hook: A NOTE FROM | HIS ENEMIES
+End: WHO WON | THE PEAK?
 Related video: Kargil 1999: When Two Nuclear Powers Went to War (full episode)
 Pinned comment: Watch the full episode: Kargil 1999: When Two Nuclear Powers Went to War 👉 <full episode link>
 

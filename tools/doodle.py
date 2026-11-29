@@ -36,28 +36,57 @@ C = {
     "orange": (238, 122, 36), "blue": (60, 96, 170), "navy": (36, 52, 92), "skin": (246, 214, 180),
     "grey": (150, 150, 155), "light": (215, 215, 218), "concrete": (178, 176, 170), "sky": (150, 200, 235),
     "night": (28, 34, 54), "grass": (110, 170, 80), "brown": (130, 88, 52), "white": (255, 255, 255),
-    "yellow": (250, 210, 60), "green": (70, 150, 70), "dark": (40, 40, 44), "water": (60, 120, 180),
+    "yellow": (255, 210, 31), "green": (70, 150, 70), "dark": (40, 40, 44), "water": (60, 120, 180),
     "dusk": (244, 200, 160), "pink": (240, 150, 170), "cardigan": (139, 94, 60),
 }
 BG = {"paper": C["paper"], "night": C["night"], "dusk": C["dusk"], "grey": (222, 222, 224),
       "dark": (34, 34, 38), "red": (150, 30, 30), "sky": (200, 228, 246)}
 
-FONT_PATHS = ["/usr/share/fonts/truetype/comic-neue/ComicNeue-Bold.ttf",
+BRAND_FONTS = Path(__file__).resolve().parent.parent / "brand" / "fonts"
+# Premium edit (default since 2026-11-29): Anton for every overlay, Montserrat ExtraBold for small sub-lines.
+FONT_PATHS = [str(BRAND_FONTS / "Anton-Regular.ttf"),
+              "/usr/share/fonts/truetype/comic-neue/ComicNeue-Bold.ttf",
               "/usr/share/fonts/opentype/comic-neue/ComicNeue-Bold.otf",
               "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
               "C:/Windows/Fonts/comicbd.ttf", "/Library/Fonts/Comic Sans MS Bold.ttf"]
+SUB_FONT_PATHS = [str(BRAND_FONTS / "Montserrat-ExtraBold.ttf"), "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
 _fonts = {}
+YELLOW = (255, 210, 31)  # premium accent: captions' spoken word, tags, titles
+
+
+def _load(paths, size):
+    for p in paths:
+        if Path(p).exists():
+            return ImageFont.truetype(p, size)
+    return ImageFont.load_default()
 
 
 def font(size):
     if size not in _fonts:
-        for p in FONT_PATHS:
-            if Path(p).exists():
-                _fonts[size] = ImageFont.truetype(p, size)
-                break
-        else:
-            _fonts[size] = ImageFont.load_default()
+        _fonts[size] = _load(FONT_PATHS, size)
     return _fonts[size]
+
+
+def sub_font(size):
+    key = ("sub", size)
+    if key not in _fonts:
+        _fonts[key] = _load(SUB_FONT_PATHS, size)
+    return _fonts[key]
+
+
+def count_up(txt, life, dur=0.7):
+    """Numbers in an overlay count up from 0 while it pops in ("527 KILLED", "1,000+")."""
+    if life >= dur or life < 0:
+        return txt
+    k = ease(life / dur)
+
+    def rep(m):
+        raw = m.group(0)
+        n = int(raw.replace(",", ""))
+        v = int(n * k)
+        return f"{v:,}" if "," in raw else str(v)
+    import re
+    return re.sub(r"\d{1,3}(?:,\d{3})+|\d+", rep, txt, count=1)
 
 
 def col(c):
@@ -720,19 +749,79 @@ PROPS = {k[3:]: v for k, v in globals().items() if k.startswith("pr_")}
 
 # ---------------------------------------------------------------- scene rendering
 
+def _pop(life, dur=0.25, amt=0.25):
+    k = min(1.0, max(0.0, life) / dur)
+    return 1 + amt * math.sin(k * math.pi) if k < 1 else 1
+
+
 def label(p, it, t, life):
-    """Pop-in text: scale bounce on entry."""
-    k = min(1.0, life / 0.25)
-    s = 1 + 0.25 * math.sin(k * math.pi) if k < 1 else 1
-    size = g(it, "size", 80)
+    """Yellow tag (premium style): black Anton caps on a yellow box with a hard drop shadow, pops in.
+    c: red labels become a picture card (see card()); box: false = plain outlined text."""
+    s = _pop(life)
+    size = g(it, "size", 80) * 0.9
     x, y = g(it, "x", 960), g(it, "y", 160)
-    txt = it["label"]
+    txt = count_up(it["label"], life)
     room = 2 * min(x, getattr(p, "w", 2 * x) - x) - 140  # box stays inside the frame
-    size = min(size, size * room / max(1.0, font(int(size)).getlength(txt) + 60)) * s
-    if g(it, "box", True):
-        tw = font(int(size)).getlength(txt)
-        p.rect(x - tw / 2 - 30, y - size * 0.75, x + tw / 2 + 30, y + size * 0.75, g(it, "bc", "white"), "ink", 7)
-    p.text(x, y, txt, size, g(it, "c", "ink"))
+    size = min(size, size * room / max(1.0, font(int(size)).getlength(it["label"]) + 60)) * s
+    f = font(int(size))
+    if not g(it, "box", True):
+        p.d.text((x, y), txt, font=f, fill=col(g(it, "c", "white")), anchor="mm", stroke_width=max(3, int(size / 12)),
+                 stroke_fill=C["ink"])
+        return
+    tw = f.getlength(txt)
+    pad, hh = size * 0.32, size * 0.62
+    box = [x - tw / 2 - pad, y - hh, x + tw / 2 + pad, y + hh]
+    sh = max(4, int(size * 0.08))
+    p.d.rounded_rectangle([box[0] + sh, box[1] + sh, box[2] + sh, box[3] + sh], int(size * 0.12), fill=(0, 0, 0))
+    p.d.rounded_rectangle(box, int(size * 0.12), fill=YELLOW)
+    p.d.text((x, y + size * 0.03), txt, font=f, fill=C["ink"], anchor="mm")
+
+
+def is_card(it):
+    """Red labels ("17 DAYS LATER", "THE NUCLEAR QUESTION") and labels with card: true become picture cards."""
+    return "label" in it and (it.get("card") or (it.get("c") == "red" and it.get("card", True)))
+
+
+def card(img, it, life, src=None):
+    """Picture card (the premium explainer look): the frame blurs and darkens, and a white paper card pops up in
+    the middle with the headline in red Anton and the shot's own picture inset under it."""
+    from PIL import ImageFilter
+    w, h = img.size
+    k = min(1.0, max(0.0, life) / 0.22)
+    s = _pop(life, 0.3, 0.12)
+    bg = img.resize((w // 8, h // 8), Image.BILINEAR).filter(ImageFilter.GaussianBlur(3)).resize((w, h), Image.BILINEAR)
+    bg = Image.blend(bg, Image.new("RGB", (w, h), (30, 30, 30)), 0.45)
+    out = Image.blend(img, bg, k)
+    vertical = h > w
+    cw, ch = (int(w * 0.86), int(h * 0.40)) if vertical else (int(w * 0.66), int(h * 0.74))
+    cw, ch = int(cw * s), int(ch * s)
+    x0 = (w - cw) // 2
+    y0 = int(h * 0.36) - ch // 2 if vertical else (h - ch) // 2 - int(h * 0.04)
+    cardimg = Image.new("RGB", (cw, ch), (246, 243, 236))
+    cd = ImageDraw.Draw(cardimg)
+    txt = count_up(it["label"], life)
+    size = int(ch * 0.15)
+    size = int(min(size, size * (cw * 0.86) / max(1.0, font(size).getlength(it["label"]))))
+    cd.text((cw // 2, int(ch * 0.13)), txt, font=font(size), fill=C["red"], anchor="mm")
+    ih = int(ch * 0.70)
+    iw = cw - int(ch * 0.10)
+    pic = (src or img).copy()
+    pw, ph = pic.size
+    r = max(iw / pw, ih / ph)
+    pic = pic.resize((int(pw * r) + 1, int(ph * r) + 1), Image.BILINEAR)
+    pic = pic.crop(((pic.width - iw) // 2, (pic.height - ih) // 2, (pic.width - iw) // 2 + iw, (pic.height - ih) // 2 + ih))
+    cardimg.paste(pic, ((cw - iw) // 2, int(ch * 0.25)))
+    mask = Image.new("L", (cw, ch), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, cw - 1, ch - 1], int(min(cw, ch) * 0.04), fill=255)
+    shadow = Image.new("L", (cw, ch), 0)
+    ImageDraw.Draw(shadow).rounded_rectangle([0, 0, cw - 1, ch - 1], int(min(cw, ch) * 0.04), fill=110)
+    shadow = shadow.filter(ImageFilter.GaussianBlur(18))
+    out.paste(Image.new("RGB", (cw, ch), (0, 0, 0)), (x0 + 14, y0 + 22), shadow)
+    out.paste(cardimg, (x0, y0), mask)
+    if k < 1:
+        out = Image.blend(img, out, k)
+    img.paste(out)
+    return img
 
 
 class CharState:
@@ -912,25 +1001,29 @@ def stamp(p, it, life):
     size = g(it, "size", 54)
     x, y = g(it, "x", 80), g(it, "y", 960)
     tw = font(size).getlength(txt)
-    p.d.rectangle([x - 24, y - size * 0.8, x + tw + 24, y + size * 0.8], fill=C["ink"])
+    p.d.rounded_rectangle([x - 24, y - size * 0.8, x + tw + 24, y + size * 0.8], int(size * 0.25), fill=C["ink"])
     p.d.text((x, y), txt[:n], font=font(size), fill=C["white"], anchor="lm")
 
 
 def title(p, it, life):
-    """Huge block-letter title with heavy outline, optional subtitle line."""
-    k = min(1.0, life / 0.3)
-    s = 1 + 0.18 * math.sin(k * math.pi) if k < 1 else 1
-    size = g(it, "size", 170)
+    """Huge Anton title (yellow, thin black outline, soft shadow) with a white Montserrat sub-line."""
+    s = _pop(life, 0.3, 0.18)
+    size = g(it, "size", 170) * 1.05
     x, y = g(it, "x", 960), g(it, "y", 200)
     room = 2 * min(x, getattr(p, "w", 2 * x) - x) - 120  # never wider than the frame (outline included)
-    tw = font(int(size)).getlength(it["title"]) * 1.14
+    tw = font(int(size)).getlength(it["title"]) * 1.06
     size = min(size, size * room / max(1.0, tw)) * s
-    p.d.text((x, y), it["title"], font=font(int(size)), fill=col(g(it, "c", "white")), anchor="mm",
-             stroke_width=int(size * 0.07), stroke_fill=C["ink"])
+    txt = count_up(it["title"], life)
+    fill = col(g(it, "c", "yellow"))
+    sw = max(3, int(size * 0.035))
+    p.d.text((x + size * 0.03, y + size * 0.05), txt, font=font(int(size)), fill=(0, 0, 0), anchor="mm",
+             stroke_width=sw, stroke_fill=(0, 0, 0))
+    p.d.text((x, y), txt, font=font(int(size)), fill=fill, anchor="mm", stroke_width=sw, stroke_fill=C["ink"])
     if it.get("sub"):
-        ss = g(it, "sub_size", 70)
-        p.d.text((x, y + size * 0.85), it["sub"], font=font(int(ss)), fill=col(g(it, "sub_c", "yellow")),
-                 anchor="mm", stroke_width=int(ss * 0.1), stroke_fill=C["ink"])
+        ss = g(it, "sub_size", 70) * 0.72
+        ss = min(ss, ss * room / max(1.0, sub_font(int(ss)).getlength(it["sub"])))
+        p.d.text((x, y + size * 0.72), it["sub"].upper(), font=sub_font(int(ss)), fill=col(g(it, "sub_c", "white")),
+                 anchor="mm", stroke_width=max(2, int(ss * 0.09)), stroke_fill=C["ink"])
 
 
 def pin(p, it, life):
@@ -959,8 +1052,9 @@ def render_shot_frame(shot, tt, dur, frame, talk=0.0):
         img = moving_picture(shot, tt, dur, frame)
     else:
         img = Image.new("RGB", (W, H), BG.get(shot.get("bg", "paper"), C["paper"]))
+    base = img.copy() if any(is_card(it) for it in shot.get("items", [])) else None
     p = Pen(img, frame)
-    flashes = []
+    flashes, cards = [], []
     beats = shot.get("beats", [])
     for idx, it in enumerate(shot.get("items", [])):
         t_in, t_out = g(it, "in", 0) * dur, g(it, "out", 1.01) * dur
@@ -971,6 +1065,8 @@ def render_shot_frame(shot, tt, dur, frame, talk=0.0):
             fn = PROPS.get(it["prop"])
             if fn:
                 fn(p, it, life)
+        elif is_card(it):
+            cards.append((it, life))
         elif "label" in it:
             label(p, it, tt, life)
         elif "stamp" in it:
@@ -995,6 +1091,8 @@ def render_shot_frame(shot, tt, dur, frame, talk=0.0):
             person(p, st.x + dx, st.y + dy, g(it, "s", 1), st.shirt, st.face, st.walk, st.arms,
                    g(it, "hat", "cap" if it["char"] == "guard" else None), blink, st.flip,
                    0.0, g(it, "skin", "skin"), g(it, "hair", None), g(it, "pants", None))
+    for it, life in cards:
+        card(img, it, life, base)
     for life in flashes:
         img = flash(img, life)
     if "img" in shot:
@@ -1018,9 +1116,9 @@ def vertical_item(it, slot=0):
     Labels stack centred under the title (slot = the label's order in the shot). Overrides: vx, vy, vsize."""
     it = dict(it)
     if "label" in it:
-        size = g(it, "size", 80) * 0.85
-        size = min(size, size * 900 / max(1, font(int(size)).getlength(it["label"])))
-        it.update(x=540, y=540 + 150 * slot, size=size)
+        size = g(it, "size", 80) * 1.2
+        size = min(size, size * 860 / max(1, font(int(size)).getlength(it["label"])))
+        it.update(x=540, y=250 + 150 * slot, size=size)
     elif "pin" in it:
         x, y = g(it, "x", 960), g(it, "y", 540)
         it.update(x=540 + (x - 960) * 0.42, y=540 + (min(max(y, 160), 900) - 160) / 740 * 700)
@@ -1031,7 +1129,7 @@ def vertical_item(it, slot=0):
     elif "title" in it:
         size = g(it, "size", 170)
         size = min(size, size * 900 / max(1, font(int(size)).getlength(it["title"]) * 1.14))
-        it.update(x=540, y=780, size=size, sub_size=g(it, "sub_size", 70) * 0.85)
+        it.update(x=540, y=330, size=size, sub_size=g(it, "sub_size", 70) * 0.85)
     for k, k2 in (("vx", "x"), ("vy", "y"), ("vsize", "size")):
         if k in it:
             it[k2] = it[k]
@@ -1041,15 +1139,18 @@ def vertical_item(it, slot=0):
 def render_vertical_frame(shot, tt, dur, frame):
     """Native 9:16 frame from the shot's art_916/ picture (or clip) with its overlays moved into the tall frame."""
     img = moving_picture(shot, tt, dur, frame, (VW, VH), "_img916")
+    base = img.copy() if any(is_card(it) for it in shot.get("items", [])) else None
     p = Pen(img, frame)
-    flashes = []
+    flashes, cards = [], []
     slots = {id(it): n for n, it in enumerate(x for x in shot.get("items", []) if "label" in x)}
     for it in shot.get("items", []):
         t_in, t_out = g(it, "in", 0) * dur, g(it, "out", 1.01) * dur
         if not (t_in <= tt < t_out):
             continue
         life, v = tt - t_in, vertical_item(it, slots.get(id(it), 0))
-        if "label" in v:
+        if is_card(it):
+            cards.append((it, life))
+        elif "label" in v:
             label(p, v, tt, life)
         elif "stamp" in v:
             stamp(p, v, life)
@@ -1059,6 +1160,8 @@ def render_vertical_frame(shot, tt, dur, frame):
             pin(p, v, life)
         elif "flash" in v:
             flashes.append(life)
+    for it, life in cards:
+        card(img, it, life, base)
     for life in flashes:
         img = flash(img, life)
     return img

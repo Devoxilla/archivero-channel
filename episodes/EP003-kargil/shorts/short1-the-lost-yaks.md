@@ -1,5 +1,7 @@
 # Short 1 — The shepherd who found a war
 Title: A shepherd looking for his yaks found an invasion #shorts
+Hook: HE LOST HIS YAKS | FOUND AN ARMY
+End: HOW DID IT | END?
 Related video: Kargil 1999: When Two Nuclear Powers Went to War (full episode)
 Pinned comment: Watch the full episode: Kargil 1999: When Two Nuclear Powers Went to War 👉 <full episode link>
 

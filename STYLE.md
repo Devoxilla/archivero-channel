@@ -98,8 +98,8 @@ per minute, a question for the comments around 40%, real sources at the end, no 
 
 ## Shorts rules (default since 2026-11-20)
 - First line = an aggressive hook in under 2 seconds: short punchy fragments, the shocking number or betrayal first ("Two men. Thirty minutes. One pencil line."). No dates or set-up before the hook.
-- No title text on screen: only the word-by-word captions. The build opens on a punch-in with a shake and an impact sound.
-- Last line sends viewers to the full episode: "... is in the episode linked below. Watch it now." The build adds a FULL EPISODE end card with an arrow at the Related-video link, in its own 3 s silent tail AFTER the last spoken line (it never covers captions).
+- Since 2026-11-29 (premium edit): a 2-line hook title (`Hook:`) sits at the top for the first 2.8 s, then yellow topic tags (the shots' labels) at the top; captions mid-screen. The build opens on a punch-in with a shake and an impact sound.
+- Last line sends viewers to the full episode: "... is in the episode linked below. Watch it now." The build adds an end card (darkened last picture, `End:` question, FULL VIDEO tag, triangle, TAP THE LINK BELOW) in its own 3 s silent tail AFTER the last spoken line (it never covers captions).
 - Each Short file has `Related video:` (set in YouTube Studio when uploading) and a pinned comment with the episode link.
 - Full-screen 9:16 pictures in `art_916/` (prompts in `shorts_916.md`).
 - Fast cuts: list 3-6 pictures per Short scene (`{art: S12.5, S12.4, S19.3}`), about one per 2-3 s of narration. The build cuts to a new picture or a new framing at least every 1.8 s. `S10.1!` borrows a picture without its overlays.
@@ -110,3 +110,29 @@ per minute, a question for the comments around 40%, real sources at the end, no 
 - Long episodes end on a 12 s silent end screen (the banner, slow push-in) for YouTube's end-screen elements (lower half).
 - Shorts end card shows the round Brinkman logo above FULL EPISODE / TAP THE LINK BELOW.
 - The 150 px watermark is set in YouTube Studio (Branding > Video watermark), not burned in.
+
+---
+
+## Edit style: "premium" (default since 2026-11-29, matched to Fahd's two reference videos)
+
+Built by `tools/assemble.py` + `tools/polish.py` + `tools/doodle.py`; fonts ship in `brand/fonts/` (Anton, Montserrat ExtraBold, both OFL).
+
+**Long episodes (16:9)**
+- Captions: Anton caps, white, heavy black outline and drop shadow, the spoken word in yellow (#FFD21F), 3-4 words at a time, bottom centre. The first ~7 s (cold open) use big centred captions.
+- Chapter tag top-left: "07  THE SHEPHERD" (number in yellow) on a dark box, from the script's scene titles.
+- Progress bar: thin yellow bar along the bottom edge with a white tick at every chapter.
+- Titles (`title:`): big yellow Anton with a thin outline and shadow, white Montserrat sub-line. Numbers count up as they pop in.
+- Labels (`label:`): black Anton on a yellow tag with a hard shadow. Numbers count up.
+- Picture cards: a `label` with `c: red` (or `card: true`) blurs and darkens the frame and pops up a white paper card with the headline in red and the shot's picture inset ("17 DAYS LATER"). Use them for the big beats, roughly one every 30-60 s.
+- Stamps: white Anton on a rounded black tag, typewriter.
+- Transitions cycle whip, glitch (RGB split + sliced rows), zoom, whip, glitch, flash; each with its own sound.
+- Light film grain and vignette over everything; mix at -14 LUFS with the music bed under the voice.
+
+**Shorts (9:16)**
+- Hook title for the first 2.8 s at the top: white line + yellow line, from `Hook: LINE ONE | LINE TWO` in the Short's .md.
+- Labels become yellow tags at the top of the frame; titles sit at the top too.
+- Captions mid-screen (y 1250), Anton, 2-3 words, spoken word in yellow.
+- Thin yellow progress bar along the top edge.
+- End: the last picture darkens, a two-line question (`End: LINE ONE | LINE TWO`), a yellow FULL VIDEO tag, a bouncing yellow triangle and TAP THE LINK BELOW.
+
+Not reproduced: the reference's hand-made explainer diagrams inside cards (we inset the shot's own picture instead) and its "source" citation tags (add a stamp if a number needs a source on screen).

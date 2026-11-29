@@ -1,5 +1,7 @@
 # Short 3 — The Fourth of July meeting
 Title: The July 4th meeting that ended a war between nuclear powers #shorts
+Hook: 4 JULY 1999 | THE SECRET DEAL
+End: WHAT HAPPENED | NEXT?
 Related video: Kargil 1999: When Two Nuclear Powers Went to War (full episode)
 Pinned comment: Watch the full episode: Kargil 1999: When Two Nuclear Powers Went to War 👉 <full episode link>
 
