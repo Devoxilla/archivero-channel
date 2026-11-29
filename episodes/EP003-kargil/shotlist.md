@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 63 done, plus 1 character references.
+109 pictures, 72 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -396,49 +396,49 @@ jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep 
 Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or woollen caps, snow goggles and heavy mountain jackets, carrying rifles, soldiers pinned down behind rocks on a steep slope under heavy fire, tracer bullets streaking down from above, explosions of snow and rock, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_c.png  (S13, shot 3)
+### [x] S13_c.png  (S13, shot 3)
 
 ```
 a row of big towed Bofors howitzers firing almost straight up at mountain peaks in a narrow valley, huge muzzle flashes, gunners covering their ears, smoke clouds, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_c2.jpg  (S13, shot 3)
+### [x] S13_c2.jpg  (S13, shot 3)
 
 ```
 gunners loading a heavy artillery shell into a big towed howitzer in a mountain valley, stacks of brass shell casings, smoke, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_d.png  (S13, shot 4)
+### [x] S13_d.png  (S13, shot 4)
 
 ```
 Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or woollen caps, snow goggles and heavy mountain jackets, carrying rifles, soldiers reaching the top of a smoking rocky ridge at dawn, raising a flag on a pole, exhausted, snow and smoke around them, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_e.png  (S13, shot 5)
+### [x] S13_e.png  (S13, shot 5)
 
 ```
 the ground around a mountain artillery position littered with thousands of empty brass shell casings, guns behind, snow, evening light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_a.png  (S14, shot 1)
+### [x] S14_a.png  (S14, shot 1)
 
 ```
 an old reel-to-reel tape recorder of the 1990s on a desk with spinning reels, headphones beside it, a red recording light, dark intelligence office, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_b.png  (S14, shot 2)
+### [x] S14_b.png  (S14, shot 2)
 
 ```
 split picture, on the left a hotel room in Beijing at night with a phone on the bedside table and city lights through the window, on the right an army office in Rawalpindi with a phone on a desk, a glowing line connecting the two phones, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_c.png  (S14, shot 3)
+### [x] S14_c.png  (S14, shot 3)
 
 ```
 a pile of audio cassette tapes and printed transcripts on a table at a crowded press conference, microphones, camera flashes, transcripts blurred into grey bars, no readable letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_d.png  (S14, shot 4)
+### [x] S14_d.png  (S14, shot 4)
 
 ```
 diplomats in suits in a large embassy room listening intently to a cassette player on a table, seen from behind, serious faces in profile, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -450,7 +450,7 @@ diplomats in suits in a large embassy room listening intently to a cassette play
 a dark sky over the Himalayas with the faint ghostly shape of a mushroom cloud drawn in the clouds above snowy peaks, ominous mood, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S15_b.png  (S15, shot 2)
+### [x] S15_b.png  (S15, shot 2)
 
 ```
 an empty microphone stand at a podium with a green and white flag behind it, harsh spotlight, dark room, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
