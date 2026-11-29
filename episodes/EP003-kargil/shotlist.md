@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 33 done, plus 1 character references.
+109 pictures, 43 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -210,61 +210,61 @@ two men in formal South Asian dress seen from behind shaking hands in front of a
 a pen signing a document on a polished table between two small desk flags, a white dove figurine beside it, warm light, the document text blurred into soft grey bars, no readable letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_e.png  (S06, shot 5)
+### [x] S06_e.png  (S06, shot 5)
 
 ```
 jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep blue sky, bare brown rock and scree slopes, thin air, dramatic scale, night in winter, a faint line of tiny figures in white snow camouflage climbing a ridge in deep snow under the moon, far away, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_a.png  (S07, shot 1)
+### [x] S07_a.png  (S07, shot 1)
 
 ```
 Pakistani Army mountain soldiers of 1999 in white and grey snow camouflage smocks, woollen caps and goggles, carrying rifles, a small group trudging through deep snow towards a high ridge at dawn, heavy packs, wind whipping snow, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_a2.jpg  (S07, shot 1)
+### [x] S07_a2.jpg  (S07, shot 1)
 
 ```
 Pakistani Army mountain soldiers of 1999 in white and grey snow camouflage smocks, woollen caps and goggles, carrying rifles, carrying heavy loads of ammunition boxes and supplies up a steep snowy slope at night in a long line, breath steaming, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_b.png  (S07, shot 2)
+### [x] S07_b.png  (S07, shot 2)
 
 ```
 soldiers in snow camouflage piling stones into a sangar bunker on a snowy summit, a machine gun pointed down at a deep valley far below, blue morning sky, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_c.png  (S07, shot 3)
+### [x] S07_c.png  (S07, shot 3)
 
 ```
 respectful portrait of General Pervez Musharraf in 1999, a Pakistani army general with dark swept-back hair and a moustache, in an olive uniform with a beret, standing in front of a large relief map, serious calm expression, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_d.png  (S07, shot 4)
+### [x] S07_d.png  (S07, shot 4)
 
 ```
 stylised flat cartoon relief map of the high Himalayan mountains of northern Kashmir and Ladakh seen from above, white snowy ridges and brown valleys, a winding river and one thin winding road along a valley, absolutely no words, no letters, no labels, no country borders, a red dashed line along the ridges, several small red shapes just across the line on the high ground, and below them a thin winding road along the valley glowing yellow, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_e.png  (S07, shot 5)
+### [x] S07_e.png  (S07, shot 5)
 
 ```
 an empty prime minister's office at night with a large desk, a green desk lamp, closed files and a telephone, curtains drawn, a sense of secrecy, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_a.png  (S08, shot 1)
+### [x] S08_a.png  (S08, shot 1)
 
 ```
 a Ladakhi shepherd of 1999 in a maroon robe hurrying down a rocky mountain path towards a small army camp with tents and an olive truck, pointing back up at the peaks, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_b.png  (S08, shot 2)
+### [x] S08_b.png  (S08, shot 2)
 
 ```
 Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or woollen caps, snow goggles and heavy mountain jackets, carrying rifles, a small patrol of five men climbing a steep rocky slope in single file towards a snowy ridge, cautious, rifles ready, late afternoon, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_c.png  (S08, shot 3)
+### [x] S08_c.png  (S08, shot 3)
 
 ```
 an empty snowy mountain slope at dusk with scattered footprints leading up into mist, a lost woollen cap lying on a rock, silence, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
