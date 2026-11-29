@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 3 done, plus 1 character references.
+109 pictures, 13 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -18,43 +18,43 @@ character reference sheet of a short round-bodied archivist with a pale round fa
 
 ## Shots
 
-### [ ] S01_a.png  (S01, shot 1)
+### [x] S01_a.png  (S01, shot 1)
 
 ```
 a Ladakhi shepherd of 1999 in a traditional maroon wool robe and cap standing on a high rocky ridge with a few yaks, looking through old binoculars at distant snowy peaks, early morning light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_b.png  (S01, shot 2)
+### [x] S01_b.png  (S01, shot 2)
 
 ```
 view through binoculars, a circular vignette showing small figures of armed men in white snow camouflage digging stone bunkers on a distant snowy mountain ridge, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_c.png  (S01, shot 3)
+### [x] S01_c.png  (S01, shot 3)
 
 ```
 artillery guns firing in a high mountain valley at dusk, bright muzzle flashes and smoke, snowy peaks lit by explosions far above, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_c2.jpg  (S01, shot 3)
+### [x] S01_c2.jpg  (S01, shot 3)
 
 ```
 an Indian Air Force jet fighter of 1999 streaking low over snowy Himalayan peaks, vapour trails, deep blue sky, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_d.png  (S01, shot 4)
+### [x] S01_d.png  (S01, shot 4)
 
 ```
 tiny figures of soldiers roped together climbing a near-vertical icy cliff at night under a starry sky, thin beams of head torches, a snowy summit far above, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_e.png  (S01, shot 5)
+### [x] S01_e.png  (S01, shot 5)
 
 ```
 two dark nuclear mushroom cloud silhouettes rising far apart over a desert horizon at dusk, an orange sky, seen from very far away, ominous and quiet, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_f.png  (S01, shot 6)
+### [x] S01_f.png  (S01, shot 6)
 
 ```
 jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep blue sky, bare brown rock and scree slopes, thin air, dramatic scale, a single fuse-like line of fire burning along a high ridge at sunset, smoke drifting, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -66,13 +66,13 @@ jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep 
 , bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S02_b.png  (S02, shot 2)
+### [x] S02_b.png  (S02, shot 2)
 
 ```
 a thick old cardboard archive folder lying on a desk, tied with string, faded photographs of snowy mountains and soldiers sticking out of it, a red wax seal, lamp light, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S02_c.png  (S02, shot 3)
+### [x] S02_c.png  (S02, shot 3)
 
 ```
 split picture, on the left a green flag-coloured mountain outpost with soldiers in olive green, on the right a white and green mountain outpost with soldiers in snow camouflage, a jagged snowy ridge dividing the two halves, balanced composition, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -84,7 +84,7 @@ split picture, on the left a green flag-coloured mountain outpost with soldiers 
 , bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_a.png  (S03, shot 1)
+### [x] S03_a.png  (S03, shot 1)
 
 ```
 a large old paper map of the Indian subcontinent spread on a table in 1947, a British officer's hand drawing a line on it with a red pencil, a teacup and papers, no readable words, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
