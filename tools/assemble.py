@@ -387,11 +387,11 @@ def chapter_marks(chapters):
 
 def finish_filter(ass, total, vertical, marks=()):
     """Final look (premium edit): karaoke captions, light film grain and vignette, and a thin yellow progress bar
-    (bottom of a long episode, with a white tick at each chapter; top of a Short)."""
+    (static paper grain keeps the file small; bottom of a long episode, with a white tick at each chapter; top of a Short)."""
     W, H = (1080, 1920) if vertical else (1920, 1080)
     bh = 10 if vertical else 8
     by = 0 if vertical else H - bh
-    chain = [f"[0:v]ass={ass}:fontsdir={FONTS},noise=alls=5:allf=t,vignette=angle=PI/7",
+    chain = [f"[0:v]ass={ass}:fontsdir={FONTS},noise=alls=2,vignette=angle=PI/7",
              f"drawbox=x=0:y={by}:w={W}:h={bh}:color=black@0.55:t=fill"]
     for t in marks:
         if 0 < t < total:
