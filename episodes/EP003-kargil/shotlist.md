@@ -183,7 +183,7 @@ a long empty table at a world summit with a row of small plain blue desk pennant
 ### [x] S05_e.png  (S05, shot 5)
 
 ```
-a tense chess board on a dark table with two nuclear warheads standing as kings at opposite ends, small soldier pawns advancing in the middle, dramatic side light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+a tense chess board on a dark table seen from a low angle, two tall grey nuclear warheads standing in place of the kings at the left and right ends, all other pieces plain and rounded with no crosses and no symbols on top, small soldier pawns advancing in the middle, plain dark empty space in the upper middle, dramatic side light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S06_a.png  (S06, shot 1)
@@ -507,7 +507,7 @@ Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or wo
 ### [x] S17_b.png  (S17, shot 2)
 
 ```
-a huge steep barren mountain of brown rock and snow towering over a dusty Himalayan valley, no trees, no village, bare scree slopes and ice gullies, a few army tents far below, dramatic clouds around the summit, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
+a huge broad barren mountain massif of brown rock and snow towering over a dusty Himalayan valley, a long uneven rocky ridge rising to a blunt, rounded rocky summit, steep cliffs and ice gullies, not a sharp pyramid peak, no trees, no village, a few army tents far below, dramatic clouds around the summit, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
 ### [x] S17_c.png  (S17, shot 3)

@@ -77,7 +77,7 @@ Vertical 9:16 portrait composition for a phone screen, main subject in the middl
 ### [x] S17_b.png  (S17)
 
 ```
-Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: a huge steep barren mountain of brown rock and snow towering over a dusty Himalayan valley, no trees, no village, bare scree slopes and ice gullies, a few army tents far below, dramatic clouds around the summit, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
+Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: a huge broad barren mountain massif of brown rock and snow towering over a dusty Himalayan valley, a long uneven rocky ridge rising to a blunt, rounded rocky summit, steep cliffs and ice gullies, not a sharp pyramid peak, no trees, no village, a few army tents far below, dramatic clouds around the summit, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
 ```
 
 ### [x] S18_b.png  (S18)

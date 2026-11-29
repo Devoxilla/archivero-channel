@@ -17,7 +17,7 @@ a row of big towed Bofors howitzers firing almost straight up at mountain peaks 
 ### [ ] S17_b.mp4  (S17, shot 2)
 
 ```
-a huge steep barren mountain of brown rock and snow towering over a dusty Himalayan valley, no trees, no village, bare scree slopes and ice gullies, a few army tents far below, dramatic clouds around the summit. Clouds drift across the huge peak, snow blows off its summit, small flashes of artillery burst on its slopes, very slow push-in. 2D cartoon animation, bold thick black outlines, flat bright colours with simple cel shading, in the style of a modern adult animated history explainer, smooth simple motion. No text, no subtitles, no captions, no logos, no watermark, no speech.
+a huge broad barren mountain massif of brown rock and snow towering over a dusty Himalayan valley, a long uneven rocky ridge rising to a blunt, rounded rocky summit, steep cliffs and ice gullies, not a sharp pyramid peak, no trees, no village, a few army tents far below, dramatic clouds around the summit. Clouds drift across the huge peak, snow blows off its summit, small flashes of artillery burst on its slopes, very slow push-in. 2D cartoon animation, bold thick black outlines, flat bright colours with simple cel shading, in the style of a modern adult animated history explainer, smooth simple motion. No text, no subtitles, no captions, no logos, no watermark, no speech.
 ```
 
 ### [ ] S20_b.mp4  (S20, shot 2)
