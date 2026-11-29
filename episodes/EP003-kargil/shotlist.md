@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 93 done, plus 1 character references.
+109 pictures, 109 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -72,7 +72,7 @@ jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep 
 a thick old cardboard archive folder lying on a desk, tied with string, faded photographs of snowy mountains and soldiers sticking out of it, a red wax seal, lamp light, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S02_c.png  (S02, shot 3)
+### [x] S02_c.png  (S02, shot 3)
 
 ```
 split picture, on the left a small mountain outpost with soldiers in olive-green uniforms, on the right a small mountain outpost with soldiers in white snow camouflage, a jagged snowy ridge dividing the two halves, balanced composition, no flags, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -84,7 +84,7 @@ split picture, on the left a small mountain outpost with soldiers in olive-green
 , bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_a.png  (S03, shot 1)
+### [x] S03_a.png  (S03, shot 1)
 
 ```
 a British official's hand drawing one long red pencil line across a large completely blank sheet of old parchment on a desk in 1947, a teacup and papers, the parchment blank with no map, no writing, no letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -168,7 +168,7 @@ a brown rocky mountain range in a barren desert, the whole mountain face turning
 split picture, on the left a cheering crowd in a city street at night with fireworks, on the right another cheering crowd in another city street with fireworks, both seen from a distance, mirror composition, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_c2.jpg  (S05, shot 3)
+### [x] S05_c2.jpg  (S05, shot 3)
 
 ```
 a cheering crowd in a city street at night in 1998 with fireworks in the sky, people dancing, seen from behind, plain buildings with no signs, no shop signs, no letters anywhere, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -288,7 +288,7 @@ stylised flat cartoon relief map of the high Himalayan mountains of northern Kas
 an empty official podium with microphones in a press briefing room, a green and white curtain behind it, rows of journalists seen from behind, camera flashes, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_b.png  (S09, shot 2)
+### [x] S09_b.png  (S09, shot 2)
 
 ```
 another empty official podium with microphones in a different press briefing room, a plain saffron-orange curtain behind it with no emblem, journalists with notebooks seen from behind, camera flashes, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -426,7 +426,7 @@ the ground around a mountain artillery position littered with thousands of empty
 an old reel-to-reel tape recorder of the 1990s on a desk with spinning reels, headphones beside it, a red recording light, dark intelligence office, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_b.png  (S14, shot 2)
+### [x] S14_b.png  (S14, shot 2)
 
 ```
 split picture, on the left a hotel room in Beijing at night with a phone on the bedside table and city lights through the window, on the right an army office in Rawalpindi with a phone on a desk, a glowing line connecting the two phones, plain walls with no maps and no flags, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -444,13 +444,13 @@ a pile of audio cassette tapes and printed transcripts on a table at a crowded p
 diplomats in suits in a large embassy room listening intently to a cassette player on a table, seen from behind, serious faces in profile, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S15_a.png  (S15, shot 1)
+### [x] S15_a.png  (S15, shot 1)
 
 ```
 a dark stormy sky over snowy Himalayan peaks with the faint ghostly shape of a mushroom cloud formed by the clouds above them, no people, ominous mood, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S15_b.png  (S15, shot 2)
+### [x] S15_b.png  (S15, shot 2)
 
 ```
 an empty microphone stand at a wooden podium on a dark stage, harsh spotlight, dark curtains, no flags, no people, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -474,7 +474,7 @@ a satellite in orbit over the curve of the Earth above South Asia at night, city
 a white man in a dark suit seen only from behind as a silhouette, reading a thick report by a window at night in an office, Washington monument lights far away, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S16_a.png  (S16, shot 1)
+### [x] S16_a.png  (S16, shot 1)
 
 ```
 a big round world summit table with many delegates seen from above, small national desk flags, papers, a big screen behind showing only white snowy mountain peaks, no maps, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -504,7 +504,7 @@ an old white telephone and a red telephone on a desk in a grand oval office at n
 Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or woollen caps, snow goggles and heavy mountain jackets, carrying rifles, soldiers storming a rocky summit at dawn through smoke, one raising a rifle in triumph on the peak, distant snowy mountains, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S17_b.png  (S17, shot 2)
+### [x] S17_b.png  (S17, shot 2)
 
 ```
 a huge steep barren mountain of brown rock and snow towering over a dusty Himalayan valley, no trees, no village, bare scree slopes and ice gullies, a few army tents far below, dramatic clouds around the summit, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -522,7 +522,7 @@ Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or wo
 Pakistani Army mountain soldiers of 1999 in white and grey snow camouflage smocks, woollen caps and goggles, carrying rifles, defenders in a stone bunker on a snowy summit firing down a slope through smoke, flashes and snow, determined, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S17_e.png  (S17, shot 5)
+### [x] S17_e.png  (S17, shot 5)
 
 ```
 two military medals displayed side by side on dark velvet, on the left a round bronze medal with a purple ribbon and an abstract thunderbolt emblem, on the right a gold five-pointed star medal with a green ribbon and an abstract crescent emblem, no faces, no portraits, soft spotlight, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -564,13 +564,13 @@ a stately red-brick townhouse in Washington DC with white window frames and an A
 an elegant drawing room with two armchairs facing each other, two men seen only as dark silhouettes against a bright window, coffee cups on a low table, tense, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S19_c.png  (S19, shot 3)
+### [x] S19_c.png  (S19, shot 3)
 
 ```
 close-up of a closed thick briefing folder with a red diagonal stripe on a low coffee table, a hand in a dark suit sleeve resting on it, only the hand visible, no faces, no readable words, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S19_d.png  (S19, shot 4)
+### [x] S19_d.png  (S19, shot 4)
 
 ```
 fireworks bursting over the Washington Monument at night on the Fourth of July seen through a tall window, a typed statement on a table in the foreground blurred into grey bars, no people, no readable letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -594,7 +594,7 @@ Pakistani Army mountain soldiers of 1999 in white and grey snow camouflage smock
 Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or woollen caps, snow goggles and heavy mountain jackets, carrying rifles, soldiers standing on a snowy summit at sunrise looking out over endless mountains, a flag fluttering, quiet relief, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S20_c.png  (S20, shot 3)
+### [x] S20_c.png  (S20, shot 3)
 
 ```
 rows of rifles planted upright with helmets on top at a solemn military memorial ceremony in the mountains, a bugler, snowy peaks behind, no flags, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -624,7 +624,7 @@ a stone war memorial wall on a mountainside lit by candles at night, a crowd of 
 a passenger airliner of 1999 circling in the night sky over a city airport, runway lights, a tense mood, clouds, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S21_b.png  (S21, shot 2)
+### [x] S21_b.png  (S21, shot 2)
 
 ```
 army trucks and soldiers taking positions outside a modern white government office building with tall columns and a fountain at night, soldiers at the gate, streetlights, tense, no flags, not the White House, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -636,7 +636,7 @@ army trucks and soldiers taking positions outside a modern white government offi
 soldiers climbing over the gate of a television station compound at night, searchlights, a van parked outside, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S21_c.png  (S21, shot 3)
+### [x] S21_c.png  (S21, shot 3)
 
 ```
 a long committee table piled high with thick reports and files, a few officials in suits seen from behind reading, desk lamps, a big relief painting of snowy mountains on the wall with no borders or labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -660,7 +660,7 @@ a small campfire burning inside a ring of stones on a mountain, with two huge da
 jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep blue sky, bare brown rock and scree slopes, thin air, dramatic scale, sunset over the high ridges, a long thin dashed line of tiny posts and fences running along the crest into the distance, peaceful but tense, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S22_a2.jpg  (S22, shot 1)
+### [x] S22_a2.jpg  (S22, shot 1)
 
 ```
 jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep blue sky, bare brown rock and scree slopes, thin air, dramatic scale, a quiet army post on a ridge at dusk with a lit window, no flags, stars appearing above, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9

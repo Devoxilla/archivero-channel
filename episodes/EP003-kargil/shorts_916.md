@@ -74,7 +74,7 @@ Vertical 9:16 portrait composition for a phone screen, main subject in the middl
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: two dark nuclear mushroom cloud silhouettes rising far apart over a desert horizon at dusk, an orange sky, seen from very far away, ominous and quiet, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
 ```
 
-### [ ] S17_b.png  (S17)
+### [x] S17_b.png  (S17)
 
 ```
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: a huge steep barren mountain of brown rock and snow towering over a dusty Himalayan valley, no trees, no village, bare scree slopes and ice gullies, a few army tents far below, dramatic clouds around the summit, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
@@ -110,7 +110,7 @@ Vertical 9:16 portrait composition for a phone screen, main subject in the middl
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: two simple war memorials side by side at sunset on high mountain ground, each with flowers and candles, snowy peaks behind, peaceful and sombre, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
 ```
 
-### [ ] S17_e.png  (S17)
+### [x] S17_e.png  (S17)
 
 ```
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: two military medals displayed side by side on dark velvet, on the left a round bronze medal with a purple ribbon and an abstract thunderbolt emblem, on the right a gold five-pointed star medal with a green ribbon and an abstract crescent emblem, no faces, no portraits, soft spotlight, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
@@ -128,7 +128,7 @@ Vertical 9:16 portrait composition for a phone screen, main subject in the middl
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep blue sky, bare brown rock and scree slopes, thin air, dramatic scale, a single fuse-like line of fire burning along a high ridge at sunset, smoke drifting, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
 ```
 
-### [ ] S15_a.png  (S15)
+### [x] S15_a.png  (S15)
 
 ```
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: a dark stormy sky over snowy Himalayan peaks with the faint ghostly shape of a mushroom cloud formed by the clouds above them, no people, ominous mood, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
@@ -152,7 +152,7 @@ Vertical 9:16 portrait composition for a phone screen, main subject in the middl
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: a missile on a wheeled launcher truck under camouflage netting in a remote desert valley at dusk, seen from very far away, ambiguous and grainy like a spy photo, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
 ```
 
-### [ ] S15_b.png  (S15)
+### [x] S15_b.png  (S15)
 
 ```
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: an empty microphone stand at a wooden podium on a dark stage, harsh spotlight, dark curtains, no flags, no people, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
@@ -164,13 +164,13 @@ Vertical 9:16 portrait composition for a phone screen, main subject in the middl
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: an elegant drawing room with two armchairs facing each other, two men seen only as dark silhouettes against a bright window, coffee cups on a low table, tense, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
 ```
 
-### [ ] S19_c.png  (S19)
+### [x] S19_c.png  (S19)
 
 ```
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: close-up of a closed thick briefing folder with a red diagonal stripe on a low coffee table, a hand in a dark suit sleeve resting on it, only the hand visible, no faces, no readable words, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
 ```
 
-### [ ] S19_d.png  (S19)
+### [x] S19_d.png  (S19)
 
 ```
 Vertical 9:16 portrait composition for a phone screen, main subject in the middle third, calm sky or plain area at the top: fireworks bursting over the Washington Monument at night on the Fourth of July seen through a tall window, a typed statement on a table in the foreground blurred into grey bars, no people, no readable letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, tall vertical framing, 9:16
