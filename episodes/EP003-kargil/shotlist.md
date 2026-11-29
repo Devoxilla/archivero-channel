@@ -1,6 +1,6 @@
 # Shot list: EP003-kargil
 
-109 pictures, 53 done, plus 1 character references.
+109 pictures, 63 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -330,49 +330,49 @@ Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or wo
 close-up of a soldier's gloved hands with frost on the fingers gripping a frozen rifle, icicles on the barrel, snow blowing, cold blue light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S10_d.png  (S10, shot 4)
+### [x] S10_d.png  (S10, shot 4)
 
 ```
 a cutaway side view of a steep mountain, a small group of defenders in bunkers at the top and many tiny climbing attackers spread along the slope below, clean diagram-like cartoon, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S10_e.png  (S10, shot 5)
+### [x] S10_e.png  (S10, shot 5)
 
 ```
 jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep blue sky, bare brown rock and scree slopes, thin air, dramatic scale, a long night climb seen from far away, a thin line of tiny lights winding up a dark mountain face towards the summit, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_a.png  (S11, shot 1)
+### [x] S11_a.png  (S11, shot 1)
 
 ```
 an Indian Air Force MiG fighter jet of 1999 taking off from a mountain air base with snowy peaks behind, afterburner glow, ground crew watching, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_b.png  (S11, shot 2)
+### [x] S11_b.png  (S11, shot 2)
 
 ```
 stylised flat cartoon relief map of the high Himalayan mountains of northern Kashmir and Ladakh seen from above, white snowy ridges and brown valleys, a winding river and one thin winding road along a valley, absolutely no words, no letters, no labels, no country borders, a thick red dashed line along the ridges, small jet silhouettes flying along the near side of it and a big bold stop barrier drawn along the line, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_c.png  (S11, shot 3)
+### [x] S11_c.png  (S11, shot 3)
 
 ```
 a fighter jet trailing smoke falling between snowy mountain peaks, a parachute opening in the sky, a missile trail curling up from a ridge, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_d.png  (S11, shot 4)
+### [x] S11_d.png  (S11, shot 4)
 
 ```
 a French-built Mirage 2000 fighter jet of the Indian Air Force flying very high above the Himalayas, a laser-guided bomb under its wing, contrails, deep blue sky, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_e.png  (S11, shot 5)
+### [x] S11_e.png  (S11, shot 5)
 
 ```
 grey navy warships and a frigate sailing in formation across a choppy blue sea at sunset, spray over the bows, a distant coastline, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_f.png  (S11, shot 6)
+### [x] S11_f.png  (S11, shot 6)
 
 ```
 long rows of tanks and army trucks lined up on a flat green farmland plain under a hazy sky, soldiers waiting beside them, tension, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -384,13 +384,13 @@ long rows of tanks and army trucks lined up on a flat green farmland plain under
 , bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_a.png  (S13, shot 1)
+### [x] S13_a.png  (S13, shot 1)
 
 ```
 jagged snow-covered Himalayan mountain ridges of the Kargil region under a deep blue sky, bare brown rock and scree slopes, thin air, dramatic scale, a long jagged rocky ridge looming directly over a valley road near a small town, smoke rising from shell bursts on its crest, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_b.png  (S13, shot 2)
+### [x] S13_b.png  (S13, shot 2)
 
 ```
 Indian Army soldiers of 1999 in olive-green combat uniforms, green helmets or woollen caps, snow goggles and heavy mountain jackets, carrying rifles, soldiers pinned down behind rocks on a steep slope under heavy fire, tracer bullets streaking down from above, explosions of snow and rock, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
