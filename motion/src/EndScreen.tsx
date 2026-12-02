@@ -3,8 +3,8 @@ import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, use
 import {Tag, YELLOW, useFonts} from './theme';
 
 // Long-video end screen (YouTube end-screen elements go on top): a slow cross-fading montage of the episode's
-// pictures behind a dark veil, BRINKMAN wordmark + tagline, two framed slots for "next video" elements and a
-// round slot for the subscribe element (safe areas match YouTube's end-screen editor at 1920x1080).
+// pictures behind a dark veil, BRINKMAN wordmark + tagline, one framed slot for a "next video" element and a
+// round slot for the subscribe element (2 end-screen elements only) (safe areas match YouTube's end-screen editor at 1920x1080).
 export const EndScreen: React.FC<{seconds: number; bgs: string[]; line?: string; next?: string}> = ({bgs, line, next}) => {
   useFonts();
   const f = useCurrentFrame();
@@ -39,11 +39,10 @@ export const EndScreen: React.FC<{seconds: number; bgs: string[]; line?: string;
         <div style={{fontFamily: 'Anton', fontSize: 170, color: '#fff', letterSpacing: 6, lineHeight: 1, textShadow: '8px 8px 0 #000'}}>BRINKMAN</div>
         <div style={{fontFamily: 'Montserrat', fontWeight: 800, fontSize: 42, color: YELLOW, marginTop: 14, textShadow: '3px 3px 0 #000'}}>{line}</div>
       </div>
-      {slot(150, 0.7, next || 'WATCH NEXT')}
-      {slot(1130, 0.9, 'MORE BRINKMAN')}
-      <div style={{position: 'absolute', left: 960 - 120, top: 530, width: 240, height: 240, borderRadius: 120,
-        border: `6px solid ${YELLOW}`, background: 'rgba(0,0,0,0.35)', transform: `scale(${s(1.1)})`, boxShadow: '8px 8px 0 #000'}} />
-      <div style={{position: 'absolute', left: 0, right: 0, top: 800, textAlign: 'center', transform: `scale(${s(1.3)})`}}>
+      {slot(260, 0.7, next || 'WATCH NEXT')}
+      <div style={{position: 'absolute', left: 1400 - 150, top: 500, width: 300, height: 300, borderRadius: 150,
+        border: `6px solid ${YELLOW}`, background: 'rgba(0,0,0,0.35)', transform: `scale(${s(1.0)})`, boxShadow: '8px 8px 0 #000'}} />
+      <div style={{position: 'absolute', left: 1400 - 300, width: 600, top: 840, textAlign: 'center', transform: `scale(${s(1.2)})`}}>
         <Tag text="SUBSCRIBE" size={48} />
       </div>
     </AbsoluteFill>
