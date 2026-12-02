@@ -1,0 +1,218 @@
+# EP004 extra cut-away pictures for the fast-cut edit (1 to 2 s per cut). tools/extras.py merges these into
+# animation.yaml as `also:` entries. A string starting with "=" reuses a picture that already exists in art/.
+# Everything else is a new Flow prompt (Nano Banana, 16:9), saved as art/<shot stem><n>.jpg. 2D cartoon only.
+S01_a.png:
+  - "close-up of a NATO officer of 1983 with a moustache and headset, sweat on his forehead, green screen light on his face, bunker behind"
+  - "a big Cold War command bunker wall covered in clocks showing different time zones and a giant map of Europe with no words, officers below"
+S01_b.png:
+  - "a red military telephone ringing on a grey metal desk, a coiled cord, an officer's hand reaching for it, a mug of coffee shaking"
+S01_c.png:
+  - "close-up of two officers' hands turning two keys at the same time in a console, red light, no text"
+S01_d.png:
+  - "close-up of a stern Soviet general of 1983 with a wide peaked cap lit from below by a red screen, eyes narrowed"
+  - "a Soviet radar dish turning against a cold night sky in a forest, red warning lights on its mast"
+S01_e.png:
+  - "close-up of ground crew in fur hats pushing a bomb trolley under the wing of a jet at night, floodlights, snow"
+S01_f.png:
+  - "a sleepy Western European street at night with old cars, a corner café closing, a cat on a wall, snow falling"
+HOST_desk.png:
+  - "=S02_b.png"
+S02_b.png:
+  - "close-up of old black and white photographs of missiles, bunkers and soldiers spread across a wooden desk under a warm lamp, a magnifying glass"
+S02_c.png:
+  - "a quiet missile silo in a snowy field at night with its heavy round lid closed, a fence and a guard tower, nothing happening"
+HOST_map.png:
+  - "=S06_b.png"
+S03_a.png:
+  - "a Moscow street in winter 1981 with old Soviet cars, a tram and people in fur hats, a big grey ministry building, snow"
+S03_b.png:
+  - "close-up of thick rectangular glasses lying on a stack of secret red folders on a Kremlin desk, a fountain pen, lamp light"
+S03_c.png:
+  - "close-up of a typed list of questions on a page covered in grey blurred bars, a red pencil ticking items, no readable letters"
+S03_d.png:
+  - "a big government office building at night seen from the street, a grid of windows with about half of them lit, rain on the pavement"
+  - "close-up of a notebook in a gloved hand with tally marks drawn in pencil, a street lamp shining on it, no words"
+S03_e.png:
+  - "a nurse in a white uniform holding up a bag of blood in a hospital storage room with shelves of blood bags, 1980s"
+S03_f.png:
+  - "a stack of typed reports tied with string being dropped into a red diplomatic bag in an embassy office, a wall clock"
+  - "a family loading suitcases into a car at night outside a suburban house, a man in an overcoat watching from a parked car across the street"
+S04_a.png:
+  - "a long black Soviet limousine driving through snow along the red Kremlin wall, guards in greatcoats saluting"
+S04_b.png:
+  - "a state funeral in Red Square in November 1982, crowds in dark coats, a long line of soldiers, grey snowy sky, banners with no text"
+S04_c.png:
+  - "close-up of a dialysis machine with tubes and dials beside a hospital bed in the 1980s, a telephone and red folders on the blanket"
+S04_d.png:
+  - "Soviet soldiers of 1941 in old helmets running through smoke past a burning wooden farmhouse, an explosion behind them"
+S04_e.png:
+  - "close-up of an old Soviet marshal's chest covered in rows of medals, a heavy hand resting on a map table"
+S05_a.png:
+  - "a cheering crowd at an American inauguration in January 1981, flags, a bright cold sunny day, the Capitol dome behind"
+S05_b.png:
+  - "a row of new American warships in a busy naval shipyard, cranes and welders, sparks, a big grey aircraft carrier under construction"
+S05_c.png:
+  - "an American aircraft carrier group sailing through a cold grey northern sea, jets on the deck, a snowy coastline on the horizon"
+S05_d.png:
+  - "close-up of a podium microphone with bright stage lights behind, a hand gripping the lectern, an audience blurred"
+S05_e.png:
+  - "a scientist in a white coat in a 1980s laboratory looking at a big laser machine shooting a red beam at a metal target"
+S05_f.png:
+  - "a Soviet officer looking at a television screen showing a satellite shooting a laser beam, a worried face, a dark room"
+S06_a.png:
+  - "a column of Soviet missile trucks driving along a muddy forest road at night, headlights, soldiers in greatcoats"
+S06_c.png:
+  - "close-up of the pointed nose cone of a dark green missile on a launcher in a forest, raindrops, an American soldier's helmet in the foreground"
+  - "a ground-launched cruise missile launcher truck with four tubes parked on a heath in England at dusk, a fence and a guard dog"
+S06_e.png:
+  - "a human chain of peace protesters holding hands along a country road beside a military base fence, autumn, candles"
+  - "protesters with umbrellas sitting down in front of a military base gate in the rain, police officers in caps watching"
+S06_f.png:
+  - "close-up of a wall clock in a conference room with the minute hand close to midnight, a calendar page showing a blank month"
+S07_a.png:
+  - "the passenger cabin of a jumbo jet at night, rows of sleeping passengers under blankets, dim reading lights, a flight attendant walking"
+S07_b.png:
+  - "a dark map of the North Pacific glowing on an old navigation screen with a dotted course line drifting off to the side, no words"
+S07_c.png:
+  - "a Soviet fighter pilot in a helmet and oxygen mask in a dark cockpit, a faint glow of instruments, the lights of an airliner far ahead"
+S07_d.png:
+  - "a distant fireball in the night sky above dark clouds, a small fighter jet turning away"
+S07_e.png:
+  - "a candle vigil at an airport in 1983, people holding candles and flowers, a wall of photographs blurred, sad faces"
+S07_f.png:
+  - "a United Nations Security Council meeting in 1983, delegates around a horseshoe table, one holding up a photograph, tense"
+S08_a.png:
+  - "a long row of glowing green consoles in a Soviet bunker at night, officers in shirt sleeves drinking tea, everything calm"
+S08_b.png:
+  - "close-up of a flashing red alarm light on a console in a dark room, a cup of tea spilling over, papers on the floor"
+S08_c.png:
+  - "close-up of a Soviet officer's sweating face lit green by a screen, eyes wide, a telephone receiver pressed to his ear"
+S08_d.png:
+  - "a Soviet lieutenant colonel seen from the side in shadow, slowly picking up a telephone receiver, his face hidden by the dark, calm"
+S08_e.png:
+  - "high white clouds over a vast American plain at sunrise seen from space, the sun reflecting off them in a bright glare"
+S08_f.png:
+  - "close-up of a logbook on a desk with a pen lying across it, an empty tea glass in a metal holder, dawn light from a small window, no readable text"
+S09_a.png:
+  - "American marines carrying a stretcher through dust and rubble in Beirut, a broken concrete wall, grey morning"
+S09_b.png:
+  - "American soldiers of 1983 running from a helicopter on a sunny tropical airfield, palm trees, a small control tower"
+S09_c.png:
+  - "a grand London government building at night with lit windows and a black taxi passing in the rain"
+S09_d.png:
+  - "a Soviet newspaper being slammed on a desk, the headlines blurred into thick grey bars, a hand clenched into a fist"
+S09_e.png:
+  - "columns of American tanks of the 1980s rolling along a German country road in autumn, villagers watching from a farmhouse"
+  - "a huge American cargo jet in flight over the Atlantic Ocean at dawn, clouds below"
+S09_f.png:
+  - "a long concrete corridor in a bunker with red emergency lights, officers walking fast with folders"
+S11_a.png:
+  - "a guard post at the gate of a NATO headquarters in 1983, a military policeman checking a car, autumn leaves, rain"
+S11_c.png:
+  - "close-up of a hand pushing a small red wooden block across a table map of Europe toward a blue block, dramatic light"
+  - "a big plotting board in a command room with officers on ladders drawing red arrows on a clear plastic map of Europe, no words"
+S11_d.png:
+  - "close-up of a NATO officer of 1983 reading a teleprinter strip aloud to a room, others listening, cigarette smoke"
+S11_e.png:
+  - "close-up of a combination lock on a red steel safe being turned in a command bunker, red light"
+S12_a.png:
+  - "a bank of 1980s cipher machines with blinking lights and paper tape in a secure communications room, a soldier feeding a tape"
+S12_b.png:
+  - "a row of military jets parked silently on a foggy airfield at dawn, no one moving, the radio mast silent"
+S12_c.png:
+  - "a presidential motorcade of black limousines stopping at a gate and turning back, police on motorcycles, autumn"
+S12_d.png:
+  - "a huge Soviet listening station with big dish antennas in a snowy field at night, operators at desks inside lit windows"
+S12_e.png:
+  - "rows of NATO tanks on a training ground under a grey sky with umpires in white armbands standing beside them"
+S13_a.png:
+  - "a KGB officer in a grey suit reading a telegram strip under a desk lamp, eyebrows raised in alarm, a red folder open"
+S13_b.png:
+  - "close-up of a rubber stamp marking a thick report with a red box shape, the paper text blurred into grey bars, no readable letters"
+S13_d.png:
+  - "a Soviet pilot in a flight suit and helmet sitting in a cockpit on the ground, canopy open, waiting, floodlights, night"
+  - "close-up of the tail of a Soviet fighter-bomber in a concrete shelter, a ground crewman with a flashlight checking it"
+S13_e.png:
+  - "a Soviet airbase control tower at dawn with an officer drinking tea and looking out at the quiet runway"
+S14_a.png:
+  - "American fighter jets of the 1980s parked in a row at a West German airbase in the rain, ground crew in ponchos"
+S14_b.png:
+  - "close-up of a stack of intelligence reports on a desk with photographs of airfields, a red pencil and reading glasses, no readable text"
+S14_c.png:
+  - "close-up of an American general's hand hovering over a telephone, his wedding ring, a clock behind showing past midnight"
+S14_d.png:
+  - "a dark American Air Force office with a single lamp, a wall map of Europe, the window showing dawn breaking over a quiet airbase"
+S14_e.png:
+  - "an envelope marked with a red stripe being placed in an outbox tray on a military desk, a framed photo of jets on the wall"
+S15_a.png:
+  - "a London double-decker bus of the 1980s passing a row of white embassy buildings on a foggy evening"
+S15_b.png:
+  - "a man's shadowy hand leaving a folded newspaper on a park bench in London, pigeons, fog, no readable text"
+S15_c.png:
+  - "a Soviet embassy office at night with a man's shadowy silhouette closing a heavy safe, a portrait frame on the wall turned away"
+S15_d.png:
+  - "close-up of a reel-to-reel tape recorder turning on a coffee table in a London flat, a cup of tea, curtains drawn"
+S15_e.png:
+  - "a jet airliner taking off from London at dusk heading west over the Thames, city lights"
+S15_f.png:
+  - "a meeting room in Washington with officials in suits reading reports around a table, one taking off his glasses in surprise"
+S16_a.png:
+  - "close-up of a leather-bound diary open on a desk with handwriting blurred into soft grey lines, a pen and a jar of jelly beans, no readable text"
+S16_b.png:
+  - "a film projector beam in a dark room with dust floating in the light, a reel turning"
+S16_c.png:
+  - "an empty small-town American main street at dusk in 1983, a diner sign with no letters lit up, a single car parked"
+S16_d.png:
+  - "a Moscow apartment kitchen with a couple drinking tea at a small table, a window with snow outside, warm light"
+  - "an American suburban kitchen with a couple drinking coffee at a small table, a window with autumn leaves outside, warm light"
+S16_e.png:
+  - "television cameras and journalists in a grand White House room listening to a speech, warm golden chandeliers"
+S17_a.png:
+  - "a large crowd of protesters outside a modern parliament building in Bonn in the rain, holding blank banners and candles"
+S17_b.png:
+  - "military police in white helmets guarding a convoy of missile transporters on a German road at night, protesters blocking the road"
+S17_c.png:
+  - "a conference table in Geneva with an empty row of chairs on one side, closed folders and glasses of water left behind"
+S17_d.png:
+  - "a portrait of a Soviet leader draped with a black ribbon on a stand in a cold hall, flowers below, honour guard"
+  - "respectful portrait of Konstantin Chernenko in 1984, an elderly frail Soviet leader with white hair and a dark suit, tired face"
+S17_e.png:
+  - "a crowd of Soviet citizens in coats listening to a speech from a balcony on a grey spring day in 1985, a hopeful mood"
+S18_a.png:
+  - "a long table in an archive covered with old documents and photos of missiles, a magnifying glass and a lamp"
+S18_b.png:
+  - "a stack of history books about the Cold War on a desk with bookmarks sticking out, the spines blank, a cup of coffee"
+S18_c.png:
+  - "a finger hovering a millimetre above a red button, dramatic lighting, the rest of the frame dark"
+S18_d.png:
+  - "two cartoon figures in a dark fog each peering through binoculars at the other, both looking scared"
+S18_e.png:
+  - "a radar screen in an empty Western control room blinking with blips, an untouched telephone, a chair turned away"
+S19_a.png:
+  - "a heavy file box being stamped and sealed with tape in a government archive, rows of shelves behind"
+S19_b.png:
+  - "a shadowy figure in a tracksuit with his face hidden standing on a Moscow street corner at dawn, a plastic shopping bag in his hand"
+S19_d.png:
+  - "a car driving along a forest road toward a red and white border barrier at dusk, guards with dogs, pine trees"
+S19_e.png:
+  - "close-up of a declassified page with most lines covered by thick black redaction bars, a pencil and reading glasses, no readable text"
+S20_a.png:
+  - "a lakeside villa in Geneva in November, snowy lawn, journalists with cameras outside the gate, grey lake and mountains"
+S20_b.png:
+  - "close-up of two hands shaking in front of a warm fireplace, one with a dark coat sleeve, one with a grey coat sleeve"
+S20_c.png:
+  - "close-up of two fountain pens resting on a signed treaty document on a polished table, the text blurred into soft grey bars, no readable letters"
+S20_d.png:
+  - "a missile launcher truck being crushed by a big machine in a scrapyard, inspectors in winter coats watching and taking notes"
+S20_e.png:
+  - "an empty missile hangar with its doors open onto a snowy field, nothing inside, a single bird flying in"
+S21_a.png:
+  - "a row of dominoes falling one after another on a dark table, motion blur, a lamp"
+S21_b.png:
+  - "two chess kings, one red and one blue, standing very close on a board under a single lamp, the other pieces fallen around them"
+S21_c.png:
+  - "a small brass desk lamp lighting a chair in a dark bunker, a person's coat hung over it, quiet"
+S22_a.png:
+  - "a rusty Cold War bunker door standing open in a forest today, grass growing, sunlight"
+S22_b.png:
+  - "a starry sky over a quiet European city at night, one satellite crossing the sky as a moving dot"

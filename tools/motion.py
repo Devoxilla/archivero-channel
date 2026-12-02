@@ -71,7 +71,8 @@ def plan(script: Path):
                      for b in m.get("beats", [])]
             cam = [dict(c, t=round(c.get("t", 0) * dur, 3)) for c in m.get("cam", [])]
             jobs.append({"comp": "MapScene", "out": str(mdir / f"{Path(shot['img']).stem}.mp4"),
-                         "props": {"seconds": round(dur + 0.1, 2), "beats": beats, "cam": cam, "bg": pic(m.get("bg"))}})
+                         "props": {"seconds": round(dur + 0.1, 2), "beats": beats, "cam": cam, "bg": pic(m.get("bg")),
+                                   **({"map": m["map"]} if m.get("map") else {})}})
     if True:
         for sc, num, title in chapter_scenes(scenes):
             shots = assemble.scene_spec(sc, spec, art) or [{}]

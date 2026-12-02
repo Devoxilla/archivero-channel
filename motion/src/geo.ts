@@ -21,10 +21,39 @@ export const LOC: LL[] = [[34.35, 74.2], [34.5, 74.55], [34.62, 74.85], [34.66, 
 export const INDUS: LL[] = [[35.33, 75.3], [35.3, 75.63], [35.1, 75.95], [34.9, 76.15], [34.72, 76.3], [34.55, 76.55],
   [34.33, 76.85], [34.22, 77.2], [34.13, 77.5], [34.05, 77.75]];
 
-export const KPX = 600; // pixels per degree of latitude at zoom 1
-const C: LL = [34.75, 76.2];
-export const proj = ([lat, lon]: LL): [number, number] => [960 + (lon - C[1]) * 0.8229 * KPX, 540 - (lat - C[0]) * KPX];
-export const pathD = (pts: LL[]) => pts.map((p, i) => `${i ? 'L' : 'M'}${proj(p)[0].toFixed(1)},${proj(p)[1].toFixed(1)}`).join(' ');
+// Regions: each episode's maps pick one with motion {map: 'europe'} (default 'kashmir').
+import EUROPE from './europe.json';
+export type Region = {C: LL; kpx: number; places: Record<string, LL>; lines: Record<string, LL[]>; sides: [string, number, number][];
+  grid: [number, number, number, number, number]; countries?: {n: string; b: string; r: LL[][]}[]; split?: LL[]};
+
+// Iron Curtain (simplified): Baltic coast, inner-German border, Czechoslovak border, Austria-Hungary
+export const CURTAIN: LL[] = [[54.05, 10.85], [53.4, 10.95], [52.6, 10.95], [51.6, 10.6], [50.9, 10.0], [50.4, 11.0],
+  [50.3, 12.1], [49.6, 12.5], [48.8, 13.6], [48.75, 14.7], [48.6, 16.9], [47.7, 17.1], [46.9, 16.3]];
+// the part of modern Germany east of the inner-German border = East Germany (for the 1983 colours)
+const GDR: LL[] = [[55.5, 10.85], [54.05, 10.85], [53.4, 10.95], [52.6, 10.95], [51.6, 10.6], [50.9, 10.0], [50.4, 11.0],
+  [50.3, 12.1], [50.0, 12.6], [50.4, 16.0], [55.5, 16.0]];
+
+export const REGIONS: Record<string, Region> = {
+  kashmir: {C: [34.75, 76.2], kpx: 600, places: PLACES, lines: {loc: LOC, road: NH1, indus: INDUS},
+    sides: [['PAKISTANI SIDE', 35.3, 75.55], ['INDIAN SIDE', 34.15, 76.55]], grid: [74, 78.5, 33.5, 36, 0.5]},
+  europe: {C: [52, 18], kpx: 48, countries: EUROPE as any, split: GDR,
+    places: {MOSCOW: [55.75, 37.62], MONS: [50.45, 3.95], BRUSSELS: [50.85, 4.35], LONDON: [51.5, -0.12],
+      WASHINGTON: [38.9, -77.04], BONN: [50.73, 7.1], BERLIN: [52.52, 13.4], WARSAW: [52.23, 21.01],
+      PRAGUE: [50.08, 14.43], BUDAPEST: [47.5, 19.04], MUTLANGEN: [48.82, 9.88], GENEVA: [46.2, 6.15],
+      SERPUKHOV: [54.92, 37.41], HELSINKI: [60.17, 24.94], VYBORG: [60.71, 28.75], 'FINNISH BORDER': [60.6, 27.8],
+      'EAST GERMANY': [52.4, 12.6], POLAND: [52.1, 19.4], 'WEST GERMANY': [50.6, 8.6], PARIS: [48.86, 2.35],
+      ROME: [41.9, 12.5], KYIV: [50.45, 30.52], MINSK: [53.9, 27.57], OSLO: [59.91, 10.75], ANKARA: [39.93, 32.85],
+      SICILY: [37.5, 14.2], 'UK BASES': [52.4, 0.5], NETHERLANDS: [52.2, 5.5], BELGIUM: [50.6, 4.6], ITALY: [42.5, 12.8],
+      'WARSAW PACT': [53.0, 30.0], NATO: [48.5, 1.5]},
+    lines: {curtain: CURTAIN}, sides: [['NATO', 47.0, 0.0], ['WARSAW PACT', 51.0, 31.0]], grid: [-20, 60, 35, 70, 5]},
+};
+let R: Region = REGIONS.kashmir;
+export const setRegion = (name?: string) => { R = REGIONS[name || 'kashmir'] || REGIONS.kashmir; return R; };
+export const region = () => R;
+export const proj = ([lat, lon]: LL): [number, number] =>
+  [960 + (lon - R.C[1]) * Math.cos((R.C[0] * Math.PI) / 180) * R.kpx, 540 - (lat - R.C[0]) * R.kpx];
+export const pathD = (pts: LL[], close = false) =>
+  pts.map((p, i) => `${i ? 'L' : 'M'}${proj(p)[0].toFixed(1)},${proj(p)[1].toFixed(1)}`).join(' ') + (close ? ' Z' : '');
 export const pathLen = (pts: LL[]) => {
   let n = 0;
   for (let i = 1; i < pts.length; i++) {
@@ -34,4 +63,4 @@ export const pathLen = (pts: LL[]) => {
   }
   return n;
 };
-export const at = (name: string | LL): [number, number] => proj(typeof name === 'string' ? PLACES[name] : name);
+export const at = (name: string | LL): [number, number] => proj(typeof name === 'string' ? R.places[name] : name);

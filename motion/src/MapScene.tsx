@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing} from 'remotion';
-import {INDUS, LOC, NH1, PLACES, at, pathD, pathLen, LL} from './geo';
+import {PLACES, at, pathD, pathLen, LL, setRegion} from './geo';
 import {RED, Tag, YELLOW, useFonts} from './theme';
 
 // A schematic animated map. props.beats = timed events (seconds):
@@ -34,15 +34,20 @@ const camAt = (cam: any[], t: number) => {
   return {x: l.p[0], y: l.p[1], z: l.z};
 };
 
-const LINES: Record<string, {pts: LL[]; color: string; w: number; dash?: string}> = {
-  loc: {pts: LOC, color: RED, w: 7, dash: '22 14'},
-  road: {pts: NH1, color: YELLOW, w: 8},
-  indus: {pts: INDUS, color: '#5FB7E5', w: 6},
+const STYLE: Record<string, {color: string; w: number; dash?: string}> = {
+  loc: {color: RED, w: 7, dash: '22 14'},
+  road: {color: YELLOW, w: 8},
+  indus: {color: '#5FB7E5', w: 6},
+  curtain: {color: '#F2F2F2', w: 6, dash: '18 12'},
 };
+const BLOC: Record<string, string> = {N: '#2E5F96', W: '#8E2F2A', DE: '#2E5F96', '0': '#4A545E'};
 
-export const MapScene: React.FC<{seconds: number; beats: Beat[]; cam?: any[]; bg?: string; note?: string}> = ({
-  beats, cam, bg, note = 'SIMPLIFIED MAP',
+export const MapScene: React.FC<{seconds: number; beats: Beat[]; cam?: any[]; bg?: string; note?: string; map?: string}> = ({
+  beats, cam, bg, note = 'SIMPLIFIED MAP', map,
 }) => {
+  const REG = setRegion(map);
+  const LINES: Record<string, {pts: LL[]; color: string; w: number; dash?: string}> = Object.fromEntries(
+    Object.entries(REG.lines).map(([k, pts]) => [k, {pts, ...(STYLE[k] || {color: RED, w: 7, dash: '22 14'})}]));
   useFonts();
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -97,17 +102,36 @@ export const MapScene: React.FC<{seconds: number; beats: Beat[]; cam?: any[]; bg
       <svg width={1920} height={1080} style={{position: 'absolute'}}>
         <g style={{transform: world}}>
           {/* faint grid of meridians/parallels */}
-          {Array.from({length: 9}, (_, i) => 74 + i * 0.5).map((lon) => (
-            <path key={'g' + lon} d={pathD([[33.5, lon], [36, lon]])} stroke="rgba(255,255,255,0.07)" strokeWidth={1.5 * inv} />
-          ))}
-          {Array.from({length: 6}, (_, i) => 33.5 + i * 0.5).map((lat) => (
-            <path key={'h' + lat} d={pathD([[lat, 73.5], [lat, 78.5]])} stroke="rgba(255,255,255,0.07)" strokeWidth={1.5 * inv} />
-          ))}
+          {REG.countries && (
+            <g>
+              {REG.split && <clipPath id="split"><path d={pathD(REG.split, true)} /></clipPath>}
+              {REG.countries.map((cn, i) => {
+                const hlOn = (b: Beat) => b.hl && t >= b.t && (b.out === undefined || t < b.out);
+                const hl = beats.find((b) => hlOn(b) && [].concat(b.hl).includes(cn.n));
+                const hlE = cn.b === 'DE' && beats.find((b) => hlOn(b) && [].concat(b.hl).includes('East Germany'));
+                const d = cn.r.map((r) => pathD(r, true)).join(' ');
+                const k = hl ? 0.55 + 0.45 * Math.sin((t - hl.t) * 5) : 0;
+                return (
+                  <g key={'c' + i}>
+                    <path d={d} fill={BLOC[cn.b] || BLOC['0']} stroke="#0B1118" strokeWidth={2 * inv} strokeLinejoin="round" />
+                    {cn.b === 'DE' && REG.split && <path d={d} fill={BLOC.W} clipPath="url(#split)" />}
+                    {hl && <path d={d} fill={hl.color || YELLOW} opacity={0.45 * k} stroke={hl.color || YELLOW} strokeWidth={4 * inv} />}
+                    {hlE && REG.split && <path d={d} clipPath="url(#split)" fill={hlE.color || YELLOW}
+                      opacity={0.45 * (0.55 + 0.45 * Math.sin((t - hlE.t) * 5))} />}
+                  </g>
+                );
+              })}
+            </g>
+          )}
+          {(() => { const [x0, x1, y0, y1, st] = REG.grid; const ls = [];
+            for (let lon = x0; lon <= x1 + 1e-6; lon += st) ls.push(<path key={'g' + lon} d={pathD([[y0, lon], [y1, lon]])} stroke="rgba(255,255,255,0.07)" strokeWidth={1.5 * inv} />);
+            for (let lat = y0; lat <= y1 + 1e-6; lat += st) ls.push(<path key={'h' + lat} d={pathD([[lat, x0 - st], [lat, x1 + st]])} stroke="rgba(255,255,255,0.07)" strokeWidth={1.5 * inv} />);
+            return ls; })()}
           {/* which side is which, faint so the story stays on the beats */}
-          {([['PAKISTANI SIDE', 35.3, 75.55], ['INDIAN SIDE', 34.15, 76.55]] as const).map(([txt, lat, lon]) => {
+          {REG.sides.map(([txt, lat, lon]) => {
             const [x, y] = at([lat, lon]);
             return (
-              <text key={txt} x={x} y={y} textAnchor="middle" fill="#fff" opacity={0.16} fontFamily="Anton"
+              <text key={txt} x={x} y={y} textAnchor="middle" fill="#fff" opacity={REG.countries ? 0.3 : 0.16} fontFamily="Anton"
                 fontSize={56 * inv} letterSpacing={10 * inv}>{txt}</text>
             );
           })}
