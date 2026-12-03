@@ -1,6 +1,6 @@
 # Shot list: EP004-able-archer
 
-108 pictures, 48 done, plus 1 character references.
+108 pictures, 58 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -282,43 +282,43 @@ a Soviet Air Defence lieutenant colonel in a uniform seen from behind, sitting a
 a Soviet early-warning satellite in orbit high above the Earth, bright sunlight glinting off high clouds below, the satellite's sensors aimed down, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_f.png  (S08, shot 6)
+### [x] S08_f.png  (S08, shot 6)
 
 ```
 dawn over a quiet snowy Russian forest, a single lit bunker entrance among the trees, smoke from a chimney, peaceful, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_a.png  (S09, shot 1)
+### [x] S09_a.png  (S09, shot 1)
 
 ```
 smoke rising over a ruined four-storey concrete building in Beirut in 1983, rubble, rescue workers and soldiers digging, grey dawn, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_b.png  (S09, shot 2)
+### [x] S09_b.png  (S09, shot 2)
 
 ```
 American paratroopers of 1983 jumping from cargo planes over a green tropical Caribbean island, blue sea, small houses and palm trees below, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_c.png  (S09, shot 3)
+### [x] S09_c.png  (S09, shot 3)
 
 ```
 respectful portrait of Margaret Thatcher in 1983, a British prime minister with a blonde helmet of hair, a dark blue suit and pearls, frowning while holding a telephone receiver, an elegant office, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_d.png  (S09, shot 4)
+### [x] S09_d.png  (S09, shot 4)
 
 ```
 Soviet Army officers of 1983 in olive-brown uniforms with gold shoulder boards and wide peaked caps with a small red star, stern faces, two officers in a dim Moscow office reading a stack of news reports by lamp light, a globe on the desk, grim faces, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_e.png  (S09, shot 5)
+### [x] S09_e.png  (S09, shot 5)
 
 ```
 huge American transport planes of the 1980s landing at a European airbase in autumn, long lines of soldiers in green uniforms with duffel bags walking across the tarmac, autumn trees, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S09_f.png  (S09, shot 6)
+### [x] S09_f.png  (S09, shot 6)
 
 ```
 a heavy steel bunker door slowly closing on a lit command room full of maps and officers, a red light above the door, dark corridor, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -330,7 +330,7 @@ a heavy steel bunker door slowly closing on a lit command room full of maps and 
 , bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_a.png  (S11, shot 1)
+### [x] S11_a.png  (S11, shot 1)
 
 ```
 the modern low headquarters buildings of NATO's military command near Mons in Belgium in 1983, flags on poles with no designs, autumn trees, grey sky, cars parked outside, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -342,13 +342,13 @@ the modern low headquarters buildings of NATO's military command near Mons in Be
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_c.png  (S11, shot 3)
+### [x] S11_c.png  (S11, shot 3)
 
 ```
 NATO staff officers of 1983 in olive-green and light blue shirt-sleeve uniforms with shoulder boards, short 1980s haircuts and moustaches, plain name tags with no letters, officers in a command room moving small red markers labelled with nothing across a big table map of Europe from the east toward the west, worried faces, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_d.png  (S11, shot 4)
+### [x] S11_d.png  (S11, shot 4)
 
 ```
 a wall of five alert lamps in a NATO command room going from green to yellow to orange to red, an officer reaching up to switch the last one, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
