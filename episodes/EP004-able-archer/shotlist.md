@@ -1,6 +1,6 @@
 # Shot list: EP004-able-archer
 
-108 pictures, 3 done, plus 1 character references.
+108 pictures, 18 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -18,37 +18,37 @@ character reference sheet of a short round-bodied archivist with a pale round fa
 
 ## Shots
 
-### [ ] S01_a.png  (S01, shot 1)
+### [x] S01_a.png  (S01, shot 1)
 
 ```
 a cramped Cold War underground command bunker of the 1980s, concrete walls, rows of green-glowing radar screens, big wall maps of Europe with no words, red telephones, dim fluorescent light, NATO officers of 1983 in shirt-sleeve uniforms leaning over a huge glowing table map of Europe covered in small red and blue markers, cigarette smoke, tense faces, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_b.png  (S01, shot 2)
+### [x] S01_b.png  (S01, shot 2)
 
 ```
 close-up of an officer's hand typing on a bulky 1980s teleprinter, a long paper strip spilling out with grey blurred bars instead of letters, a red alert lamp glowing, no readable text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_c.png  (S01, shot 3)
+### [x] S01_c.png  (S01, shot 3)
 
 ```
 a gloved hand lifting the clear plastic cover off a big red key switch on a military console, warning lights, dramatic red light, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_d.png  (S01, shot 4)
+### [x] S01_d.png  (S01, shot 4)
 
 ```
 Soviet Army officers of 1983 in olive-brown uniforms with gold shoulder boards and wide peaked caps with a small red star, stern faces, three officers in a dark Soviet command room staring at a wall map of Europe with blinking lights, one holding a red telephone, alarm on their faces, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_e.png  (S01, shot 5)
+### [x] S01_e.png  (S01, shot 5)
 
 ```
 a Soviet swept-wing fighter-bomber of the 1980s on a snowy East German airfield at night under floodlights, ground crew rushing around it, a fuel truck, steam from breath, tense, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S01_f.png  (S01, shot 6)
+### [x] S01_f.png  (S01, shot 6)
 
 ```
 a calm Western European city at night in 1983, lit apartment windows, a couple watching television through a window, snow falling, nobody aware of anything, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -60,13 +60,13 @@ a calm Western European city at night in 1983, lit apartment windows, a couple w
 , bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S02_b.png  (S02, shot 2)
+### [x] S02_b.png  (S02, shot 2)
 
 ```
 a thick old cardboard archive folder lying on a desk, tied with string, a red wax seal, faded photographs of missiles, radar screens and soldiers sticking out of it, lamp light, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S02_c.png  (S02, shot 3)
+### [x] S02_c.png  (S02, shot 3)
 
 ```
 split picture, on the left a NATO command room with officers in blue-grey light, on the right a Soviet command room with officers in red light, a thin dark wall dividing the two halves, mirror composition, no flags, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -78,13 +78,13 @@ split picture, on the left a NATO command room with officers in blue-grey light,
 , bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_a.png  (S03, shot 1)
+### [x] S03_a.png  (S03, shot 1)
 
 ```
 a closed conference in a grand wood-panelled hall in Moscow in 1981, rows of men in dark suits at long tables listening to a speaker at a podium far away, heavy red curtains, chandeliers, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_b.png  (S03, shot 2)
+### [x] S03_b.png  (S03, shot 2)
 
 ```
 respectful portrait of Yuri Andropov in 1981, an elderly Soviet official with thin swept-back grey hair, rectangular glasses and a dark suit, cold calm expression, standing at a podium, dark background, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -186,7 +186,7 @@ split picture, on the left a shining protective dome over an American town, on t
 a Soviet SS-20 mobile missile on a huge six-axle truck driving out of a forest at dusk, the long missile tube raised, soldiers walking beside it, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_b.png  (S06, shot 2)
+### [x] S06_b.png  (S06, shot 2)
 
 ```
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -198,7 +198,7 @@ stylised flat cartoon map of Europe in the 1980s seen from above, the west in bl
 a Pershing II missile on its launcher truck in a dark German pine forest, the missile raised toward the sky, American soldiers in winter camouflage, mist, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_d.png  (S06, shot 4)
+### [x] S06_d.png  (S06, shot 4)
 
 ```
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -336,7 +336,7 @@ a heavy steel bunker door slowly closing on a lit command room full of maps and 
 the modern low headquarters buildings of NATO's military command near Mons in Belgium in 1983, flags on poles with no designs, autumn trees, grey sky, cars parked outside, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_b.png  (S11, shot 2)
+### [x] S11_b.png  (S11, shot 2)
 
 ```
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -402,7 +402,7 @@ a Soviet teleprinter clattering in a dark KGB communications room at night, a lo
 a thick declassified report lying on a desk with black redaction bars across its blurred grey pages, a paper clip and a pen, no readable text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_c.png  (S13, shot 3)
+### [x] S13_c.png  (S13, shot 3)
 
 ```
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -588,7 +588,7 @@ a dark wooden archive room in Washington with rows of grey filing cabinets, one 
 a lone man's dark silhouette jogging along a grey Moscow street in summer 1985, his face hidden, a shadowy car following slowly behind him, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S19_c.png  (S19, shot 3)
+### [x] S19_c.png  (S19, shot 3)
 
 ```
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
