@@ -1,6 +1,6 @@
 # Shot list: EP004-able-archer
 
-108 pictures, 28 done, plus 1 character references.
+108 pictures, 38 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -150,37 +150,37 @@ Soviet Army officers of 1983 in olive-brown uniforms with gold shoulder boards a
 respectful portrait of Ronald Reagan in 1981, an American president with dark brown pompadour hair, a dark suit and a warm confident smile, the White House columns behind him, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_b.png  (S05, shot 2)
+### [x] S05_b.png  (S05, shot 2)
 
 ```
 an American factory floor in the early 1980s building military jets in a huge hangar, workers, sparks, rows of grey fighter planes on assembly lines, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_c.png  (S05, shot 3)
+### [x] S05_c.png  (S05, shot 3)
 
 ```
 an American bomber flying low over a grey Arctic sea toward a snowy coastline at dusk, a Soviet radar dish on the coast turning toward it, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_d.png  (S05, shot 4)
+### [x] S05_d.png  (S05, shot 4)
 
 ```
 a packed convention hall in Florida in 1983, a speaker at a podium far away under bright lights, a large audience applauding, no readable banners, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_e.png  (S05, shot 5)
+### [x] S05_e.png  (S05, shot 5)
 
 ```
 satellites in orbit above the Earth firing thin laser beams at nuclear missiles rising from the clouds, a glowing defensive shield, space background, 1980s science fiction style, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_f.png  (S05, shot 6)
+### [x] S05_f.png  (S05, shot 6)
 
 ```
 split picture, on the left a shining protective dome over an American town, on the right worried Soviet officers looking at the same dome on a screen in a dark room, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_a.png  (S06, shot 1)
+### [x] S06_a.png  (S06, shot 1)
 
 ```
 a Soviet SS-20 mobile missile on a huge six-axle truck driving out of a forest at dusk, the long missile tube raised, soldiers walking beside it, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -192,7 +192,7 @@ a Soviet SS-20 mobile missile on a huge six-axle truck driving out of a forest a
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_c.png  (S06, shot 3)
+### [x] S06_c.png  (S06, shot 3)
 
 ```
 a Pershing II missile on its launcher truck in a dark German pine forest, the missile raised toward the sky, American soldiers in winter camouflage, mist, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -204,19 +204,19 @@ a Pershing II missile on its launcher truck in a dark German pine forest, the mi
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_e.png  (S06, shot 5)
+### [x] S06_e.png  (S06, shot 5)
 
 ```
 a huge peace march through a Western European city in 1983, thousands of people with blank placards and white doves, a church tower behind, the placards with no readable letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S06_f.png  (S06, shot 6)
+### [x] S06_f.png  (S06, shot 6)
 
 ```
 an empty negotiating table in a Geneva conference room, two rows of chairs facing each other, closed folders, a lake view through the window, a wall clock, cold light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_a.png  (S07, shot 1)
+### [x] S07_a.png  (S07, shot 1)
 
 ```
 a Boeing 747 jumbo jet of the early 1980s in plain white and light blue livery with no lettering flying at night above the clouds under a crescent moon, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
