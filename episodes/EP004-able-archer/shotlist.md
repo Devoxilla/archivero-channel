@@ -1,6 +1,6 @@
 # Shot list: EP004-able-archer
 
-108 pictures, 68 done, plus 1 character references.
+108 pictures, 74 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -420,37 +420,37 @@ a row of Soviet swept-wing fighter-bombers in concrete shelters on a misty airfi
 the same misty Soviet airfield a few days later in calm morning light, the jets parked quietly, ground crew walking away, crows on the fence, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_a.png  (S14, shot 1)
+### [x] S14_a.png  (S14, shot 1)
 
 ```
 an American Air Force headquarters in West Germany at night in 1983, a lit window in a low building, an American flag on a pole, rain, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_b.png  (S14, shot 2)
+### [x] S14_b.png  (S14, shot 2)
 
 ```
 an American Air Force general of the 1980s in a blue uniform seen from behind, standing in a dim office reading intelligence reports, a wall map of Europe with pins in front of him, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_c.png  (S14, shot 3)
+### [x] S14_c.png  (S14, shot 3)
 
 ```
 a desk telephone and a big alert switch on a desk in a dim American military office, a hand resting next to it but not touching it, tension, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_d.png  (S14, shot 4)
+### [x] S14_d.png  (S14, shot 4)
 
 ```
 the same American general seen from behind, sitting down calmly and taking off his glasses, the telephone untouched on the desk, a cup of coffee, a clock showing late night, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S14_e.png  (S14, shot 5)
+### [x] S14_e.png  (S14, shot 5)
 
 ```
 close-up of a typewritten memo being signed with a fountain pen, the text blurred into grey bars, a retirement medal box on the desk, warm lamp light, no readable letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S15_a.png  (S15, shot 1)
+### [x] S15_a.png  (S15, shot 1)
 
 ```
 the Soviet embassy in London at night in 1983, a large pale building behind iron railings in a leafy street, a black car waiting, fog and street lamps, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
