@@ -1,6 +1,6 @@
 # Shot list: EP004-able-archer
 
-108 pictures, 18 done, plus 1 character references.
+108 pictures, 28 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -90,61 +90,61 @@ a closed conference in a grand wood-panelled hall in Moscow in 1981, rows of men
 respectful portrait of Yuri Andropov in 1981, an elderly Soviet official with thin swept-back grey hair, rectangular glasses and a dark suit, cold calm expression, standing at a podium, dark background, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_c.png  (S03, shot 3)
+### [x] S03_c.png  (S03, shot 3)
 
 ```
 a thick secret folder with a red diagonal stripe lying on a dark desk, a black and white photo of a missile clipped to it, a magnifying glass and a desk lamp, no readable text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_d.png  (S03, shot 4)
+### [x] S03_d.png  (S03, shot 4)
 
 ```
 a Soviet KGB officer of 1983 in a grey suit, a wide 1980s tie and a dark overcoat, short neat hair, seen in three-quarter view, standing in a dark street at night looking up at a big government office building, counting the lit windows, his breath steaming, a notebook in his hand, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_e.png  (S03, shot 5)
+### [x] S03_e.png  (S03, shot 5)
 
 ```
 the entrance of a blood donation centre in a Western city in the early 1980s, a small queue of people, a nurse in white, a man in an overcoat watching from across the street, no readable signs, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S03_f.png  (S03, shot 6)
+### [x] S03_f.png  (S03, shot 6)
 
 ```
 a Soviet KGB officer of 1983 in a grey suit, a wide 1980s tie and a dark overcoat, short neat hair, seen in three-quarter view, sitting at a desk in a cramped embassy office typing a report on an old typewriter, piles of paper, a tired cynical expression, a portrait frame on the wall with no face visible, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_a.png  (S04, shot 1)
+### [x] S04_a.png  (S04, shot 1)
 
 ```
 the Kremlin towers in Moscow on a grey winter day in 1982, snow on the red walls, a black limousine leaving through a gate, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_b.png  (S04, shot 2)
+### [x] S04_b.png  (S04, shot 2)
 
 ```
 respectful portrait of Leonid Brezhnev in his last years, an old Soviet leader with thick dark eyebrows, a heavy face and a dark suit covered in medals, tired eyes, a dim Kremlin office, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_c.png  (S04, shot 3)
+### [x] S04_c.png  (S04, shot 3)
 
 ```
 a hospital room in Moscow in 1983 turned into an office, a hospital bed beside a desk piled with red folders, medical machines, a heavy telephone, cold winter light through the window, the bed empty, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_d.png  (S04, shot 4)
+### [x] S04_d.png  (S04, shot 4)
 
 ```
 German tanks of 1941 rolling across a summer wheat field at dawn, explosions on the horizon, a burning village, dramatic orange sky, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S04_e.png  (S04, shot 5)
+### [x] S04_e.png  (S04, shot 5)
 
 ```
 Soviet Army officers of 1983 in olive-brown uniforms with gold shoulder boards and wide peaked caps with a small red star, stern faces, a group of old Soviet marshals with many medals around a table in a dim room, staring at a map of the West, worried faces, one tapping the map, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S05_a.png  (S05, shot 1)
+### [x] S05_a.png  (S05, shot 1)
 
 ```
 respectful portrait of Ronald Reagan in 1981, an American president with dark brown pompadour hair, a dark suit and a warm confident smile, the White House columns behind him, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
