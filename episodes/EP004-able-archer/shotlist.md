@@ -1,6 +1,6 @@
 # Shot list: EP004-able-archer
 
-108 pictures, 38 done, plus 1 character references.
+108 pictures, 48 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -222,61 +222,61 @@ an empty negotiating table in a Geneva conference room, two rows of chairs facin
 a Boeing 747 jumbo jet of the early 1980s in plain white and light blue livery with no lettering flying at night above the clouds under a crescent moon, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_b.png  (S07, shot 2)
+### [x] S07_b.png  (S07, shot 2)
 
 ```
 an airline cockpit at night seen from behind the two pilots, glowing round instruments, a dark ocean below, a bright star, calm, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_c.png  (S07, shot 3)
+### [x] S07_c.png  (S07, shot 3)
 
 ```
 a Soviet radar station on a snowy Pacific island at night, a glowing green radar screen with one blip, a radar operator in a fur hat pointing at it, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_d.png  (S07, shot 4)
+### [x] S07_d.png  (S07, shot 4)
 
 ```
 a Soviet interceptor jet of the 1980s in the dark sky firing a missile with a bright exhaust trail toward a distant airliner's lights, clouds below, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_e.png  (S07, shot 5)
+### [x] S07_e.png  (S07, shot 5)
 
 ```
 a dark cold sea at dawn near a snowy island, small debris floating, a fishing boat searching with a spotlight, grey sky, mournful, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S07_f.png  (S07, shot 6)
+### [x] S07_f.png  (S07, shot 6)
 
 ```
 split picture, on the left an angry American president at a desk with a microphone in the Oval Office, on the right a Soviet general pointing at a map in front of journalists, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_a.png  (S08, shot 1)
+### [x] S08_a.png  (S08, shot 1)
 
 ```
 a secret Soviet early-warning command bunker at night in 1983, a huge wall screen showing a map of the world, rows of consoles, a few officers in uniform, dim light, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_b.png  (S08, shot 2)
+### [x] S08_b.png  (S08, shot 2)
 
 ```
 a big red warning panel flashing in a dark Soviet command room, a siren light spinning, papers flying, shadows of officers jumping up, no readable text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_c.png  (S08, shot 3)
+### [x] S08_c.png  (S08, shot 3)
 
 ```
 a glowing green console screen in a Soviet bunker showing five small missile symbols rising over a curved horizon, a hand hovering over a telephone, no letters, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_d.png  (S08, shot 4)
+### [x] S08_d.png  (S08, shot 4)
 
 ```
 a Soviet Air Defence lieutenant colonel in a uniform seen from behind, sitting at a command desk facing a wall of flashing screens, one hand on a telephone, tense stillness, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S08_e.png  (S08, shot 5)
+### [x] S08_e.png  (S08, shot 5)
 
 ```
 a Soviet early-warning satellite in orbit high above the Earth, bright sunlight glinting off high clouds below, the satellite's sensors aimed down, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
