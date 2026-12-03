@@ -1,6 +1,6 @@
 # Shot list: EP004-able-archer
 
-108 pictures, 58 done, plus 1 character references.
+108 pictures, 68 done, plus 1 character references.
 
 **In the Gemini app** (gemini.google.com, Plus plan):
 1. Make the character references first (top of this list). Keep the best one of each.
@@ -354,49 +354,49 @@ NATO staff officers of 1983 in olive-green and light blue shirt-sleeve uniforms 
 a wall of five alert lamps in a NATO command room going from green to yellow to orange to red, an officer reaching up to switch the last one, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S11_e.png  (S11, shot 5)
+### [x] S11_e.png  (S11, shot 5)
 
 ```
 close-up of a sealed envelope with a red border being opened by two officers with two keys, a heavy metal box on a desk, no readable text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S12_a.png  (S12, shot 1)
+### [x] S12_a.png  (S12, shot 1)
 
 ```
 a stack of new military message forms in a tray in a 1983 command room, the forms covered in grey blurred bars with no readable letters, a red stamp mark, an officer's hand taking one, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S12_b.png  (S12, shot 2)
+### [x] S12_b.png  (S12, shot 2)
 
 ```
 a military radio set of the 1980s with its dials and a switched-off speaker in a silent command post, an officer with headphones around his neck waiting, a clock on the wall, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S12_c.png  (S12, shot 3)
+### [x] S12_c.png  (S12, shot 3)
 
 ```
 an empty VIP chair at the head of a long table in a command bunker, a name card turned face down, a cup of coffee left untouched, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S12_d.png  (S12, shot 4)
+### [x] S12_d.png  (S12, shot 4)
 
 ```
 a Soviet KGB officer of 1983 in a grey suit, a wide 1980s tie and a dark overcoat, short neat hair, seen in three-quarter view, at night in a dark office listening to a crackling radio receiver with headphones, writing quickly in a notebook, a wall map of Western Europe behind him with pins, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S12_e.png  (S12, shot 5)
+### [x] S12_e.png  (S12, shot 5)
 
 ```
 a theatre mask of a smiling face held in front of a grim face of a soldier in a gas mask, dark background, symbolic, no text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_a.png  (S13, shot 1)
+### [x] S13_a.png  (S13, shot 1)
 
 ```
 a Soviet teleprinter clattering in a dark KGB communications room at night, a long paper strip with grey blurred bars instead of letters, a red lamp flashing, an operator rushing in, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_b.png  (S13, shot 2)
+### [x] S13_b.png  (S13, shot 2)
 
 ```
 a thick declassified report lying on a desk with black redaction bars across its blurred grey pages, a paper clip and a pen, no readable text, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
@@ -408,13 +408,13 @@ a thick declassified report lying on a desk with black redaction bars across its
 stylised flat cartoon map of Europe in the 1980s seen from above, the west in blue, the east in red, absolutely no words, no letters, no labels, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_d.png  (S13, shot 4)
+### [x] S13_d.png  (S13, shot 4)
 
 ```
 a row of Soviet swept-wing fighter-bombers in concrete shelters on a misty airfield at dawn, ground crews loading them with bombs under floodlights, steam and cold air, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
 ```
 
-### [ ] S13_e.png  (S13, shot 5)
+### [x] S13_e.png  (S13, shot 5)
 
 ```
 the same misty Soviet airfield a few days later in calm morning light, the jets parked quietly, ground crew walking away, crows on the fence, bold thick black outlines, flat bright colours with simple cel shading, cartoon illustration in the style of a modern adult animated history explainer, expressive slightly exaggerated faces, clean background with clear depth, high detail, no text, no watermark, 16:9
