@@ -1,0 +1,1028 @@
+1
+00:00:00,000 --> 00:00:01,110
+November 1983.
+
+2
+00:00:01,110 --> 00:00:04,518
+At NATO's military headquarters in Belgium,
+
+3
+00:00:04,518 --> 00:00:08,084
+officers are practicing the end of the world.
+
+4
+00:00:08,084 --> 00:00:11,730
+On their maps, a war in Europe is going badly.
+
+5
+00:00:11,730 --> 00:00:14,107
+Messages fly between capitals.
+
+6
+00:00:14,107 --> 00:00:19,735
+Then, on paper, the generals ask for permission to use nuclear weapons.
+
+7
+00:00:19,735 --> 00:00:23,697
+It is only a game, an exercise called Able Archer.
+
+8
+00:00:23,697 --> 00:00:28,136
+But far to the east, some in the Soviet military and the
+
+9
+00:00:28,136 --> 00:00:31,068
+KGB are not sure it is a game at all.
+
+10
+00:00:31,068 --> 00:00:36,695
+In East Germany and Poland, Soviet aircraft able to carry nuclear bombs
+
+11
+00:00:36,695 --> 00:00:38,439
+are put on high alert.
+
+12
+00:00:38,439 --> 00:00:41,451
+And almost nobody in the West notices.
+
+13
+00:00:41,451 --> 00:00:44,859
+This is the story of the war scare of 1983,
+
+14
+00:00:44,859 --> 00:00:48,425
+and why we only learned about it years later.
+
+15
+00:00:49,025 --> 00:00:51,322
+Good evening, this is Brinkman.
+
+16
+00:00:51,322 --> 00:00:53,545
+Every war starts at the brink,
+
+17
+00:00:53,545 --> 00:00:57,546
+and some brinks are invisible while you stand on them.
+
+18
+00:00:57,546 --> 00:00:59,843
+Able Archer 83 was never a war.
+
+19
+00:00:59,843 --> 00:01:03,399
+No shot was fired, and no missile left its silo.
+
+20
+00:01:03,399 --> 00:01:07,474
+But it came at the end of what many historians call the
+
+21
+00:01:07,474 --> 00:01:12,439
+most dangerous year of the Cold War since the Cuban Missile Crisis,
+
+22
+00:01:12,439 --> 00:01:17,032
+a year of new missiles, a shot-down airliner and a false alarm
+
+23
+00:01:17,032 --> 00:01:18,440
+in a Soviet bunker.
+
+24
+00:01:18,440 --> 00:01:22,738
+To understand why a NATO paper exercise frightened anyone,
+
+25
+00:01:22,738 --> 00:01:26,146
+we have to start two years earlier, in Moscow.
+
+26
+00:01:26,146 --> 00:01:27,850
+So let's open the file.
+
+27
+00:01:28,450 --> 00:01:32,516
+In May 1981, at a closed conference of the KGB in Moscow,
+
+28
+00:01:32,516 --> 00:01:36,226
+its chairman, Yuri Andropov, made a startling claim.
+
+29
+00:01:36,226 --> 00:01:39,436
+The new American government of Ronald Reagan,
+
+30
+00:01:39,436 --> 00:01:45,001
+he said, was actively preparing a surprise nuclear attack on the Soviet Union.
+
+31
+00:01:45,001 --> 00:01:48,282
+The KGB and the military intelligence service,
+
+32
+00:01:48,282 --> 00:01:53,062
+the GRU, were ordered to start a huge new intelligence operation to
+
+33
+00:01:53,062 --> 00:01:54,346
+detect it in time.
+
+34
+00:01:54,346 --> 00:01:59,483
+It was called RYaN, a Russian abbreviation for "nuclear missile attack".
+
+35
+00:01:59,483 --> 00:02:04,405
+Soviet spies across the West were given a list of signs to watch for.
+
+36
+00:02:04,405 --> 00:02:08,614
+How many windows stayed lit at night in government offices.
+
+37
+00:02:08,614 --> 00:02:11,682
+Whether blood banks were buying more blood.
+
+38
+00:02:11,682 --> 00:02:16,247
+Whether officials were moving their families out of the capital.
+
+39
+00:02:16,247 --> 00:02:23,096
+Soviet intelligence officers abroad were expected to report on signs like these again and again.
+
+40
+00:02:23,096 --> 00:02:27,376
+Some of them, privately, thought the whole thing was absurd.
+
+41
+00:02:27,376 --> 00:02:32,299
+But in the Soviet system, reports that confirmed the boss's fear were
+
+42
+00:02:32,299 --> 00:02:34,225
+the safest reports to send.
+
+43
+00:02:34,825 --> 00:02:36,814
+Why was Moscow so afraid?
+
+44
+00:02:36,814 --> 00:02:40,314
+Part of the answer is in the Kremlin itself.
+
+45
+00:02:40,314 --> 00:02:43,894
+The Soviet Union was led by old and sick men.
+
+46
+00:02:43,894 --> 00:02:46,917
+Leonid Brezhnev died in November 1982,
+
+47
+00:02:46,917 --> 00:02:50,974
+and Andropov, the former KGB chief, took his place.
+
+48
+00:02:50,974 --> 00:02:54,872
+He was already seriously ill with kidney disease,
+
+49
+00:02:54,872 --> 00:03:00,680
+and within a year he was running the country largely from a hospital bed.
+
+50
+00:03:00,680 --> 00:03:05,373
+Andropov and his generals remembered the 22nd of June 1941,
+
+51
+00:03:05,373 --> 00:03:12,692
+when Hitler's armies had attacked the Soviet Union by surprise and caught Stalin unprepared.
+
+52
+00:03:12,692 --> 00:03:17,227
+They had promised themselves it would never happen again.
+
+53
+00:03:17,227 --> 00:03:21,125
+And now they believed the West was pulling ahead.
+
+54
+00:03:21,725 --> 00:03:28,094
+Ronald Reagan came to office in January 1981 promising to rebuild American strength.
+
+55
+00:03:28,094 --> 00:03:30,369
+Defense spending climbed fast.
+
+56
+00:03:30,369 --> 00:03:35,222
+American planes and ships began probing close to Soviet borders,
+
+57
+00:03:35,222 --> 00:03:39,847
+part of a quiet campaign to show that the United States could
+
+58
+00:03:39,847 --> 00:03:43,032
+reach the Soviet Union from any direction.
+
+59
+00:03:43,032 --> 00:03:44,548
+Then came the words.
+
+60
+00:03:44,548 --> 00:03:47,430
+In March 1983, in a speech in Florida,
+
+61
+00:03:47,430 --> 00:03:50,918
+Reagan called the Soviet Union an evil empire.
+
+62
+00:03:50,918 --> 00:03:56,150
+Two weeks later, he announced a plan for a space-based shield against
+
+63
+00:03:56,150 --> 00:04:00,017
+nuclear missiles, the Strategic Defense Initiative,
+
+64
+00:04:00,017 --> 00:04:03,201
+which critics quickly nicknamed Star Wars.
+
+65
+00:04:03,201 --> 00:04:06,083
+In Washington it sounded like defense.
+
+66
+00:04:06,083 --> 00:04:10,405
+In Moscow, some leaders feared it was the last piece of a
+
+67
+00:04:10,405 --> 00:04:13,893
+first-strike plan: hit the Soviet Union first,
+
+68
+00:04:13,893 --> 00:04:16,850
+then shoot down whatever it fired back.
+
+69
+00:04:17,450 --> 00:04:20,047
+And then there were the missiles.
+
+70
+00:04:20,047 --> 00:04:24,770
+In the late 1970s the Soviet Union had deployed a new mobile
+
+71
+00:04:24,770 --> 00:04:28,233
+missile, the SS-20, aimed at Western Europe.
+
+72
+00:04:28,233 --> 00:04:34,293
+In December 1979 NATO answered with what it called the double-track decision.
+
+73
+00:04:34,293 --> 00:04:37,598
+Negotiate with Moscow, and if that failed,
+
+74
+00:04:37,598 --> 00:04:43,029
+place new American missiles in Europe from late 1983: 108 Pershing II
+
+75
+00:04:43,029 --> 00:04:48,617
+missiles in West Germany and 464 cruise missiles across five countries.
+
+76
+00:04:48,617 --> 00:04:52,001
+Soviet leaders feared the Pershing II most.
+
+77
+00:04:52,001 --> 00:04:54,363
+It was fast and very accurate.
+
+78
+00:04:54,363 --> 00:05:00,266
+Moscow believed it could reach command centers deep inside the Soviet Union
+
+79
+00:05:00,266 --> 00:05:03,571
+in roughly ten minutes, too fast to react.
+
+80
+00:05:03,571 --> 00:05:07,979
+Huge peace marches filled the streets of Western Europe.
+
+81
+00:05:07,979 --> 00:05:10,891
+But the deadline was the end of 1983,
+
+82
+00:05:10,891 --> 00:05:14,275
+and the talks in Geneva were going nowhere.
+
+83
+00:05:14,875 --> 00:05:17,198
+On the 1st of September 1983,
+
+84
+00:05:17,198 --> 00:05:19,600
+a Korean Air Lines Boeing 747,
+
+85
+00:05:19,600 --> 00:05:23,525
+Flight 007, from New York to Seoul via Anchorage,
+
+86
+00:05:23,525 --> 00:05:30,412
+strayed hundreds of miles off course into Soviet airspace over Kamchatka and Sakhalin.
+
+87
+00:05:30,412 --> 00:05:33,696
+Soviet air defenses tracked it for hours.
+
+88
+00:05:33,696 --> 00:05:37,060
+A Soviet fighter pilot fired two missiles,
+
+89
+00:05:37,060 --> 00:05:39,863
+and the airliner fell into the sea.
+
+90
+00:05:39,863 --> 00:05:42,746
+All 269 people on board were killed,
+
+91
+00:05:42,746 --> 00:05:45,469
+including an American congressman.
+
+92
+00:05:45,469 --> 00:05:51,315
+Moscow first denied it, then claimed the plane had been on a spy mission.
+
+93
+00:05:51,315 --> 00:05:54,679
+Reagan called it a crime against humanity.
+
+94
+00:05:54,679 --> 00:05:57,322
+The anger on both sides was real,
+
+95
+00:05:57,322 --> 00:05:59,244
+and so was the mistrust.
+
+96
+00:05:59,244 --> 00:06:04,450
+For weeks, each side's worst image of the other seemed confirmed.
+
+97
+00:06:05,050 --> 00:06:09,121
+Three weeks later, on the night of the 26th of September,
+
+98
+00:06:09,121 --> 00:06:12,193
+in a secret command bunker south of Moscow,
+
+99
+00:06:12,193 --> 00:06:13,479
+an alarm went off.
+
+100
+00:06:13,479 --> 00:06:19,764
+The Soviet early-warning satellites reported that an American missile had been launched.
+
+101
+00:06:19,764 --> 00:06:22,479
+Then another, and another, up to five.
+
+102
+00:06:22,479 --> 00:06:26,550
+The officer on duty, Lieutenant Colonel Stanislav Petrov,
+
+103
+00:06:26,550 --> 00:06:29,479
+had to decide what to tell his superiors.
+
+104
+00:06:29,479 --> 00:06:34,550
+He reasoned that a real American first strike would involve hundreds of
+
+105
+00:06:34,550 --> 00:06:39,264
+missiles, not five, and that the new system was not fully trusted.
+
+106
+00:06:39,264 --> 00:06:41,550
+He reported it as a false alarm.
+
+107
+00:06:41,550 --> 00:06:42,479
+He was right.
+
+108
+00:06:42,479 --> 00:06:47,479
+The satellites had been fooled by sunlight reflecting off high clouds.
+
+109
+00:06:47,479 --> 00:06:51,550
+The world did not learn about that night until the 1990s.
+
+110
+00:06:52,150 --> 00:06:54,623
+The autumn of 1983 grew darker.
+
+111
+00:06:54,623 --> 00:07:00,844
+On the 23rd of October, a truck bomb in Beirut killed 241 American servicemen.
+
+112
+00:07:00,844 --> 00:07:06,587
+Two days later, American troops invaded the Caribbean island of Grenada,
+
+113
+00:07:06,587 --> 00:07:13,527
+after a coup there, over the objections of Britain's Prime Minister, Margaret Thatcher.
+
+114
+00:07:13,527 --> 00:07:18,472
+From Moscow, all of this looked like a superpower ready to use
+
+115
+00:07:18,472 --> 00:07:20,865
+force anywhere, at any moment.
+
+116
+00:07:20,865 --> 00:07:23,577
+And in the first days of November,
+
+117
+00:07:23,577 --> 00:07:28,762
+NATO was finishing a long season of military exercises in Europe,
+
+118
+00:07:28,762 --> 00:07:35,781
+called Autumn Forge, which had brought thousands of American troops across the Atlantic.
+
+119
+00:07:35,781 --> 00:07:39,131
+Its final act was a command post exercise.
+
+120
+00:07:39,131 --> 00:07:41,125
+Its name was Able Archer.
+
+121
+00:07:41,725 --> 00:07:44,992
+Quick question before we go into the bunker.
+
+122
+00:07:44,992 --> 00:07:49,372
+In 1983, both sides were sure the other might strike first.
+
+123
+00:07:49,372 --> 00:07:53,604
+Do you think fear makes a war more likely or less likely?
+
+124
+00:07:53,604 --> 00:07:55,386
+Tell me in the comments.
+
+125
+00:07:55,386 --> 00:07:58,875
+I'll read the best answers in the next episode.
+
+126
+00:07:59,475 --> 00:08:01,859
+Able Archer was held every year.
+
+127
+00:08:01,859 --> 00:08:06,402
+Its job was to practice the procedures NATO would follow if a
+
+128
+00:08:06,402 --> 00:08:08,413
+war in Europe went nuclear.
+
+129
+00:08:08,413 --> 00:08:12,361
+No real troops moved and no real weapons were loaded.
+
+130
+00:08:12,361 --> 00:08:18,543
+Officers in headquarters, centered on NATO's military command near Mons in Belgium,
+
+131
+00:08:18,543 --> 00:08:22,566
+passed messages and orders as if a war were happening.
+
+132
+00:08:22,566 --> 00:08:27,333
+In the 1983 scenario, an imaginary enemy called Orange attacked,
+
+133
+00:08:27,333 --> 00:08:33,143
+and over several days the fighting went badly for the imaginary Blue alliance.
+
+134
+00:08:33,143 --> 00:08:36,271
+On the 7th of November the exercise began.
+
+135
+00:08:36,271 --> 00:08:41,485
+Over the next days, the officers practiced moving step by step through
+
+136
+00:08:41,485 --> 00:08:46,550
+every alert level, up to the request and release of nuclear weapons.
+
+137
+00:08:47,150 --> 00:08:49,258
+In many ways it was routine.
+
+138
+00:08:49,258 --> 00:08:52,646
+But a few things in 1983 were new or unusual.
+
+139
+00:08:52,646 --> 00:08:58,142
+The exercise used new procedures and message formats for nuclear release.
+
+140
+00:08:58,142 --> 00:09:01,228
+There were long periods of radio silence.
+
+141
+00:09:01,228 --> 00:09:05,219
+Early plans had senior political leaders taking part,
+
+142
+00:09:05,219 --> 00:09:09,133
+though their roles were scaled back before it began.
+
+143
+00:09:09,133 --> 00:09:12,220
+To a nervous Soviet intelligence service,
+
+144
+00:09:12,220 --> 00:09:15,759
+already hunting for signs of a surprise attack,
+
+145
+00:09:15,759 --> 00:09:19,523
+some of these features looked like the real thing.
+
+146
+00:09:19,523 --> 00:09:24,115
+The KGB's own list warned that a real Western attack might be
+
+147
+00:09:24,115 --> 00:09:26,675
+hidden behind a training exercise.
+
+148
+00:09:27,275 --> 00:09:32,646
+What happened on the Soviet side is still pieced together from fragments.
+
+149
+00:09:32,646 --> 00:09:35,369
+According to a KGB officer in London,
+
+150
+00:09:35,369 --> 00:09:40,446
+Moscow Center sent urgent messages to its stations in the West around
+
+151
+00:09:40,446 --> 00:09:42,506
+the 8th and 9th of November,
+
+152
+00:09:42,506 --> 00:09:46,480
+reporting, wrongly, that American bases were on alert,
+
+153
+00:09:46,480 --> 00:09:50,012
+and asking for any sign of preparations for war.
+
+154
+00:09:50,012 --> 00:09:52,881
+The most important evidence came later,
+
+155
+00:09:52,881 --> 00:09:57,370
+from a review by an American presidential intelligence board,
+
+156
+00:09:57,370 --> 00:10:00,607
+finished in 1990 and kept secret until 2015.
+
+157
+00:10:00,607 --> 00:10:05,169
+It found that Soviet air forces in East Germany and Poland had
+
+158
+00:10:05,169 --> 00:10:11,350
+stopped normal flying, and readied nuclear-capable fighter-bombers for quick launch.
+
+159
+00:10:11,350 --> 00:10:15,103
+Other Soviet military activity also looked unusual.
+
+160
+00:10:15,103 --> 00:10:20,180
+It lasted through the exercise, and faded after the exercise ended on
+
+161
+00:10:20,180 --> 00:10:21,725
+the 11th of November.
+
+162
+00:10:22,325 --> 00:10:25,741
+On the Western side, almost no one noticed.
+
+163
+00:10:25,741 --> 00:10:29,871
+One who did was Lieutenant General Leonard Perroots,
+
+164
+00:10:29,871 --> 00:10:34,399
+the chief of intelligence for the US Air Force in Europe.
+
+165
+00:10:34,399 --> 00:10:39,641
+He saw reports of the unusual Soviet activity during the exercise.
+
+166
+00:10:39,641 --> 00:10:45,599
+He could have recommended raising the alert of American forces in response.
+
+167
+00:10:45,599 --> 00:10:49,332
+He chose not to, and the Soviet activity faded.
+
+168
+00:10:49,332 --> 00:10:53,463
+The 1990 review later called his decision fortunate,
+
+169
+00:10:53,463 --> 00:10:56,640
+and noted that he had acted on instinct,
+
+170
+00:10:56,640 --> 00:11:00,294
+not on detailed knowledge of the Soviet fears.
+
+171
+00:11:00,294 --> 00:11:04,980
+Before he retired in 1989, he wrote a memo warning that the
+
+172
+00:11:04,980 --> 00:11:08,634
+West had badly underestimated the Soviet fear.
+
+173
+00:11:08,634 --> 00:11:12,050
+That memo is what led to the secret review.
+
+174
+00:11:12,650 --> 00:11:14,825
+So how did the West find out?
+
+175
+00:11:14,825 --> 00:11:15,875
+Through a spy.
+
+176
+00:11:15,875 --> 00:11:21,350
+Oleg Gordievsky was a senior KGB officer at the Soviet embassy in London.
+
+177
+00:11:21,350 --> 00:11:28,325
+Since the 1970s he had been secretly working for Britain's foreign intelligence service, MI6.
+
+178
+00:11:28,325 --> 00:11:32,075
+He told his British handlers about Operation RYaN,
+
+179
+00:11:32,075 --> 00:11:35,675
+about the endless requests to count lit windows,
+
+180
+00:11:35,675 --> 00:11:39,350
+and about the alarm in Moscow Center that autumn.
+
+181
+00:11:39,350 --> 00:11:43,100
+The British shared his reports with the Americans.
+
+182
+00:11:43,100 --> 00:11:47,975
+For the first time, leaders in London and Washington began to see
+
+183
+00:11:47,975 --> 00:11:54,200
+that the Kremlin's fear of a surprise attack might be genuine, not just propaganda.
+
+184
+00:11:54,800 --> 00:11:57,219
+The reports reached Ronald Reagan.
+
+185
+00:11:57,219 --> 00:12:01,345
+In his diary that November, he wrote that he was coming to
+
+186
+00:12:01,345 --> 00:12:06,183
+believe the Soviets were so afraid of being attacked that the United
+
+187
+00:12:06,183 --> 00:12:10,025
+States should tell them no one had any such intention.
+
+188
+00:12:10,025 --> 00:12:14,507
+He had already been shaken in October by a private screening of
+
+189
+00:12:14,507 --> 00:12:18,847
+The Day After, a television film about nuclear war in a small
+
+190
+00:12:18,847 --> 00:12:24,112
+American town, which some hundred million Americans watched that November.
+
+191
+00:12:24,112 --> 00:12:28,736
+In January 1984, Reagan gave a speech with a very different tone.
+
+192
+00:12:28,736 --> 00:12:31,511
+He spoke of an imaginary Soviet couple,
+
+193
+00:12:31,511 --> 00:12:34,215
+Ivan and Anya, and an American couple,
+
+194
+00:12:34,215 --> 00:12:37,558
+Jim and Sally, and how much they had in common.
+
+195
+00:12:37,558 --> 00:12:42,468
+Historians still debate how much Able Archer itself changed his mind.
+
+196
+00:12:42,468 --> 00:12:44,175
+But his tone did change.
+
+197
+00:12:44,775 --> 00:12:47,274
+Meanwhile, the deadline arrived.
+
+198
+00:12:47,274 --> 00:12:49,539
+On the 22nd of November 1983,
+
+199
+00:12:49,539 --> 00:12:54,224
+the West German parliament voted to accept the new missiles,
+
+200
+00:12:54,224 --> 00:12:58,910
+and the first Pershing IIs reached West Germany within days.
+
+201
+00:12:58,910 --> 00:13:04,767
+The next day, the Soviet delegation walked out of the arms talks in Geneva.
+
+202
+00:13:04,767 --> 00:13:11,171
+For the next year, the two superpowers barely talked about nuclear weapons at all.
+
+203
+00:13:11,171 --> 00:13:15,075
+Andropov died in February 1984, and his successor,
+
+204
+00:13:15,075 --> 00:13:18,199
+Konstantin Chernenko, died a year later.
+
+205
+00:13:18,199 --> 00:13:23,900
+In March 1985, a much younger man took over in Moscow: Mikhail Gorbachev.
+
+206
+00:13:24,500 --> 00:13:27,140
+So how close did the world really come?
+
+207
+00:13:27,140 --> 00:13:28,494
+Historians disagree.
+
+208
+00:13:28,494 --> 00:13:33,504
+Some argue the Soviet leadership never truly believed an attack was coming
+
+209
+00:13:33,504 --> 00:13:37,770
+in November 1983, and that the alerts were routine precautions.
+
+210
+00:13:37,770 --> 00:13:39,936
+Others point to the 1990 review,
+
+211
+00:13:39,936 --> 00:13:44,878
+which concluded that the United States may have placed its relations with
+
+212
+00:13:44,878 --> 00:13:48,534
+the Soviet Union on a hair trigger without knowing it.
+
+213
+00:13:48,534 --> 00:13:50,227
+Most agree on two things.
+
+214
+00:13:50,227 --> 00:13:53,477
+The danger did not come from anyone wanting war.
+
+215
+00:13:53,477 --> 00:13:56,456
+It came from each side misreading the other.
+
+216
+00:13:56,456 --> 00:14:00,450
+And the West did not see the danger while it was happening.
+
+217
+00:14:01,050 --> 00:14:05,060
+For years, Able Archer 83 stayed almost unknown.
+
+218
+00:14:05,060 --> 00:14:11,410
+Gordievsky was suddenly recalled to Moscow in 1985 and fell under suspicion;
+
+219
+00:14:11,410 --> 00:14:16,924
+MI6 smuggled him out of the Soviet Union across the Finnish border
+
+220
+00:14:16,924 --> 00:14:18,762
+in the trunk of a car.
+
+221
+00:14:18,762 --> 00:14:23,691
+Only as the Cold War ended did his account appear in print.
+
+222
+00:14:23,691 --> 00:14:27,701
+American documents came out slowly over decades,
+
+223
+00:14:27,701 --> 00:14:30,626
+many after requests by researchers.
+
+224
+00:14:30,626 --> 00:14:34,385
+The 1990 review, titled The Soviet War Scare,
+
+225
+00:14:34,385 --> 00:14:40,150
+was finally released in 2015, twenty-five years after it was written.
+
+226
+00:14:40,750 --> 00:14:44,188
+And the story has a strange happy ending.
+
+227
+00:14:44,188 --> 00:14:48,548
+Reagan and Gorbachev met in Geneva in November 1985,
+
+228
+00:14:48,548 --> 00:14:53,914
+and agreed in their joint statement that a nuclear war cannot be
+
+229
+00:14:53,914 --> 00:14:56,346
+won and must never be fought.
+
+230
+00:14:56,346 --> 00:15:00,035
+In December 1987 they signed the INF Treaty,
+
+231
+00:15:00,035 --> 00:15:07,078
+which removed every American and Soviet ground-launched missile with a range between
+
+232
+00:15:07,078 --> 00:15:09,174
+500 and 5,500 kilometers.
+
+233
+00:15:09,174 --> 00:15:11,857
+The Pershing IIs and the SS-20s,
+
+234
+00:15:11,857 --> 00:15:16,972
+the missiles at the center of the 1983 fears, were destroyed.
+
+235
+00:15:16,972 --> 00:15:20,410
+The treaty lasted more than thirty years,
+
+236
+00:15:20,410 --> 00:15:23,763
+until the United States left it in 2019,
+
+237
+00:15:23,763 --> 00:15:28,375
+accusing Russia of breaking it, a charge Russia denied.
+
+238
+00:15:28,975 --> 00:15:31,011
+What does Able Archer teach?
+
+239
+00:15:31,011 --> 00:15:35,374
+That a nuclear crisis does not need a villain who wants war.
+
+240
+00:15:35,374 --> 00:15:38,500
+It needs fear, secrecy and bad information,
+
+241
+00:15:38,500 --> 00:15:40,100
+on both sides at once.
+
+242
+00:15:40,100 --> 00:15:45,335
+In 1983, a routine exercise, a shot-down airliner and a faulty satellite
+
+243
+00:15:45,335 --> 00:15:47,807
+all landed in the same few months,
+
+244
+00:15:47,807 --> 00:15:51,516
+in front of leaders who already expected the worst.
+
+245
+00:15:51,516 --> 00:15:55,806
+The safety catch that autumn was not a treaty or a hotline.
+
+246
+00:15:55,806 --> 00:16:00,750
+It was a few individuals who hesitated before acting on their fears.
+
+247
+00:16:01,350 --> 00:16:03,288
+So that's Able Archer 83.
+
+248
+00:16:03,288 --> 00:16:05,303
+A KGB list of lit windows,
+
+249
+00:16:05,303 --> 00:16:07,551
+an old man in a hospital bed,
+
+250
+00:16:07,551 --> 00:16:10,497
+new missiles with a short flight time,
+
+251
+00:16:10,497 --> 00:16:12,590
+a game in a Belgian bunker,
+
+252
+00:16:12,590 --> 00:16:15,225
+and a general who decided to wait.
+
+253
+00:16:15,225 --> 00:16:16,543
+It was not a war.
+
+254
+00:16:16,543 --> 00:16:20,884
+But it was a reminder that the brink can be closest when
+
+255
+00:16:20,884 --> 00:16:22,279
+nobody can see it.
+
+256
+00:16:22,279 --> 00:16:25,225
+Next time on Brinkman: another crisis,
+
+257
+00:16:25,225 --> 00:16:27,550
+and the brink it started from.
+
