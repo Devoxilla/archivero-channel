@@ -1,0 +1,156 @@
+[
+ {
+  "scene": "S01",
+  "seconds": 42.3,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S02",
+  "seconds": 27.6,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S03",
+  "seconds": 50.3,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S04",
+  "seconds": 49.7,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S05",
+  "seconds": 52.5,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S06",
+  "seconds": 42.2,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S07",
+  "seconds": 54.1,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S08",
+  "seconds": 37.5,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S09",
+  "seconds": 42.7,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S10",
+  "seconds": 17.6,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S11",
+  "seconds": 48.8,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S12",
+  "seconds": 46.6,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S13",
+  "seconds": 39.5,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S14",
+  "seconds": 47.6,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S15",
+  "seconds": 40.9,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S16",
+  "seconds": 31.6,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S17",
+  "seconds": 40.0,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S18",
+  "seconds": 32.2,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S19",
+  "seconds": 39.6,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S20",
+  "seconds": 49.8,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S21",
+  "seconds": 29.9,
+  "images": [
+   "animated"
+  ]
+ },
+ {
+  "scene": "S22",
+  "seconds": 24.8,
+  "images": [
+   "animated"
+  ]
+ }
+]
