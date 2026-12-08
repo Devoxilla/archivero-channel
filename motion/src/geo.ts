@@ -23,6 +23,7 @@ export const INDUS: LL[] = [[35.33, 75.3], [35.3, 75.63], [35.1, 75.95], [34.9, 
 
 // Regions: each episode's maps pick one with motion {map: 'europe'} (default 'kashmir').
 import EUROPE from './europe.json';
+import EUROPE1914 from './europe1914.json';
 export type Region = {C: LL; kpx: number; places: Record<string, LL>; lines: Record<string, LL[]>; sides: [string, number, number][];
   grid: [number, number, number, number, number]; countries?: {n: string; b: string; r: LL[][]}[]; split?: LL[]};
 
@@ -32,6 +33,11 @@ export const CURTAIN: LL[] = [[54.05, 10.85], [53.4, 10.95], [52.6, 10.95], [51.
 // the part of modern Germany east of the inner-German border = East Germany (for the 1983 colours)
 const GDR: LL[] = [[55.5, 10.85], [54.05, 10.85], [53.4, 10.95], [52.6, 10.95], [51.6, 10.6], [50.9, 10.0], [50.4, 11.0],
   [50.3, 12.1], [50.0, 12.6], [50.4, 16.0], [55.5, 16.0]];
+
+
+// Western Front 1914-1918 (simplified): Belgian coast to the Swiss border
+export const WFRONT: LL[] = [[51.15, 2.72], [50.85, 2.9], [50.4, 2.8], [49.9, 2.75], [49.5, 3.0], [49.4, 3.5], [49.3, 4.6],
+  [49.2, 5.4], [48.9, 6.2], [48.5, 6.9], [48.0, 7.0], [47.6, 7.2]];
 
 export const REGIONS: Record<string, Region> = {
   kashmir: {C: [34.75, 76.2], kpx: 600, places: PLACES, lines: {loc: LOC, road: NH1, indus: INDUS},
@@ -46,6 +52,16 @@ export const REGIONS: Record<string, Region> = {
       SICILY: [37.5, 14.2], 'UK BASES': [52.4, 0.5], NETHERLANDS: [52.2, 5.5], BELGIUM: [50.6, 4.6], ITALY: [42.5, 12.8],
       'WARSAW PACT': [53.0, 30.0], NATO: [48.5, 1.5]},
     lines: {curtain: CURTAIN}, sides: [['NATO', 47.0, 0.0], ['WARSAW PACT', 51.0, 31.0]], grid: [-20, 60, 35, 70, 5]},
+  europe1914: {C: [48, 16], kpx: 48, countries: EUROPE1914 as any,
+    places: {SARAJEVO: [43.86, 18.41], BELGRADE: [44.82, 20.46], VIENNA: [48.21, 16.37], BUDAPEST: [47.5, 19.04],
+      BERLIN: [52.52, 13.4], POTSDAM: [52.39, 13.06], 'ST PETERSBURG': [59.94, 30.31], MOSCOW: [55.75, 37.62],
+      PARIS: [48.86, 2.35], LONDON: [51.5, -0.12], BRUSSELS: [50.85, 4.35], 'LIÈGE': [50.63, 5.57], AACHEN: [50.78, 6.08],
+      LUXEMBOURG: [49.61, 6.13], ROME: [41.9, 12.5], CONSTANTINOPLE: [41.01, 28.98], 'THE MARNE': [48.95, 3.3],
+      KRONSTADT: [59.99, 29.77], 'ALSACE-LORRAINE': [48.6, 7.0], BOSNIA: [44.2, 17.8], SERBIA: [44.0, 20.9],
+      WARSAW: [52.23, 21.01], VERSAILLES: [48.8, 2.12], BERGEN: [60.39, 5.32], DANUBE: [44.85, 20.6],
+      'NORTH SEA': [55.5, 3.5], SWITZERLAND: [46.8, 8.2], BELGIUM: [50.6, 4.6], FRANCE: [47.0, 2.5], GERMANY: [51.3, 10.3],
+      RUSSIA: [55.0, 33.0], 'AUSTRIA-HUNGARY': [47.6, 18.5], BRITAIN: [52.6, -1.5], ITALY: [42.5, 12.8]},
+    lines: {front: WFRONT}, sides: [], grid: [-20, 60, 30, 70, 5]},
 };
 let R: Region = REGIONS.kashmir;
 export const setRegion = (name?: string) => { R = REGIONS[name || 'kashmir'] || REGIONS.kashmir; return R; };

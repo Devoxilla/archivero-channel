@@ -1,0 +1,825 @@
+# EP005 "37 Days: How One Murder Started World War I" - animation plan (tools/doodle.py image shots).
+# Serious geopolitics explainer, neutral toward every power. 2D cartoon style only (no photorealism). Animated 1914
+# Europe maps (Remotion MapScene, map: europe1914: Entente powers blue, Germany and Austria-Hungary red, others grey).
+# Everyone shown died long ago: leaders get respectful portraits, not grotesque caricatures. The assassination is
+# never gory: a raised pistol, smoke, panic, no blood. No real-world text in pictures: documents, telegrams, posters
+# and signs have blurred grey bars instead of letters.
+# Frame is 1920x1080. "at" = where the shot starts as a fraction of the scene; overlay "in" = fraction of the shot.
+# HOST_*.png and REF_host.png are copied from EP004 (same Brinkman host pictures).
+
+characters:
+  host: >-
+    a short round-bodied archivist with a pale round face, tiny round wire glasses, a few grey hairs combed
+    over, an oversized brown wool cardigan with yellow buttons, holding an old brass oil lamp with a red flame
+  austrian: >-
+    Austro-Hungarian officers of 1914 in pale blue-grey tunics with gold collars, dark trousers and tall caps,
+    big waxed moustaches
+  german: >-
+    German Imperial Army officers of 1914 in field-grey uniforms and spiked leather helmets, upturned moustaches
+  russian: >-
+    Russian Imperial Army officers of 1914 in khaki tunics with gold shoulder boards and peaked caps, full beards
+  french: >-
+    French soldiers of 1914 in long dark blue greatcoats, bright red trousers and red-topped kepis
+  british: >-
+    British soldiers of 1914 in khaki uniforms with peaked caps and puttees
+  diplomat: >-
+    Edwardian diplomats of 1914 in black frock coats, high white collars and dark ties, neat moustaches
+  sarajevo: >-
+    Sarajevo in June 1914, a sunny riverside street along a shallow river with stone bridges, Austro-Hungarian
+    buildings with balconies, minarets and green hills behind, flags hanging from windows
+  euromap: >-
+    stylised flat cartoon map of Europe in 1914 seen from above, empires in different muted colours, absolutely no
+    words, no letters, no labels
+
+refs:
+  host:
+    img: REF_host.png
+    prompt: "character reference sheet of {host}, full body, front view and three-quarter view, smug half-smile, plain light grey background"
+
+S01:
+  - img: S01_a.png
+    prompt: "{sarajevo}, crowds lining the riverside on a Sunday morning, an open black 1910 touring car with a folded roof driving slowly past, a man in a light blue uniform with a tall helmet of green feathers and a lady in a white dress and wide hat in the back seat"
+    move: push
+    items:
+      - {stamp: "SARAJEVO · 28 JUNE 1914", in: 0.05}
+  - at: 0.12
+    img: S01_b.png
+    prompt: "an open black 1910 touring car stopped on a narrow street corner in Sarajevo, the uniformed driver looking back over his shoulder confused, an officer standing on the running board pointing the other way, a small delicatessen shop corner, no readable signs"
+    move: push_shake
+    jolts: [0.5]
+    items:
+      - {label: "A WRONG TURN", x: 960, y: 160, in: 0.3}
+  - at: 0.26
+    img: S01_c.png
+    prompt: "a thin pale nineteen-year-old student with dark hair and a dark suit standing on a crowded street corner in 1914, his hand in his jacket pocket, eyes fixed on something off screen, tense, people in summer clothes around him"
+    move: push
+    focus: [0.5, 0.4]
+    items:
+      - {label: "19 YEARS OLD", x: 960, y: 160, in: 0.3, c: red}
+  - at: 0.38
+    img: S01_d.png
+    prompt: "a small black pistol raised in a young man's hand pointing toward an open car, a puff of grey smoke, people in the crowd turning in shock, motion lines, no blood"
+    move: push_shake
+    jolts: [0.15, 0.4]
+    items:
+      - {title: "TWO SHOTS", sub: "28 JUNE 1914", y: 200, in: 0.2, c: red}
+  - at: 0.5
+    img: S01_e.png
+    prompt: "{euromap}, the whole continent shown at dusk, small fires and smoke rising from many countries at once, dark clouds rolling in"
+    move: pull
+    items:
+      - {title: "37 DAYS LATER", sub: "EUROPE AT WAR", y: 200, in: 0.2}
+  - at: 0.68
+    img: S01_f.png
+    prompt: "an endless muddy World War I trench line under a grey sky, barbed wire, shell craters filled with water, a few soldiers in helmets keeping watch, broken trees"
+    move: pan_right
+    items:
+      - {label: "ABOUT 9 MILLION SOLDIERS DEAD", x: 960, y: 160, in: 0.3, c: red}
+  - at: 0.84
+    img: S01_g.png
+    prompt: "four imperial crowns made of gold lying broken and tarnished on a stone floor in the rain, a torn red curtain behind them"
+    move: push
+    items:
+      - {label: "4 EMPIRES FALL", x: 960, y: 160, in: 0.3}
+
+S02:
+  - img: HOST_desk.png
+    move: push
+    focus: [0.4, 0.45]
+  - at: 0.25
+    img: S02_b.png
+    prompt: "a thick old cardboard archive folder lying on a desk, tied with string, a red wax seal, old sepia photographs of a pistol, a telegram, soldiers and a royal crown sticking out of it, lamp light, no text"
+    move: push
+    items:
+      - {title: "THE JULY CRISIS", sub: "28 JUNE - 4 AUGUST 1914", y: 200, in: 0.1}
+  - at: 0.5
+    img: S02_c.png
+    prompt: "a long table in a grand palace hall, kings, ministers and generals of 1914 in uniforms and frock coats standing on both sides, each pulling a rope toward himself in a tug of war over the table, a glowing map of Europe on the table, nobody letting go"
+    move: static
+    items:
+      - {label: "NOBODY BACKED DOWN", x: 960, y: 160, in: 0.3, c: red}
+  - at: 0.78
+    img: HOST_map.png
+    move: push
+    focus: [0.35, 0.45]
+
+S03:
+  - img: S03_a.png
+    motion: {"map": "europe1914", "cam": [{"t": 0, "at": [50, 15], "z": 0.75}, {"t": 1, "at": [50, 15], "z": 0.9}], "beats": [{"t": 0.05, "tag": "EUROPE · 1914"}, {"t": 0.12, "hl": "Germany", "out": 0.3}, {"t": 0.12, "pin": "BERLIN", "red": true}, {"t": 0.3, "hl": "Austria-Hungary", "out": 0.48}, {"t": 0.3, "pin": "VIENNA", "red": true}, {"t": 0.48, "hl": "Russia", "out": 0.62}, {"t": 0.48, "pin": "ST PETERSBURG"}, {"t": 0.62, "hl": "France", "out": 0.76}, {"t": 0.62, "pin": "PARIS"}, {"t": 0.76, "hl": "Britain", "out": 0.9}, {"t": 0.76, "pin": "LONDON"}, {"t": 0.9, "hl": "Ottoman Empire"}]}
+    prompt: "{euromap}"
+    move: static
+    items:
+      - {label: "THE GREAT POWERS", x: 960, y: 160, in: 0.1}
+  - at: 0.2
+    img: S03_b.png
+    prompt: "{german}, a huge parade of German infantry in spiked helmets marching past in perfect rows in Berlin in 1914, black eagle banners with no writing, crowds watching"
+    move: pan_right
+    items:
+      - {label: "GERMAN EMPIRE", x: 960, y: 160, in: 0.2}
+  - at: 0.36
+    img: S03_c.png
+    prompt: "the grand imperial palace in Vienna in 1914 on a sunny day, horse-drawn carriages, people of many different costumes from across the empire walking in the square, black and yellow flags with no writing"
+    move: push
+    items:
+      - {label: "AUSTRIA-HUNGARY", x: 960, y: 160, in: 0.2}
+  - at: 0.5
+    img: S03_d.png
+    prompt: "the Winter Palace in St Petersburg in winter 1914, snow, a long line of Russian infantry in greatcoats and fur hats marching past, golden domes behind"
+    move: push
+    items:
+      - {label: "RUSSIAN EMPIRE", x: 960, y: 160, in: 0.2}
+  - at: 0.64
+    img: S03_e.png
+    prompt: "a French statue of a woman representing a lost province draped in black cloth on a Paris square in 1914, mourners laying flowers, French soldiers in red trousers standing guard"
+    move: push
+    items:
+      - {label: "FRANCE REMEMBERS 1871", x: 960, y: 160, in: 0.2}
+  - at: 0.78
+    img: S03_f.png
+    prompt: "a fleet of huge grey British battleships of 1914 steaming in a line through a choppy grey sea, thick black smoke from the funnels, seagulls"
+    move: pan_right
+    items:
+      - {label: "BRITISH EMPIRE", x: 960, y: 160, in: 0.2}
+  - at: 0.9
+    img: S03_g.png
+    prompt: "a cracked marble floor in an old palace, the crack spreading toward a small map of the Balkan mountains painted on the floor, dust falling, dramatic light"
+    move: push
+    items:
+      - {label: "THE BALKANS", x: 960, y: 160, in: 0.2, c: red}
+
+S04:
+  - img: S04_a.png
+    motion: {"map": "europe1914", "cam": [{"t": 0, "at": [49, 14], "z": 0.8}, {"t": 1, "at": [49, 14], "z": 0.95}], "beats": [{"t": 0.04, "tag": "TRIPLE ALLIANCE · 1882", "red": true}, {"t": 0.06, "hl": ["Germany", "Austria-Hungary", "Italy"], "color": "#E0453A", "out": 0.42}, {"t": 0.42, "tag": "FRANCE + RUSSIA · 1894", "row": 1}, {"t": 0.42, "hl": ["France", "Russia"], "out": 0.7}, {"t": 0.5, "arrow": ["PARIS", "ST PETERSBURG"], "color": "#FFD21F"}, {"t": 0.7, "tag": "TRIPLE ENTENTE · 1907", "row": 2}, {"t": 0.7, "hl": ["France", "Russia", "Britain"]}]}
+    prompt: "{euromap}"
+    move: static
+    items:
+      - {label: "TWO CAMPS", x: 960, y: 160, in: 0.1}
+  - at: 0.3
+    img: S04_b.png
+    prompt: "{diplomat}, three diplomats signing a treaty at a gilded table in a palace hall in 1882, quill pens, red wax seals, chandeliers, documents with grey blurred bars instead of words"
+    move: push
+    items:
+      - {stamp: "1882", in: 0.05}
+  - at: 0.45
+    img: S04_c.png
+    prompt: "a French officer in a red kepi and a Russian officer in a peaked cap shaking hands warmly on a railway platform in 1894, a steam train behind them, flags of France and Russia"
+    move: push
+    items:
+      - {label: "ENEMIES ON TWO SIDES", x: 960, y: 160, in: 0.3, c: red}
+  - at: 0.6
+    img: S04_d.png
+    prompt: "a huge new grey battleship of the Dreadnought era being launched from a shipyard slipway into the water, crowds cheering, smoke, cranes, 1906"
+    move: push
+    items:
+      - {label: "THE NAVAL RACE", x: 960, y: 160, in: 0.3}
+  - at: 0.76
+    img: S04_e.png
+    prompt: "a map of Europe drawn on a table with small toy soldiers of different colours placed on each country, all of them tied to one another with red strings, a hand pulling one string and the others toppling"
+    move: push
+    items:
+      - {label: "ONE QUARREL DRAGS IN THE REST", x: 960, y: 160, in: 0.2, c: red}
+
+S05:
+  - img: S05_a.png
+    motion: {"map": "europe1914", "cam": [{"t": 0, "at": [46, 18], "z": 1.4}, {"t": 1, "at": [44, 19], "z": 2.4}], "beats": [{"t": 0.05, "tag": "1908 · BOSNIA ANNEXED", "red": true}, {"t": 0.1, "pin": "SARAJEVO", "red": true}, {"t": 0.15, "pin": "VIENNA"}, {"t": 0.3, "arrow": ["VIENNA", "SARAJEVO"], "color": "#E0453A"}, {"t": 0.5, "hl": "Serbia", "color": "#FFD21F"}, {"t": 0.5, "pin": "BELGRADE"}, {"t": 0.6, "tag": "BALKAN WARS 1912-13", "row": 1}, {"t": 0.75, "tag": "SERBIA NEARLY DOUBLES", "row": 2}]}
+    prompt: "{euromap}"
+    move: static
+    items:
+      - {label: "BOSNIA, 1908", x: 960, y: 160, in: 0.1}
+  - at: 0.28
+    img: S05_b.png
+    prompt: "an angry crowd of Serbian protesters in 1908 waving flags in a Belgrade square, men in caps and suits shouting, a speaker on a balcony, no readable text"
+    move: push
+    items:
+      - {label: "SERBIA IS FURIOUS", x: 960, y: 160, in: 0.2}
+  - at: 0.42
+    img: S05_c.png
+    prompt: "Serbian soldiers of 1912 in grey-brown uniforms and caps cheering on a mountain pass with rifles raised, a captured old fortress behind them, autumn"
+    move: push
+    items:
+      - {label: "THE BALKAN WARS", x: 960, y: 160, in: 0.2}
+  - at: 0.58
+    img: S05_d.png
+    prompt: "respectful portrait of Franz Conrad von Hötzendorf in 1914, an Austro-Hungarian general with a grey moustache, short white hair and a light blue uniform with medals, intense eyes, a war map behind him"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "CONRAD VON HÖTZENDORF", x: 1400, y: 900, in: 0.2}
+      - {label: "WAR WITH SERBIA!", x: 960, y: 160, in: 0.4, c: red}
+  - at: 0.78
+    img: S05_e.png
+    prompt: "a dim cellar in Belgrade lit by a single candle, a few serious young men in dark suits around a table, a revolver, a skull and a dagger symbol carved on the wall, secret oath, no letters"
+    move: push
+    items:
+      - {title: "THE BLACK HAND", sub: "SECRET SOCIETY", y: 200, in: 0.15, c: red}
+
+S06:
+  - img: S06_a.png
+    prompt: "respectful portrait of Archduke Franz Ferdinand in 1914, a heavy-set man with a large upturned moustache, short dark hair, a light blue general's tunic with medals, stern expression, palace interior"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "ARCHDUKE FRANZ FERDINAND", x: 1380, y: 900, in: 0.2}
+  - at: 0.18
+    img: S06_b.png
+    prompt: "respectful portrait of the old Emperor Franz Joseph in 1914, an elderly man with white mutton-chop whiskers and a white moustache, bald head, a light blue uniform with a red sash, sitting at a desk"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "EMPEROR FRANZ JOSEPH · 83", x: 1380, y: 900, in: 0.2}
+  - at: 0.36
+    img: S06_c.png
+    prompt: "Archduke Franz Ferdinand in uniform shouting and pointing angrily at a map, while generals in light blue uniforms step back, a palace office in Vienna"
+    move: push
+    items:
+      - {label: "AGAINST A WAR WITH SERBIA", x: 960, y: 160, in: 0.2}
+  - at: 0.54
+    img: S06_d.png
+    prompt: "respectful portrait of Sophie Chotek, Duchess of Hohenberg, in 1914, a woman with dark hair pinned up, a gentle face, a white summer dress and a wide hat, standing in a garden"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "SOPHIE CHOTEK", x: 1400, y: 900, in: 0.2}
+  - at: 0.72
+    img: S06_e.png
+    prompt: "a stiff imperial court reception in Vienna, aristocrats in grand gowns and uniforms walking in a procession, a lady in white made to walk alone at the very back, others looking down at her"
+    move: push
+    items:
+      - {label: "SHUNNED AT COURT", x: 960, y: 160, in: 0.2}
+  - at: 0.86
+    img: S06_f.png
+    prompt: "Austro-Hungarian army maneuvers in the Bosnian mountains in June 1914, cavalry on a hillside, cannons, officers with binoculars on a ridge, summer"
+    move: pan_right
+    items:
+      - {stamp: "BOSNIA · JUNE 1914", in: 0.05}
+
+S07:
+  - img: S07_a.png
+    prompt: "{sarajevo}, six nervous young men in dark suits and hats spaced out in the crowd along the river embankment, one of them clutching a small bomb under his coat"
+    move: pan_right
+    items:
+      - {label: "SIX CONSPIRATORS", x: 960, y: 160, in: 0.2}
+  - at: 0.12
+    img: S07_b.png
+    prompt: "a young man in a dark suit throwing a small black bomb toward a passing motorcade of open 1910 cars on a riverside street, the bomb in mid air, crowds ducking"
+    move: push_shake
+    jolts: [0.6]
+    items:
+      - {label: "A BOMB", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.24
+    img: S07_c.png
+    prompt: "an explosion of grey smoke and debris under the second car of a motorcade on a sunny street in 1914, the first car with the royal couple driving on, people running, no blood"
+    move: push_shake
+    jolts: [0.1]
+    items:
+      - {label: "IT MISSES", x: 960, y: 160, in: 0.3}
+  - at: 0.36
+    img: S07_d.png
+    prompt: "the grand striped Moorish-style town hall of Sarajevo in 1914, officials in frock coats and fezzes on the steps, the royal couple arriving, a tense reception"
+    move: push
+    items:
+      - {label: "THE TOWN HALL", x: 960, y: 160, in: 0.2}
+  - at: 0.5
+    img: S07_e.png
+    prompt: "an Austro-Hungarian officer standing on the running board of an open car shouting at the driver, the driver turning the wheel into a narrow side street, the corner of a shop, confusion"
+    move: push
+    items:
+      - {label: "NOBODY TOLD THE DRIVER", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.64
+    img: S07_f.png
+    prompt: "the open car stopped dead on the street corner in Sarajevo, seen from the sidewalk over the shoulder of a young man in a dark suit, only a few steps away"
+    move: push
+    focus: [0.6, 0.45]
+    items:
+      - {label: "GAVRILO PRINCIP", x: 960, y: 160, in: 0.3}
+  - at: 0.78
+    img: S07_g.png
+    prompt: "chaos on a Sarajevo street corner in 1914, policemen in helmets and bystanders grabbing a young man, his hat fallen, the open car speeding away behind, dust, no blood"
+    move: push_shake
+    jolts: [0.1]
+    items:
+      - {title: "BOTH DEAD", sub: "WITHIN MINUTES", y: 200, in: 0.3, c: red}
+
+S08:
+  - img: S08_a.png
+    prompt: "a European newspaper reader in a 1914 café calmly reading a newspaper with a black mourning border, other people chatting, coffee, sunshine, the newspaper columns are grey blurred bars"
+    move: push
+    items:
+      - {label: "EUROPE BARELY NOTICED", x: 960, y: 160, in: 0.2}
+  - at: 0.2
+    img: S08_b.png
+    prompt: "{austrian}, investigators in a dim police office examining a pistol and a small bomb on a table with magnifying glasses, a map with a line drawn toward Belgrade"
+    move: push
+    items:
+      - {label: "THE TRAIL LEADS TO BELGRADE", x: 960, y: 160, in: 0.2}
+  - at: 0.4
+    img: S08_c.png
+    prompt: "respectful portrait of Count Leopold Berchtold, Austro-Hungarian foreign minister in 1914, a slim elegant aristocrat with a thin moustache, slicked dark hair and a fine dark suit, cool expression, a palace office"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "COUNT BERCHTOLD", x: 1420, y: 900, in: 0.2}
+  - at: 0.58
+    img: S08_d.png
+    prompt: "an Austrian minister's gloved fist slamming down on a map of Serbia on a desk, inkwell jumping, a dark palace office"
+    move: push_shake
+    jolts: [0.2]
+    items:
+      - {title: "CRUSH SERBIA", sub: "NO PROOF NEEDED", y: 200, in: 0.2, c: red}
+  - at: 0.76
+    img: S08_e.png
+    prompt: "a giant shadow of a bear with a Russian crown looming over the small country of Serbia on a map, an Austrian officer looking up at the shadow nervously"
+    move: push
+    items:
+      - {label: "BUT RUSSIA...", x: 960, y: 160, in: 0.2}
+  - at: 0.88
+    img: S08_f.png
+    prompt: "an Austro-Hungarian diplomat in a black frock coat boarding a night train with a sealed leather dispatch case, steam, station lamps"
+    move: push
+    items:
+      - {label: "VIENNA ASKS BERLIN", x: 960, y: 160, in: 0.2}
+
+S09:
+  - img: S09_a.png
+    prompt: "the grand baroque New Palace in Potsdam on a sunny summer day in 1914, a carriage arriving, guards in spiked helmets at the gates"
+    move: push
+    items:
+      - {stamp: "POTSDAM · 5 JULY 1914", in: 0.05}
+  - at: 0.16
+    img: S09_b.png
+    prompt: "respectful portrait of Kaiser Wilhelm II in 1914, a man with a large upturned waxed moustache, a spiked helmet with a golden eagle, a grey military coat with medals, proud stern expression"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "KAISER WILHELM II", x: 1420, y: 900, in: 0.2}
+  - at: 0.32
+    img: S09_c.png
+    prompt: "an elegant palace lunch table after a meal, the German Kaiser in uniform and an elderly Austrian ambassador in a frock coat talking, the Kaiser leaning forward with a confident gesture, servants in the background"
+    move: push
+    items:
+      - {label: "\"FULL SUPPORT\"", x: 960, y: 160, in: 0.3, c: red}
+  - at: 0.48
+    img: S09_d.png
+    prompt: "an old-fashioned bank cheque lying on a velvet tablecloth, signed with a flourish, the amount field left completely empty, a fountain pen, a golden eagle seal, the writing only grey blurred bars"
+    move: push
+    items:
+      - {title: "THE BLANK CHEQUE", sub: "5-6 JULY 1914", y: 200, in: 0.15, c: red}
+  - at: 0.62
+    img: S09_e.png
+    prompt: "respectful portrait of Theobald von Bethmann Hollweg in 1914, a very tall bald German chancellor with a short grey beard and a dark frock coat, a thoughtful tired face, an office with tall windows"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "BETHMANN HOLLWEG", x: 1420, y: 900, in: 0.2}
+  - at: 0.76
+    img: S09_f.png
+    prompt: "a sleek white imperial steam yacht of 1914 sailing into a calm Norwegian fjord with steep green mountains, a flag at the stern, summer evening light"
+    move: pan_right
+    items:
+      - {label: "THE KAISER GOES SAILING", x: 960, y: 160, in: 0.2}
+  - at: 0.9
+    img: S09_g.png
+    prompt: "a sealed secret letter with a black eagle wax seal locked in a small iron box on a desk, a key beside it, candle light, no text"
+    move: push
+    items:
+      - {label: "A SECRET PROMISE", x: 960, y: 160, in: 0.2}
+
+S10:
+  - img: HOST_lamp.png
+    move: push
+    focus: [0.45, 0.4]
+  - at: 0.3
+    img: S10_b.png
+    prompt: "a scale balance on a desk, on one side a black mourning armband, on the other a stack of documents and a magnifying glass, lamp light, a dark office in Vienna"
+    move: push
+    items:
+      - {label: "PUNISH SERBIA?", x: 520, y: 160, in: 0.2, c: red}
+      - {label: "OR WAIT FOR PROOF?", x: 1400, y: 160, in: 0.5}
+  - at: 0.7
+    img: HOST_desk.png
+    move: push
+    focus: [0.4, 0.45]
+    items:
+      - {label: "TELL ME IN THE COMMENTS", x: 960, y: 160, in: 0.2}
+
+S11:
+  - img: S11_a.png
+    prompt: "respectful portrait of István Tisza, Hungarian prime minister in 1914, a serious man with a dark trimmed beard, round glasses and a dark suit, arms crossed, a parliament chamber behind him"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "ISTVÁN TISZA", x: 1450, y: 900, in: 0.2}
+  - at: 0.15
+    img: S11_b.png
+    prompt: "Austro-Hungarian soldiers of 1914 in blue-grey uniforms working in a golden wheat field during harvest, their rifles stacked, a farmhouse, summer sun"
+    move: pan_right
+    items:
+      - {label: "SOLDIERS ON HARVEST LEAVE", x: 960, y: 160, in: 0.2}
+  - at: 0.28
+    img: S11_c.png
+    prompt: "{diplomat}, Austrian officials in a candle-lit palace office late at night drafting a document, crossed-out pages on the floor, one official sharpening the wording with a sly look, the writing only grey blurred bars"
+    move: push
+    items:
+      - {label: "WRITTEN TO BE REFUSED", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.42
+    img: S11_d.png
+    prompt: "a French battleship of 1914 leaving a Russian naval harbour at sunset with the French president on deck waving, Russian sailors saluting from the pier"
+    move: push
+    items:
+      - {label: "THE FRENCH PRESIDENT AT SEA", x: 960, y: 160, in: 0.2}
+  - at: 0.54
+    img: S11_e.png
+    prompt: "{diplomat}, an Austrian ambassador in a black frock coat handing a sealed envelope to a startled Serbian minister in an office in Belgrade, a wall clock showing six o'clock"
+    move: push
+    items:
+      - {stamp: "BELGRADE · 23 JULY · 6 PM", in: 0.05}
+      - {title: "48 HOURS", sub: "10 DEMANDS", y: 200, in: 0.3, c: red}
+  - at: 0.72
+    img: S11_f.png
+    prompt: "an hourglass on a dark desk with sand running fast, a document with a red seal under it, dramatic light"
+    move: push
+    items:
+      - {label: "THE CLOCK STARTS", x: 960, y: 160, in: 0.2}
+  - at: 0.84
+    img: S11_g.png
+    prompt: "respectful portrait of Sergei Sazonov, Russian foreign minister in 1914, a man with a neat grey beard and moustache, dark suit, holding a document and looking up in shock, a grand St Petersburg office"
+    move: push_shake
+    jolts: [0.5]
+    items:
+      - {label: "SERGEI SAZONOV", x: 1420, y: 900, in: 0.2}
+      - {label: "\"THIS IS THE EUROPEAN WAR\"", x: 960, y: 160, in: 0.45, c: red}
+
+S12:
+  - img: S12_a.png
+    prompt: "Serbian ministers in a smoky Belgrade office in 1914 working through the night on a reply, papers everywhere, a man rewriting a page by hand, tired faces, the writing only grey blurred bars"
+    move: push
+    items:
+      - {stamp: "25 JULY 1914", in: 0.05}
+  - at: 0.18
+    img: S12_b.png
+    prompt: "a long document with a column of ten paragraphs, nine marked with big green check marks and one marked with a red cross, the text only grey blurred bars"
+    move: push
+    items:
+      - {title: "ACCEPTED ALMOST EVERYTHING", sub: "EXCEPT ONE DEMAND", y: 200, in: 0.2}
+  - at: 0.36
+    img: S12_c.png
+    prompt: "Kaiser Wilhelm II in uniform reading a document at a desk with raised eyebrows, scribbling a note in the margin with a pencil, surprised"
+    move: push
+    items:
+      - {label: "\"EVERY REASON FOR WAR IS GONE\"", x: 960, y: 160, in: 0.3}
+  - at: 0.54
+    img: S12_d.png
+    prompt: "{diplomat}, an Austrian ambassador in Belgrade glancing coldly at a document for just a second, his hat already on his head and suitcases packed beside him"
+    move: push
+    items:
+      - {label: "\"UNSATISFACTORY\"", x: 960, y: 160, in: 0.3, c: red}
+  - at: 0.7
+    img: S12_e.png
+    prompt: "a steam train pulling out of Belgrade station in the evening, a diplomat looking out of the window, officials watching from the platform, smoke"
+    move: pan_right
+    items:
+      - {label: "GONE WITHIN THE HOUR", x: 960, y: 160, in: 0.2}
+  - at: 0.85
+    img: S12_f.png
+    prompt: "Serbian reservists of 1914 in caps and coats crowding a town square, an officer reading out orders from a balcony, drums, worried families"
+    move: push
+    items:
+      - {label: "MOBILIZATION", x: 960, y: 160, in: 0.2}
+
+S13:
+  - img: S13_a.png
+    prompt: "respectful portrait of Sir Edward Grey, British foreign secretary in 1914, a lean man with a long face, thin grey hair and a high collar, a calm worried expression, a dark London office with tall windows"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "SIR EDWARD GREY", x: 1420, y: 900, in: 0.2}
+      - {label: "A PEACE CONFERENCE?", x: 960, y: 160, in: 0.4}
+  - at: 0.2
+    img: S13_b.png
+    prompt: "an empty round conference table in a London palace with four chairs pushed in, a single candle burning, dust on the table, nobody came"
+    move: push
+    items:
+      - {label: "GERMANY SAYS NO", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.34
+    img: S13_c.png
+    prompt: "a telegraph operator of 1914 tapping a telegraph key in a busy office, a long paper tape spilling out, a wall clock, tense"
+    move: push
+    items:
+      - {title: "WAR DECLARED", sub: "BY TELEGRAM · 28 JULY", y: 200, in: 0.2, c: red}
+  - at: 0.5
+    img: S13_d.png
+    prompt: "a grey river monitor gunboat of 1914 on the Danube at night firing its big guns toward a city on a hill, flashes of fire, smoke over the water"
+    move: push_shake
+    jolts: [0.2, 0.55]
+    items:
+      - {label: "BELGRADE SHELLED", x: 960, y: 160, in: 0.2}
+  - at: 0.66
+    img: S13_e.png
+    prompt: "respectful portrait of Tsar Nicholas II in 1914, a man with a neat brown beard and moustache, a khaki military tunic, a gentle troubled face, a palace study"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "TSAR NICHOLAS II", x: 1420, y: 900, in: 0.2}
+  - at: 0.82
+    img: S13_f.png
+    prompt: "a Russian Orthodox church in a village with Serbian and Russian peasants together under one big umbrella in a storm, a symbol of protection, rain"
+    move: push
+    items:
+      - {label: "NOT AGAIN LIKE 1908", x: 960, y: 160, in: 0.2, c: red}
+
+S14:
+  - img: S14_a.png
+    prompt: "a huge railway station in 1914 packed with steam trains and thousands of soldiers boarding wagons, a giant timetable board on the wall with grey blurred bars, officers checking pocket watches"
+    move: pan_right
+    items:
+      - {title: "WAR BY TIMETABLE", sub: "", y: 200, in: 0.15}
+  - at: 0.16
+    img: S14_b.png
+    prompt: "close-up of a general's hand holding a gold pocket watch over a railway map covered in red lines and arrows, the second hand ticking"
+    move: push
+    items:
+      - {label: "WHOEVER STARTS FIRST WINS", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.3
+    img: S14_c.png
+    motion: {"map": "europe1914", "cam": [{"t": 0, "at": [51, 9], "z": 1.3}, {"t": 1, "at": [50, 6], "z": 2.0}], "beats": [{"t": 0.03, "tag": "THE SCHLIEFFEN PLAN", "red": true}, {"t": 0.12, "hl": "Belgium", "color": "#FFD21F"}, {"t": 0.15, "pin": "AACHEN"}, {"t": 0.25, "arrow": ["AACHEN", "BRUSSELS"], "color": "#E0453A"}, {"t": 0.4, "arrow": ["BRUSSELS", "PARIS"], "color": "#E0453A"}, {"t": 0.55, "pin": "PARIS", "red": true}, {"t": 0.62, "tag": "FRANCE IN ~6 WEEKS", "row": 1}, {"t": 0.78, "tag": "THEN TURN EAST", "row": 2}]}
+    prompt: "{euromap}"
+    move: static
+    items:
+      - {label: "THE SCHLIEFFEN PLAN", x: 960, y: 160, in: 0.1, c: red}
+  - at: 0.56
+    img: S14_d.png
+    prompt: "the vast Russian countryside in 1914, a very long slow column of Russian infantry and horse carts stretching to the horizon along a muddy road, one railway line"
+    move: pan_right
+    items:
+      - {label: "RUSSIA: HUGE AND SLOW", x: 960, y: 160, in: 0.2}
+  - at: 0.72
+    img: S14_e.png
+    prompt: "{german}, German generals around a big table in a Berlin war room with huge maps, one pointing at a clock on the wall, urgency"
+    move: push
+    items:
+      - {label: "EVERY DAY COUNTS", x: 960, y: 160, in: 0.2}
+  - at: 0.86
+    img: S14_f.png
+    prompt: "a long row of falling dominoes on a map table, each domino painted in the colours of a different European flag of 1914, the first one already falling"
+    move: push
+    items:
+      - {label: "THE MACHINE STARTS", x: 960, y: 160, in: 0.2, c: red}
+
+S15:
+  - img: S15_a.png
+    prompt: "a split picture, on the left Kaiser Wilhelm II in uniform writing a telegram at a desk in Berlin, on the right Tsar Nicholas II in uniform reading a telegram in St Petersburg, a telegraph wire stretched between them, the paper only grey blurred bars"
+    move: static
+    items:
+      - {label: "WILLY", x: 520, y: 160, in: 0.15}
+      - {label: "NICKY", x: 1400, y: 160, in: 0.3}
+  - at: 0.18
+    img: S15_b.png
+    prompt: "an old family photograph style picture of two European cousins in 1900s uniforms standing side by side and smiling, one with an upturned moustache and one with a beard, a palace garden"
+    move: push
+    items:
+      - {label: "COUSINS", x: 960, y: 160, in: 0.2}
+  - at: 0.34
+    img: S15_c.png
+    prompt: "Tsar Nicholas II alone at night in a palace study, holding a pen over an order, hesitating, a single lamp, a worried face"
+    move: push
+    items:
+      - {stamp: "29 JULY · NIGHT", in: 0.05}
+      - {label: "ORDER CANCELLED", x: 960, y: 160, in: 0.4}
+  - at: 0.5
+    img: S15_d.png
+    prompt: "{russian}, Russian generals arguing urgently with a minister in a palace corridor, one tapping a railway timetable, dramatic shadows"
+    move: push
+    items:
+      - {label: "\"PARTIAL IS IMPOSSIBLE\"", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.66
+    img: S15_e.png
+    prompt: "Sergei Sazonov, a grey-bearded Russian minister, standing before the seated Tsar in a sunny palace office, the Tsar finally signing an order with a sad face"
+    move: push
+    items:
+      - {title: "GENERAL MOBILIZATION", sub: "30 JULY 1914", y: 200, in: 0.2, c: red}
+  - at: 0.82
+    img: S15_f.png
+    prompt: "a Russian village street at dawn, a big mobilization poster pasted on a wooden wall, peasants and women gathering to read it, the poster text only grey blurred bars"
+    move: push
+    items:
+      - {label: "THE POSTERS GO UP", x: 960, y: 160, in: 0.2}
+
+S16:
+  - img: S16_a.png
+    motion: {"map": "europe1914", "cam": [{"t": 0, "at": [51, 15], "z": 0.85}, {"t": 1, "at": [50, 10], "z": 1.3}], "beats": [{"t": 0.02, "tag": "31 JULY · ULTIMATUMS", "red": true}, {"t": 0.06, "arrow": ["BERLIN", "ST PETERSBURG"], "color": "#E0453A"}, {"t": 0.1, "arrow": ["BERLIN", "PARIS"], "color": "#E0453A"}, {"t": 0.24, "tag": "1 AUGUST · WAR ON RUSSIA", "row": 1, "red": true}, {"t": 0.24, "hl": ["Germany", "Russia"], "color": "#E0453A", "out": 0.45}, {"t": 0.45, "tag": "2 AUGUST · LUXEMBOURG", "row": 2}, {"t": 0.45, "hl": "Luxembourg", "color": "#FFD21F", "out": 0.65}, {"t": 0.65, "tag": "3 AUGUST · WAR ON FRANCE", "row": 3, "red": true}, {"t": 0.65, "hl": "France", "color": "#E0453A"}, {"t": 0.82, "arrow": ["AACHEN", "LIÈGE"], "color": "#E0453A"}, {"t": 0.85, "pin": "LIÈGE", "red": true}]}
+    prompt: "{euromap}"
+    move: static
+    items:
+      - {label: "FOUR DAYS IN AUGUST", x: 960, y: 160, in: 0.1}
+  - at: 0.4
+    img: S16_b.png
+    prompt: "huge crowds in a Berlin square in August 1914 cheering and throwing hats in the air as soldiers in spiked helmets march past with flowers in their rifles"
+    move: pan_right
+    items:
+      - {stamp: "BERLIN · 1 AUGUST", in: 0.05}
+  - at: 0.55
+    img: S16_c.png
+    prompt: "{french}, French soldiers in blue coats and red trousers boarding a train at a Paris station in August 1914, women waving handkerchiefs, chalk drawings on the wagon with no words"
+    move: pan_right
+    items:
+      - {label: "FRANCE MOBILIZES", x: 960, y: 160, in: 0.2}
+  - at: 0.7
+    img: S16_d.png
+    prompt: "respectful portrait of King Albert I of Belgium in 1914, a tall man with short fair hair, a small moustache and round glasses in a dark military uniform, standing firm, a Brussels palace behind"
+    move: push
+    focus: [0.45, 0.4]
+    items:
+      - {label: "BELGIUM SAYS NO", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.85
+    img: S16_e.png
+    prompt: "{german}, a long column of German infantry in field grey with spiked helmets marching past a border post with a lowered barrier into a Belgian village at dawn, horses pulling cannons"
+    move: push_shake
+    jolts: [0.3]
+    items:
+      - {stamp: "4 AUGUST 1914", in: 0.05}
+      - {label: "INTO BELGIUM", x: 960, y: 160, in: 0.3, c: red}
+
+S17:
+  - img: S17_a.png
+    prompt: "British cabinet ministers of 1914 in frock coats arguing around a long table in a dark wood-panelled room in Downing Street, smoke, papers, some looking down"
+    move: push
+    items:
+      - {label: "A DIVIDED CABINET", x: 960, y: 160, in: 0.2}
+  - at: 0.18
+    img: S17_b.png
+    prompt: "an old treaty document from 1839 with many wax seals and ribbons lying on a table, a magnifying glass over it, the text only grey blurred bars"
+    move: push
+    items:
+      - {title: "TREATY OF LONDON", sub: "1839 · BELGIUM NEUTRAL", y: 200, in: 0.2}
+  - at: 0.34
+    img: S17_c.png
+    prompt: "the white cliffs of Dover seen from the sea, and across the narrow Channel the Belgian coast with ports, a dark storm cloud shaped like an eagle rising over the far coast"
+    move: push
+    items:
+      - {label: "THE COAST ACROSS THE CHANNEL", x: 960, y: 160, in: 0.2}
+  - at: 0.48
+    img: S17_d.png
+    prompt: "a clock tower in London at night, Big Ben's clock face glowing showing eleven o'clock, dark clouds"
+    move: push
+    items:
+      - {title: "ULTIMATUM", sub: "11 PM · 4 AUGUST", y: 200, in: 0.2, c: red}
+  - at: 0.64
+    img: S17_e.png
+    prompt: "{diplomat}, a very tall bald German chancellor with a grey beard throwing up his hands in anger at a British ambassador in a Berlin office, a crumpled sheet of paper on the floor between them"
+    move: push
+    items:
+      - {label: "\"A SCRAP OF PAPER\"", x: 960, y: 160, in: 0.3, c: red}
+  - at: 0.82
+    img: S17_f.png
+    prompt: "a silent crowd in front of Buckingham Palace at night in August 1914, men in straw hats and women in long dresses, lamplight, waiting"
+    move: push
+    items:
+      - {title: "DAY 37", sub: "BRITAIN AT WAR", y: 200, in: 0.3, c: red}
+
+S18:
+  - img: S18_a.png
+    prompt: "a lean Edwardian gentleman standing at a tall window in a London office at dusk, looking out as a lamplighter lights the gas street lamps below, melancholy blue light"
+    move: push
+    items:
+      - {label: "\"THE LAMPS ARE GOING OUT\"", x: 960, y: 160, in: 0.25}
+  - at: 0.22
+    img: S18_b.png
+    prompt: "cheering crowds in a capital city square in August 1914 waving hats and flags, young men lining up to volunteer at a recruiting table"
+    move: pan_right
+    items:
+      - {label: "\"HOME BY CHRISTMAS\"", x: 960, y: 160, in: 0.2}
+  - at: 0.4
+    img: S18_c.png
+    prompt: "{french}, French soldiers in red trousers charging across a summer field by the river Marne in September 1914, explosions, Paris taxis bringing reinforcements in the distance"
+    move: push_shake
+    jolts: [0.3]
+    items:
+      - {title: "THE MARNE", sub: "SEPTEMBER 1914", y: 200, in: 0.2}
+  - at: 0.58
+    img: S18_d.png
+    motion: {"map": "europe1914", "cam": [{"t": 0, "at": [49.5, 4], "z": 2.0}, {"t": 1, "at": [49.5, 4.5], "z": 2.4}], "beats": [{"t": 0.05, "pin": "THE MARNE", "red": true}, {"t": 0.15, "line": "front", "dur": 3}, {"t": 0.4, "tag": "THE WESTERN FRONT", "red": true}, {"t": 0.6, "tag": "NORTH SEA TO SWITZERLAND", "row": 1}]}
+    prompt: "{euromap}"
+    move: static
+    items:
+      - {label: "THE WESTERN FRONT", x: 960, y: 160, in: 0.1, c: red}
+  - at: 0.82
+    img: S18_e.png
+    prompt: "{british}, British soldiers in a muddy World War I trench in winter rain, sandbags, duckboards, one soldier writing a letter, grey sky"
+    move: push
+    items:
+      - {label: "ALMOST 4 YEARS", x: 960, y: 160, in: 0.2}
+
+S19:
+  - img: S19_a.png
+    prompt: "an endless field of simple white crosses under a pale sky in northern France, red poppies growing between them"
+    move: pan_right
+    items:
+      - {title: "ABOUT 9 MILLION SOLDIERS", sub: "AND MILLIONS OF CIVILIANS", y: 200, in: 0.2, c: red}
+  - at: 0.2
+    motion: {"map": "europe1914", "cam": [{"t": 0, "at": [50, 22], "z": 0.75}, {"t": 1, "at": [50, 22], "z": 0.85}], "beats": [{"t": 0.05, "tag": "4 EMPIRES FALL", "red": true}, {"t": 0.12, "hl": "Germany", "color": "#E0453A"}, {"t": 0.28, "hl": "Austria-Hungary", "color": "#E0453A"}, {"t": 0.44, "hl": "Russia", "color": "#E0453A"}, {"t": 0.6, "hl": "Ottoman Empire", "color": "#E0453A"}, {"t": 0.75, "tag": "NEW MAP OF EUROPE", "row": 1}]}
+    img: S19_b.png
+    prompt: "{euromap}"
+    move: static
+    items:
+      - {label: "4 EMPIRES FALL", x: 960, y: 160, in: 0.1, c: red}
+  - at: 0.45
+    img: S19_c.png
+    prompt: "revolutionary crowds with red flags storming through a snowy St Petersburg street in 1917, soldiers joining them, smoke"
+    move: push
+    items:
+      - {label: "REVOLUTION IN RUSSIA", x: 960, y: 160, in: 0.2}
+  - at: 0.62
+    img: S19_d.png
+    prompt: "mapmakers in a 1919 conference room redrawing the borders of Europe and the Middle East on a giant map with rulers and coloured pencils, diplomats watching, no letters on the map"
+    move: push
+    items:
+      - {label: "NEW COUNTRIES", x: 960, y: 160, in: 0.2}
+  - at: 0.8
+    img: S19_e.png
+    prompt: "a bare stone prison cell in 1918 with a small barred window, a thin iron bed and a dim shaft of light, empty, cold, an old fortress"
+    move: push
+    items:
+      - {label: "PRINCIP DIES · APRIL 1918", x: 960, y: 160, in: 0.2}
+
+S20:
+  - img: S20_a.png
+    prompt: "the Hall of Mirrors at the Palace of Versailles in June 1919, diplomats in frock coats crowded around a table while a treaty is signed, chandeliers, mirrors"
+    move: push
+    items:
+      - {title: "VERSAILLES 1919", sub: "\"GERMANY RESPONSIBLE\"", y: 200, in: 0.2}
+  - at: 0.2
+    img: S20_b.png
+    prompt: "a 1960s university library with tall shelves, a historian's desk piled with old German archive files and a typewriter, cigarette smoke, the files only grey blurred bars"
+    move: push
+    items:
+      - {label: "FRITZ FISCHER · 1961", x: 960, y: 160, in: 0.2}
+  - at: 0.38
+    img: S20_c.png
+    prompt: "a dreamlike scene of European kings, ministers and generals of 1914 in uniforms and frock coats walking with closed eyes like sleepwalkers in a line toward the edge of a dark cliff, a moonlit night"
+    move: push
+    items:
+      - {title: "THE SLEEPWALKERS", sub: "CHRISTOPHER CLARK · 2012", y: 200, in: 0.2}
+  - at: 0.58
+    img: S20_d.png
+    prompt: "two dice with imperial eagle symbols rolling across a map of Europe on a green gaming table, a gloved hand that just threw them, dramatic light"
+    move: push
+    items:
+      - {label: "VIENNA AND BERLIN: THE BIGGEST RISKS", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.8
+    img: S20_e.png
+    prompt: "a round table with five empty chairs, each with a different 1914 uniform cap or top hat on it, a spotlight on the table, a dark room"
+    move: push
+    items:
+      - {label: "EVERY POWER PLAYED A PART", x: 960, y: 160, in: 0.2}
+
+S21:
+  - img: S21_a.png
+    prompt: "a chain of linked iron padlocks stretched across a map of Europe, each lock in different colours, rust, dramatic light"
+    move: push
+    items:
+      - {label: "ALLIANCES", x: 960, y: 160, in: 0.2}
+  - at: 0.2
+    img: S21_b.png
+    prompt: "a giant clockwork machine made of railway tracks, gears and toy trains on a map table, turning by itself, generals of 1914 standing back watching"
+    move: push
+    items:
+      - {label: "PLANS THAT PUNISH WAITING", x: 960, y: 160, in: 0.2}
+  - at: 0.4
+    img: S21_c.png
+    prompt: "two old-fashioned steam locomotives racing toward each other on the same track across a misty plain, both drivers leaning out confidently"
+    move: push
+    items:
+      - {label: "\"THEY WILL BLINK FIRST\"", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.62
+    img: S21_d.png
+    prompt: "a staircase of small steps leading down into darkness, each step labelled only by an object: a sealed letter, an hourglass, a telegram, a railway ticket, a rifle, the last step broken off above an abyss"
+    move: push
+    items:
+      - {label: "EVERY STEP LOOKED SMALL", x: 960, y: 160, in: 0.2}
+  - at: 0.82
+    img: HOST_lamp.png
+    move: push
+    focus: [0.45, 0.4]
+
+S22:
+  - img: HOST_desk.png
+    move: push
+    focus: [0.4, 0.45]
+  - at: 0.3
+    img: S22_b.png
+    prompt: "a collection of objects laid out on an old wooden desk under lamp light: a small pistol, a blank cheque, a telegram, a gold pocket watch, a toy train and a crumpled sheet of paper"
+    move: push
+    items:
+      - {label: "37 DAYS", x: 960, y: 160, in: 0.2, c: red}
+  - at: 0.6
+    img: S22_c.png
+    prompt: "an empty Sarajevo street corner by the river at dusk, quiet, a single bunch of flowers on the pavement, the old buildings and minarets behind"
+    move: push
+    items:
+      - {label: "FROM TWO SHOTS TO A WORLD WAR", x: 960, y: 160, in: 0.2}
+  - at: 0.82
+    img: HOST_map.png
+    move: push
+    focus: [0.35, 0.45]
+    items:
+      - {label: "NEXT TIME ON BRINKMAN", x: 960, y: 160, in: 0.2}

@@ -1,0 +1,233 @@
+# EP005 extra cut-away pictures for the fast-cut edit (1 to 2 s per cut). tools/extras.py merges these into
+# animation.yaml as `also:` entries. A string starting with "=" reuses a picture that already exists in art/.
+# Everything else is a new Flow prompt (Nano Banana, 16:9), saved as art/<shot stem><n>.jpg. 2D cartoon only.
+# Map shots (motion:) play as one continuous animation and get no extras.
+S01_a.png:
+  - "close-up of cheering spectators in 1914 summer clothes waving small flags from a balcony in Sarajevo, flowers, sunshine"
+  - "close-up of a man in a light blue uniform with a tall helmet of green feathers sitting in an open car, a lady in white beside him holding a bouquet"
+S01_b.png:
+  - "close-up of a 1910 car's big brass steering wheel and the gloved hands of a uniformed driver gripping it, a gear lever, sunlight"
+S01_c.png:
+  - "close-up of a young man's thin pale face with dark hair and sunken eyes in a crowd, staring intensely, shallow focus"
+S01_d.png:
+  - "pigeons bursting into the air from a cobbled street corner in Sarajevo, a crowd scattering, a straw hat flying"
+S01_e.png:
+  - "a church bell tower at sunset with its big bell swinging, crows flying away, a dark storm cloud coming"
+S01_f.png:
+  - "close-up of a soldier's muddy steel helmet lying in a shell crater full of rainwater, barbed wire behind"
+S01_g.png:
+  - "a black eagle banner falling from a palace balcony in the wind, torn and burning at the edge, night"
+HOST_desk.png:
+  - "=S02_b.png"
+S02_b.png:
+  - "close-up of old sepia photographs from 1914 spread on a desk: a car, soldiers, a crowned man, under a magnifying glass and lamp light"
+S02_c.png:
+  - "a cliff edge at dusk with a line of top hats and spiked helmets left at the very edge, wind blowing dust, dramatic sky"
+HOST_map.png:
+  - "=S04_e.png"
+S03_b.png:
+  - "close-up of a German officer's polished spiked helmet with a golden eagle badge, reflected sunlight, marching boots behind"
+S03_c.png:
+  - "a busy café in Vienna in 1914 with marble tables, waiters in aprons, men reading newspapers on wooden holders, chandeliers, many different hats and costumes"
+S03_d.png:
+  - "a Russian steam train crossing a snowy birch forest in 1914, black smoke, endless white plain"
+S03_e.png:
+  - "a French schoolroom in 1914 with a wall map where one eastern region is painted black, children at wooden desks, a teacher pointing at it"
+S03_f.png:
+  - "close-up of the big guns of a grey British battleship of 1914 turning, sailors in white caps on deck, sea spray"
+S03_g.png:
+  - "rugged Balkan mountains at dawn with small stone villages, a winding river, mist in the valleys, an old Ottoman bridge"
+S04_b.png:
+  - "close-up of a red wax seal being pressed onto a ribboned treaty document with a heavy signet ring, candle light"
+S04_c.png:
+  - "French and Russian warships of the 1890s anchored together in a harbour decorated with flags, fireworks in the night sky"
+S04_d.png:
+  - "close-up of a 1906 Dreadnought battleship's enormous twin gun turret, sailors tiny beside it, smoke"
+  - "a German shipyard in 1910 with a giant grey warship hull under construction, cranes, sparks, workers"
+S04_e.png:
+  - "a row of red strings snapping tight across a map table, toy soldiers being dragged by them, close-up"
+S05_b.png:
+  - "close-up of a young Serbian student shouting with his fist raised in a 1908 crowd, a flag waving above him"
+S05_c.png:
+  - "Serbian artillery of 1912 firing from a rocky hillside, soldiers covering their ears, smoke rising over a valley"
+  - "a Serbian village celebrating victory in 1913, dancing in a circle, soldiers returning with flowers"
+S05_d.png:
+  - "an Austro-Hungarian general in light blue bending over a war map of the Balkans with a red pencil, drawing arrows toward Belgrade"
+S05_e.png:
+  - "close-up of a young man's hand resting on a revolver and a small bottle on a table, candle light, a secret oath"
+  - "two young men in dark suits crossing a river border at night in a small rowing boat, a smuggler at the oars, moonlight"
+S06_a.png:
+  - "close-up of a helmet with a tall plume of green feathers lying on a velvet cushion in a palace, gold trim"
+S06_b.png:
+  - "an old emperor with white whiskers at a huge desk piled with papers before dawn, a single candle, a quiet palace office"
+S06_c.png:
+  - "close-up of a heavy-set archduke with a large upturned moustache frowning and shaking his head, palace window behind"
+S06_d.png:
+  - "a happy family scene in an Austrian castle garden in 1914, a mother in a white dress with three children and a father in a hunting jacket"
+S06_e.png:
+  - "close-up of aristocratic ladies in tiaras whispering behind fans at a grand ballroom, looking sideways disapprovingly"
+S06_f.png:
+  - "Austro-Hungarian infantry in blue-grey marching up a dusty mountain road in Bosnia, officers on horseback, summer heat"
+S07_a.png:
+  - "close-up of a nervous young man in a hat in a crowd, sweat on his forehead, his eyes on the road, other people cheering around him"
+S07_b.png:
+  - "close-up of a small black bomb bouncing off the folded roof of an open car, sparks, motion lines"
+S07_c.png:
+  - "wounded officers being helped out of a smoking car by policemen and bystanders on a sunny street, a dropped hat, no blood"
+S07_d.png:
+  - "close-up of an archduke in uniform at the top of town hall steps speaking angrily, officials in fezzes looking embarrassed"
+S07_e.png:
+  - "a narrow Sarajevo side street seen from above, an open car turning into it, a crowd on the pavement, the river behind"
+S07_f.png:
+  - "close-up of a young man's hand drawing a small black pistol from his jacket pocket on a crowded street, no blood"
+S07_g.png:
+  - "a pocket watch lying on cobblestones with its glass cracked, stopped at eleven o'clock, people's shoes running past"
+S08_a.png:
+  - "a newspaper boy on a busy 1914 European street holding up a paper with a black border, people walking past without stopping"
+S08_b.png:
+  - "close-up of a Belgian-made pistol and a small hand bomb on a police evidence table with paper tags with no letters"
+S08_c.png:
+  - "a grand Vienna ministry office with red silk walls and tall windows, ministers in frock coats talking in pairs"
+S08_d.png:
+  - "a dark storm gathering over the city of Belgrade on a hill by a river, lightning, seen from across the water"
+S08_e.png:
+  - "a big brown bear wearing a small crown standing protectively behind a small boy in a Serbian cap, a forest, cartoon fable style"
+S08_f.png:
+  - "a night express train racing across the countryside between Vienna and Berlin, lit windows, smoke, a full moon"
+S09_a.png:
+  - "guards in spiked helmets and long coats presenting arms at a palace gate in summer, a black car arriving"
+S09_b.png:
+  - "close-up of a German Kaiser's upturned waxed moustache and stern eyes under a spiked helmet with a golden eagle"
+S09_c.png:
+  - "close-up of two gloved hands shaking firmly over a lunch table with silver cutlery and wine glasses in a palace"
+S09_d.png:
+  - "close-up of a fountain pen signing with a flourish, ink splashing, the paper only grey blurred bars"
+S09_e.png:
+  - "a tall bald chancellor with a grey beard walking alone through a long palace corridor at night, deep in thought"
+S09_f.png:
+  - "a man in a white naval cap on the deck of a yacht looking through binoculars at a fjord, summer evening"
+S09_g.png:
+  - "close-up of a key turning in the lock of a small iron box on a desk, candle flame flickering"
+S10_b.png:
+  - "a black mourning armband on the sleeve of an Austrian officer's light blue uniform, close-up"
+S11_a.png:
+  - "a Hungarian parliament chamber in 1914 with deputies arguing, one bearded man in round glasses standing to speak"
+S11_b.png:
+  - "close-up of stacked rifles in a wheat field at harvest, a soldier's cap hanging on one, a horse and cart behind"
+S11_c.png:
+  - "close-up of a hand crossing out a sentence on a page with a pen and writing a harsher one, the writing only grey blurred bars"
+S11_d.png:
+  - "a grand state banquet in a Russian palace with the French president and the Tsar raising glasses, July 1914"
+S11_e.png:
+  - "close-up of a sealed envelope with a black double-headed eagle wax seal on a desk in Belgrade, a clock behind it"
+S11_f.png:
+  - "a calendar on a wall with days torn off and flying away in the wind, the pages blank"
+S11_g.png:
+  - "a stunned Russian minister dropping a document onto a desk, the paper slowly falling, a grand office"
+S12_a.png:
+  - "close-up of ink-stained hands writing by candle light, pages piling up, a clock showing almost six"
+S12_b.png:
+  - "a Serbian minister handing a document to an Austrian ambassador at a doorway, both very formal, evening light"
+S12_c.png:
+  - "close-up of a pencil note scribbled in the margin of a typed page, the writing only grey blurred bars, a Kaiser's signet ring"
+S12_d.png:
+  - "an ambassador's hat, gloves and cane on a hall table beside packed leather suitcases, a waiting carriage outside the window"
+S12_e.png:
+  - "close-up of a railway station clock in Belgrade with the hands moving, steam drifting past"
+S12_f.png:
+  - "close-up of a Serbian army drum being beaten in a town square, men in caps gathering"
+S13_a.png:
+  - "a stack of telegrams on a London office desk with a green lamp, a tired man reading by the window at night"
+S13_b.png:
+  - "close-up of a telegram being crumpled in a fist in a Berlin office, a spiked helmet on the desk"
+S13_c.png:
+  - "close-up of a telegraph key being tapped by a finger, sparks, a paper tape scrolling"
+S13_d.png:
+  - "a hilltop fortress in Belgrade lit by explosions at night, smoke over the river, frightened people watching from windows"
+S13_e.png:
+  - "a palace chapel with a bearded Tsar kneeling in prayer before golden icons, candles, worried"
+S13_f.png:
+  - "Russian crowds in St Petersburg in July 1914 kneeling in a square in front of a palace balcony, flags and icons"
+S14_a.png:
+  - "a giant railway timetable board covered in rows of tiny numbers shown as grey bars, officers pointing at it with canes"
+  - "a long military train of 1914 crossing a bridge, soldiers waving from open wagon doors, horses in the cars"
+S14_b.png:
+  - "close-up of a pocket watch's second hand ticking over a map, a sweaty finger tapping the glass"
+S14_d.png:
+  - "a muddy Russian road in 1914 with horse-drawn supply carts stuck in the mud, soldiers pushing, rain"
+S14_e.png:
+  - "close-up of a stern old German general with a monocle looking at a wall clock, war maps behind"
+S14_f.png:
+  - "close-up of the last domino falling onto a small model of a city, dust rising"
+S15_a.png:
+  - "close-up of a telegram form being handed across a counter in a palace telegraph room, the writing only grey blurred bars"
+S15_b.png:
+  - "two cousins in yachting clothes on a royal yacht deck in 1905 laughing together, the sea behind"
+S15_c.png:
+  - "close-up of a pen hovering over a signature line, a hand trembling, lamp light"
+S15_d.png:
+  - "close-up of a Russian general with a big beard slamming his hand on a railway map in a palace office"
+S15_e.png:
+  - "close-up of a signature being written in black ink on an order with an imperial double-headed eagle seal"
+S15_f.png:
+  - "Russian peasant soldiers saying goodbye to their families at a village railway station, women crying, an Orthodox priest blessing them"
+S16_b.png:
+  - "close-up of young German soldiers smiling with flowers stuck in their rifle barrels, crowds behind"
+S16_c.png:
+  - "a Paris street in August 1914 with a mobilization poster on a wall and a crowd reading it, a man in a straw hat, the poster only grey blurred bars"
+S16_d.png:
+  - "Belgian soldiers of 1914 in dark coats and tall shakos digging in behind a stone wall near a fortress, a dog cart with a machine gun"
+S16_e.png:
+  - "a Belgian fortress under heavy bombardment from huge siege guns, giant explosions, smoke, August 1914"
+  - "Belgian refugees with carts and bundles walking along a country road away from smoke on the horizon"
+S17_a.png:
+  - "close-up of a British prime minister's hand resting on a cabinet table among papers, a teacup, a tense silence"
+S17_b.png:
+  - "close-up of a magnifying glass over an old document's wax seals and ribbons, dust"
+S17_c.png:
+  - "a British warship of 1914 patrolling the English Channel at dusk, the French coast faint on the horizon"
+S17_d.png:
+  - "close-up of Big Ben's clock hands moving toward eleven, night clouds behind"
+S17_e.png:
+  - "close-up of a crumpled sheet of paper lying on a polished office floor, a boot stepping near it"
+S17_f.png:
+  - "a London street at midnight in August 1914, a newspaper seller calling out to a crowd under a gas lamp"
+S18_a.png:
+  - "a lamplighter with a long pole lighting gas street lamps along a London street at dusk, one by one"
+  - "a row of street lamps going dark one by one along a European boulevard at night, a lonely figure walking"
+S18_b.png:
+  - "young volunteers of 1914 in straw hats and suits lining up at a recruiting table, a sergeant writing names, cheering"
+S18_c.png:
+  - "a line of old Paris taxis of 1914 driving at night along a country road full of soldiers, headlights"
+S18_e.png:
+  - "close-up of a soldier writing a letter by candle light in a dugout, mud on his sleeve, a photograph of his family"
+S19_a.png:
+  - "close-up of red poppies swaying in the wind in front of white crosses"
+S19_c.png:
+  - "close-up of a red flag waving over a crowd in a snowy city in 1917, smoke"
+S19_d.png:
+  - "close-up of a hand drawing a new border line on a map with a red pencil and a ruler, no letters"
+S19_e.png:
+  - "a high fortress wall with a small barred window in the rain, an old prison in Bohemia"
+S20_a.png:
+  - "close-up of a fountain pen signing a thick treaty at a table in the Hall of Mirrors, chandelier reflections"
+S20_b.png:
+  - "close-up of a 1960s typewriter with a page of grey blurred bars and a pile of old archive files, a cigarette in an ashtray"
+S20_c.png:
+  - "a sleepwalking general in a 1914 uniform with arms stretched forward walking toward a dark edge, a moonlit mist"
+S20_d.png:
+  - "close-up of dice landing on a map of Europe on a green gaming table, gloved hands nearby"
+S20_e.png:
+  - "a dusty spotlight shining on a 1914 spiked helmet, a kepi, a top hat and a Russian cap lying side by side on a table"
+S21_a.png:
+  - "close-up of a rusty padlock snapping shut on a chain, dramatic light"
+S21_b.png:
+  - "close-up of big brass gears turning inside a machine, steam, sparks"
+S21_c.png:
+  - "close-up of a steam locomotive's driver grinning confidently out of the cab window, smoke streaming"
+S21_d.png:
+  - "a dark abyss at the bottom of a broken staircase, mist, a single lamp at the top"
+S22_b.png:
+  - "close-up of a gold pocket watch lying open on an old map of Europe, ticking, lamp light"
+S22_c.png:
+  - "a calm river in Sarajevo at dusk with a stone bridge and reflections of old buildings and minarets"

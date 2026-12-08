@@ -40,7 +40,7 @@ const STYLE: Record<string, {color: string; w: number; dash?: string}> = {
   indus: {color: '#5FB7E5', w: 6},
   curtain: {color: '#F2F2F2', w: 6, dash: '18 12'},
 };
-const BLOC: Record<string, string> = {N: '#2E5F96', W: '#8E2F2A', DE: '#2E5F96', '0': '#4A545E'};
+const BLOC: Record<string, string> = {N: '#2E5F96', W: '#8E2F2A', DE: '#2E5F96', '0': '#4A545E', E: '#2E5F96', C: '#8E2F2A'};
 
 export const MapScene: React.FC<{seconds: number; beats: Beat[]; cam?: any[]; bg?: string; note?: string; map?: string}> = ({
   beats, cam, bg, note = 'SIMPLIFIED MAP', map,
